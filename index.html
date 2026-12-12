@@ -153,7 +153,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16 sm:h-[74px] gap-2 sm:gap-4 lg:gap-3 xl:gap-6">
                 <!-- Brand & Logo -->
-                <a href="#beranda" class="inline-flex items-center gap-2 sm:gap-3 min-w-0 flex-1 lg:flex-initial lg:shrink-0 group">
+                <a href="#beranda" class="inline-flex items-center gap-2 sm:gap-3 min-w-0 flex-1 xl:flex-initial xl:shrink-0 group">
                     <div class="w-10 h-10 sm:w-11 sm:h-11 flex items-center justify-center overflow-hidden shrink-0">
                         <img id="nav-logo-img" src="LOGO MARINDO.png" onerror="this.classList.add('hidden'); document.getElementById('nav-logo-fallback').classList.remove('hidden');" alt="Logo PT. Marindo Jaya Maros" class="w-full h-full object-contain">
                         <div id="nav-logo-fallback" class="hidden w-full h-full flex items-center justify-center">
@@ -183,14 +183,14 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="leading-tight min-w-0 flex-1 lg:flex-initial lg:shrink-0">
-                        <span class="font-display font-extrabold text-[11px] sm:text-sm md:text-[15px] tracking-tight text-navy-950 block truncate lg:whitespace-nowrap">PT. MARINDO JAYA MAROS</span>
-                        <span class="text-[9px] sm:text-[10.5px] font-semibold text-ocean-600 tracking-wide block truncate lg:whitespace-nowrap">Seafood Processing, Cold Storage &amp; Export - Domestic</span>
+                    <div class="leading-tight min-w-0 flex-1 xl:flex-initial xl:shrink-0">
+                        <span class="font-display font-extrabold text-[11px] sm:text-sm md:text-[15px] tracking-tight text-navy-950 block truncate xl:whitespace-nowrap">PT. MARINDO JAYA MAROS</span>
+                        <span class="text-[9px] sm:text-[10.5px] font-semibold text-ocean-600 tracking-wide block truncate xl:whitespace-nowrap">Seafood Processing, Cold Storage &amp; Export - Domestic</span>
                     </div>
                 </a>
 
                 <!-- Menu Navigasi Desktop -->
-                <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-0.5 xl:gap-1 text-[11px] xl:text-[12.5px] font-semibold text-slate-600 min-w-0">
+                <nav aria-label="Navigasi Utama" class="hidden xl:flex items-center gap-1 text-[12px] font-semibold text-slate-600 shrink-0">
                     <a href="#beranda" data-nav-link="beranda" data-i18n="nav_home" class="nav-link px-2 xl:px-2.5 py-1.5 rounded-lg xl:rounded-xl border border-transparent hover:border-slate-200 hover:text-navy-950 hover:bg-slate-100/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 focus-visible:border-ocean-400 transition-all whitespace-nowrap">Beranda</a>
                     <a href="#tentang" data-nav-link="tentang" data-i18n="nav_about" class="nav-link px-2 xl:px-2.5 py-1.5 rounded-lg xl:rounded-xl border border-transparent hover:border-slate-200 hover:text-navy-950 hover:bg-slate-100/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 focus-visible:border-ocean-400 transition-all whitespace-nowrap">Tentang Kami</a>
                     <a href="#layanan" data-nav-link="layanan" data-i18n="nav_services" class="nav-link px-2 xl:px-2.5 py-1.5 rounded-lg xl:rounded-xl border border-transparent hover:border-slate-200 hover:text-navy-950 hover:bg-slate-100/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 focus-visible:border-ocean-400 transition-all whitespace-nowrap">Layanan</a>
@@ -214,7 +214,7 @@
                         <i data-lucide="lock" class="w-3.5 h-3.5 text-ocean-400"></i>
                         <span data-i18n="btn_system_login">Login</span>
                     </button>
-                    <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-expanded="false" aria-label="Buka Menu Navigasi" class="lg:hidden p-2 rounded-xl border border-slate-200/90 bg-slate-50/70 text-slate-700 hover:bg-slate-100 hover:border-slate-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 transition cursor-pointer">
+                    <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-expanded="false" aria-label="Buka Menu Navigasi" class="xl:hidden p-2 rounded-xl border border-slate-200/90 bg-slate-50/70 text-slate-700 hover:bg-slate-100 hover:border-slate-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 transition cursor-pointer">
                         <i id="mobile-menu-icon" data-lucide="menu" class="w-5 h-5"></i>
                     </button>
                 </div>
@@ -222,7 +222,7 @@
         </div>
 
         <!-- Dropdown Menu Mobile -->
-        <div id="mobile-menu-drawer" class="hidden lg:hidden bg-white/95 backdrop-blur-lg border-t border-slate-200 px-4 py-4 space-y-2 shadow-xl">
+        <div id="mobile-menu-drawer" class="hidden xl:hidden bg-white/95 backdrop-blur-lg border-t border-slate-200 px-4 py-4 space-y-2 shadow-xl">
             <a href="#beranda" data-i18n="nav_home" onclick="toggleMobileMenu(false)" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Beranda</a>
             <a href="#tentang" data-i18n="nav_about" onclick="toggleMobileMenu(false)" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Tentang Kami</a>
             <a href="#layanan" data-i18n="nav_services_mobile" onclick="toggleMobileMenu(false)" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Layanan Utama</a>
