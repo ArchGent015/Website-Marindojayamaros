@@ -31,6 +31,9 @@
     <script src="https://unpkg.com/lucide@latest"></script>
     <!-- QR Code Generator -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+    <!-- Vector PDF Generator (jsPDF + AutoTable) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
 
     <script>
         // Handler fallback gambar yang siap sebelum elemen <img> dirender di body
@@ -1411,6 +1414,47 @@
         body.cloud-pdf-view .a4-paper .has-form-mirror > .empty-print-mirror {
             display: none !important;
         }
+        @media (max-width: 640px) {
+            body.cloud-pdf-view {
+                background: #ffffff !important;
+                overflow-x: hidden !important;
+            }
+            body.cloud-pdf-view #view-editor {
+                padding: 0 !important;
+                margin: 0 !important;
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+            body.cloud-pdf-view .a4-paper {
+                width: 100% !important;
+                max-width: 100% !important;
+                min-height: auto !important;
+                padding: 14px 10px 24px 10px !important;
+                border-radius: 0 !important;
+                box-shadow: none !important;
+            }
+            body.cloud-pdf-view #company-header-right {
+                width: 100% !important;
+            }
+            body.cloud-pdf-view #company-header-right .has-form-mirror > .form-print-mirror,
+            body.cloud-pdf-view #company-header-right #inv-date-display,
+            body.cloud-pdf-view #company-header-right #inv-due-date-display {
+                min-width: 110px !important;
+                max-width: 100% !important;
+            }
+        }
+        #cloud-native-pdf-container {
+            display: none;
+        }
+        body.cloud-pdf-view.has-native-pdf-frame #cloud-native-pdf-container {
+            display: block;
+            width: 100%;
+            height: calc(100vh - 56px);
+            background: #334155;
+        }
+        body.cloud-pdf-view.has-native-pdf-frame #view-editor {
+            display: none !important;
+        }
         @media print {
             body.cloud-pdf-view {
                 background: #ffffff !important;
@@ -1720,13 +1764,20 @@
                     <div id="cloud-pdf-status" data-inv-i18n="cloud_pdf_loading" class="text-[11px] text-sky-300 truncate">Memuat dokumen PDF dari cloud...</div>
                 </div>
             </div>
-            <div class="flex items-center gap-2 shrink-0">
-                <button type="button" onclick="printInvoiceDocument()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold shadow-sm transition cursor-pointer">
+            <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                <button type="button" id="btn-open-vector-pdf" onclick="openVectorCloudPdf()" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold shadow-sm transition cursor-pointer">
+                    <i data-lucide="file-text" class="w-4 h-4"></i>
+                    <span>Buka File .PDF</span>
+                </button>
+                <button type="button" onclick="printInvoiceDocument()" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold shadow-sm transition cursor-pointer">
                     <i data-lucide="printer" class="w-4 h-4"></i>
-                    <span data-inv-i18n="cloud_pdf_print">Cetak / Simpan PDF</span>
+                    <span data-inv-i18n="cloud_pdf_print">Cetak</span>
                 </button>
             </div>
         </div>
+    </div>
+    <div id="cloud-native-pdf-container" class="no-print">
+        <iframe id="cloud-native-pdf-frame" title="Dokumen PDF PT. Marindo Jaya Maros" class="w-full h-full border-0"></iframe>
     </div>
 
     <header id="app-main-header" class="no-print h-14 bg-white border-b border-slate-200/90 sticky top-0 z-30 px-2.5 sm:px-6 flex items-center justify-between gap-1.5 sm:gap-3">
@@ -7564,6 +7615,319 @@
             }
         }
 
+        let cachedCloudPdfRecord = null;
+        let cachedVectorPdfBlobUrl = null;
+
+        async function buildVectorPdfBlob(record, modeOverride) {
+            if (!window.jspdf || !window.jspdf.jsPDF) return null;
+            const { jsPDF } = window.jspdf;
+            const pdf = new jsPDF({ orientation: 'portrait', unit: 'mm', format: [215, 330] });
+            const pageW = 215;
+            const margin = 13;
+            const contentW = pageW - margin * 2;
+            const mode = (modeOverride || record.docMode || 'INVOICE').toUpperCase();
+            const isEn = (typeof invoiceLang !== 'undefined' && invoiceLang === 'en');
+            const curr = record.currency === 'USD' ? 'USD' : 'IDR';
+            const currSym = curr === 'USD' ? '$' : 'Rp';
+
+            // Top accent line
+            pdf.setFillColor(10, 24, 43);
+            pdf.rect(0, 0, pageW, 2.2, 'F');
+
+            // Logo if loaded
+            let textStartX = margin;
+            try {
+                const logoImg = document.getElementById('company-logo-img');
+                if (logoImg && logoImg.complete && logoImg.naturalWidth > 0 && !logoImg.classList.contains('hidden')) {
+                    const c = document.createElement('canvas');
+                    c.width = logoImg.naturalWidth;
+                    c.height = logoImg.naturalHeight;
+                    c.getContext('2d').drawImage(logoImg, 0, 0);
+                    const logoData = c.toDataURL('image/png');
+                    const logoH = 14;
+                    const logoW = (logoImg.naturalWidth / logoImg.naturalHeight) * logoH;
+                    pdf.addImage(logoData, 'PNG', margin, 7, logoW, logoH);
+                    textStartX = margin + logoW + 4;
+                }
+            } catch (e) {}
+
+            // Company header left
+            pdf.setFont('helvetica', 'bold');
+            pdf.setFontSize(12);
+            pdf.setTextColor(10, 24, 43);
+            pdf.text('PT. MARINDO JAYA MAROS', textStartX, 11.5);
+            pdf.setFont('helvetica', 'normal');
+            pdf.setFontSize(7.5);
+            pdf.setTextColor(71, 85, 105);
+            pdf.text('Seafood Processing, Cold Storage & Export - Domestic', textStartX, 15.5);
+            pdf.text('Jl. Poros Makassar - Maros Km. 23, Kab. Maros, Sulawesi Selatan', textStartX, 19);
+            pdf.text('Telp: +62 811-445-888 | Email: marindojayamaros@gmail.com', textStartX, 22.5);
+
+            // Document title & metadata right
+            const modeTitleMap = {
+                INVOICE: 'INVOICE',
+                PACKING_LIST: 'PACKING LIST',
+                SURAT_JALAN: isEn ? 'DELIVERY ORDER' : 'SURAT JALAN',
+                KWITANSI: isEn ? 'OFFICIAL RECEIPT' : 'KWITANSI'
+            };
+            pdf.setFont('helvetica', 'bold');
+            pdf.setFontSize(15);
+            pdf.setTextColor(10, 24, 43);
+            pdf.text(modeTitleMap[mode] || mode, pageW - margin, 11.5, { align: 'right' });
+
+            pdf.setFont('helvetica', 'normal');
+            pdf.setFontSize(8.5);
+            pdf.setTextColor(51, 65, 85);
+            let metaY = 16.5;
+            pdf.text(`${isEn ? 'No' : 'No'}: ${record.invNumber || '-'}`, pageW - margin, metaY, { align: 'right' });
+            metaY += 4.2;
+            const dateDisplay = document.getElementById('inv-date-display')?.value || record.invDate || '-';
+            pdf.text(`${isEn ? 'Date' : 'Tanggal'}: ${dateDisplay}`, pageW - margin, metaY, { align: 'right' });
+            if (record.includeDueDate && record.invDueDate) {
+                metaY += 4.2;
+                const dueDisp = document.getElementById('inv-due-date-display')?.value || record.invDueDate;
+                pdf.text(`${isEn ? 'Due Date' : 'Jatuh Tempo'}: ${dueDisp}`, pageW - margin, metaY, { align: 'right' });
+            }
+            if (record.includePo && record.invPo) {
+                metaY += 4.2;
+                pdf.text(`PO: ${record.invPo}`, pageW - margin, metaY, { align: 'right' });
+            }
+
+            // Divider
+            let curY = Math.max(27, metaY + 3);
+            pdf.setDrawColor(10, 24, 43);
+            pdf.setLineWidth(0.6);
+            pdf.line(margin, curY, pageW - margin, curY);
+            curY += 5;
+
+            // Buyer & Shipping 2-column box
+            const halfW = (contentW - 4) / 2;
+            pdf.setFillColor(248, 250, 252);
+            pdf.setDrawColor(203, 213, 225);
+            pdf.setLineWidth(0.25);
+            pdf.roundedRect(margin, curY, halfW, 24, 1.5, 1.5, 'FD');
+            pdf.roundedRect(margin + halfW + 4, curY, halfW, 24, 1.5, 1.5, 'FD');
+
+            pdf.setFont('helvetica', 'bold');
+            pdf.setFontSize(8);
+            pdf.setTextColor(14, 116, 144);
+            pdf.text(isEn ? 'BILL TO / BUYER' : 'KEPADA / BUYER', margin + 3, curY + 4.5);
+            pdf.text(isEn ? 'SHIPPING INFO' : 'INFO PENGIRIMAN', margin + halfW + 7, curY + 4.5);
+
+            pdf.setFont('helvetica', 'bold');
+            pdf.setFontSize(8.5);
+            pdf.setTextColor(15, 23, 42);
+            pdf.text(String(record.custName || '-'), margin + 3, curY + 9);
+            pdf.setFont('helvetica', 'normal');
+            pdf.setFontSize(7.5);
+            pdf.setTextColor(71, 85, 105);
+            const addrLines = pdf.splitTextToSize(String(record.custAddress || '-'), halfW - 6).slice(0, 2);
+            pdf.text(addrLines, margin + 3, curY + 13);
+            if (record.custContact) pdf.text(String(record.custContact), margin + 3, curY + 21.5);
+
+            pdf.setFont('helvetica', 'normal');
+            pdf.setFontSize(7.8);
+            pdf.setTextColor(51, 65, 85);
+            pdf.text(`${isEn ? 'Destination' : 'Tujuan'}: ${record.shipDestination || '-'}`, margin + halfW + 7, curY + 9);
+            pdf.text(`Voyage: ${record.shipVoyage || '-'}`, margin + halfW + 7, curY + 13.5);
+            pdf.text(`${isEn ? 'Fleet' : 'Armada'}: ${record.shipMethod || '-'}`, margin + halfW + 7, curY + 18);
+            pdf.text(`${isEn ? 'Container/Seal' : 'Kontainer/Seal'}: ${record.shipNotes || '-'}`, margin + halfW + 7, curY + 22);
+
+            curY += 28;
+
+            // Items table
+            const showPrice = mode === 'INVOICE' || mode === 'KWITANSI';
+            const showNet = record.includeMcNet !== false;
+            const showNetW = record.includeNetWeight !== false;
+            const headRow = ['No', 'Description of Goods', 'Spec / Size', 'Qty', 'Unit'];
+            if (showNet) headRow.push('Net');
+            if (showNetW) headRow.push('Net Weight');
+            if (showPrice) {
+                headRow.push('Unit Price');
+                headRow.push('Total');
+            }
+
+            const bodyRows = [];
+            let rowNo = 1;
+            (record.items || []).forEach((prod) => {
+                const variants = Array.isArray(prod.variants) && prod.variants.length ? prod.variants : [prod];
+                variants.forEach((v, vIdx) => {
+                    const qty = Number(v.qty) || 0;
+                    const mcNet = Number(v.mcNet) || 0;
+                    const unit = v.unit || 'Box';
+                    const nw = (unit === 'Kg' || unit === 'Ton' || unit === 'Ekor') ? qty : (showNet ? qty * mcNet : (Number(v.manualNetWeight) || 0));
+                    const price = Number(v.price) || 0;
+                    const baseQty = (unit === 'Kg' || unit === 'Ton' || unit === 'Ekor' || !showNet) ? (nw || qty) : nw;
+                    const rowTot = (unit === 'Kg' || unit === 'Ekor') ? qty * price : (nw > 0 ? nw * price : qty * price);
+                    const row = [
+                        vIdx === 0 ? String(rowNo++) : '',
+                        vIdx === 0 ? String(prod.name || '-') : '',
+                        String(v.spec || '-'),
+                        qty ? qty.toLocaleString('id-ID') : '0',
+                        unit
+                    ];
+                    if (showNet) row.push(mcNet ? `${mcNet} Kg` : '-');
+                    if (showNetW) row.push(`${formatWeightNumber(nw)} ${unit === 'Ekor' ? 'Ekor' : 'Kg'}`);
+                    if (showPrice) {
+                        row.push(`${currSym} ${formatPlainNumber(price, curr)}`);
+                        row.push(`${currSym} ${formatPlainNumber(rowTot, curr)}`);
+                    }
+                    bodyRows.push(row);
+                });
+            });
+
+            pdf.autoTable({
+                startY: curY,
+                margin: { left: margin, right: margin },
+                head: [headRow],
+                body: bodyRows,
+                theme: 'grid',
+                styles: { fontSize: 7.5, cellPadding: 2, textColor: [15, 23, 42], lineColor: [203, 213, 225], lineWidth: 0.2 },
+                headStyles: { fillColor: [10, 24, 43], textColor: 255, fontStyle: 'bold', halign: 'center' },
+                columnStyles: { 0: { halign: 'center', cellWidth: 9 }, 3: { halign: 'center' }, 4: { halign: 'center' } }
+            });
+
+            curY = pdf.lastAutoTable.finalY + 6;
+
+            // Totals & Payment + QR Signature
+            const leftX = margin;
+            const rightX = pageW - margin;
+            let sigY = curY;
+
+            if (showPrice) {
+                const totalsX = margin + contentW * 0.56;
+                const drawSumRow = (lbl, val, bold = false) => {
+                    pdf.setFont('helvetica', bold ? 'bold' : 'normal');
+                    pdf.setFontSize(bold ? 9 : 8);
+                    pdf.setTextColor(bold ? 10 : 51, bold ? 24 : 65, bold ? 43 : 85);
+                    pdf.text(lbl, totalsX, curY);
+                    pdf.text(val, rightX, curY, { align: 'right' });
+                    curY += 4.5;
+                };
+                drawSumRow('Subtotal', `${currSym} ${formatPlainNumber(record.subtotal || 0, curr)}`);
+                if (record.includeDiscount && Number(record.discount) > 0) drawSumRow(isEn ? 'Discount' : 'Diskon', `- ${currSym} ${formatPlainNumber(record.discount, curr)}`);
+                if (record.includeFreight && Number(record.freightCost) > 0) drawSumRow(isEn ? 'Freight' : 'Ongkos Kirim', `${currSym} ${formatPlainNumber(record.freightCost, curr)}`);
+                if (record.includePpn && Number(record.ppnAmount) > 0) drawSumRow('PPN (11%)', `${currSym} ${formatPlainNumber(record.ppnAmount, curr)}`);
+                drawSumRow('GRAND TOTAL', `${currSym} ${formatPlainNumber(record.grandTotal || 0, curr)}`, true);
+                if (record.includeDp && Number(record.dpAmount) > 0) {
+                    drawSumRow('DP / Paid', `${currSym} ${formatPlainNumber(record.dpAmount, curr)}`);
+                    drawSumRow(isEn ? 'Balance Due' : 'Sisa Tagihan', `${currSym} ${formatPlainNumber(record.balanceDue || 0, curr)}`, true);
+                }
+                sigY = curY + 6;
+            }
+
+            // Bank Info on left
+            let bankY = Math.max(curY - 12, pdf.lastAutoTable.finalY + 6);
+            if (showPrice && record.bankName) {
+                pdf.setFont('helvetica', 'bold');
+                pdf.setFontSize(8);
+                pdf.setTextColor(10, 24, 43);
+                pdf.text(isEn ? 'PAYMENT DETAILS' : 'INFORMASI PEMBAYARAN', leftX, bankY);
+                pdf.setFont('helvetica', 'normal');
+                pdf.setFontSize(7.5);
+                pdf.setTextColor(51, 65, 85);
+                pdf.text(`${record.bankName} ${record.bankSwift ? '(' + record.bankSwift + ')' : ''}`, leftX, bankY + 4);
+                pdf.text(`No. Rek: ${record.bankAccount || '-'}`, leftX, bankY + 8);
+                pdf.text(`A/N: ${record.bankHolder || '-'}`, leftX, bankY + 12);
+            }
+
+            // QR Signature on bottom right
+            const qrCenterX = rightX - 24;
+            pdf.setFont('helvetica', 'normal');
+            pdf.setFontSize(8);
+            pdf.setTextColor(71, 85, 105);
+            pdf.text(`Maros, ${dateDisplay}`, qrCenterX, sigY, { align: 'center' });
+            pdf.setFont('helvetica', 'bold');
+            pdf.setTextColor(10, 24, 43);
+            pdf.text('PT. MARINDO JAYA MAROS', qrCenterX, sigY + 4, { align: 'center' });
+
+            const qrImgEl = document.querySelector('#ttd-qr-box img');
+            if (qrImgEl && qrImgEl.src) {
+                pdf.addImage(qrImgEl.src, 'PNG', qrCenterX - 10, sigY + 6, 20, 20);
+            }
+            pdf.setFont('helvetica', 'normal');
+            pdf.setFontSize(6.5);
+            pdf.setTextColor(3, 105, 161);
+            pdf.text(isEn ? 'Electronically Signed' : 'Ditandatangani Secara Elektronik', qrCenterX, sigY + 28.5, { align: 'center' });
+
+            pdf.setFont('helvetica', 'bold');
+            pdf.setFontSize(8.5);
+            pdf.setTextColor(10, 24, 43);
+            pdf.text(String(record.signName || 'H. HERMAN R').toUpperCase(), qrCenterX, sigY + 34, { align: 'center' });
+            pdf.setFont('helvetica', 'normal');
+            pdf.setFontSize(7.5);
+            pdf.setTextColor(71, 85, 105);
+            pdf.text(String(record.signTitle || (isEn ? 'Director' : 'Direktur')), qrCenterX, sigY + 38, { align: 'center' });
+
+            // Optional Page 2: Container Attachment
+            if (record.includeContainerLampiran && Array.isArray(record.containerStowageRows) && record.containerStowageRows.length > 0) {
+                pdf.addPage([215, 330], 'portrait');
+                pdf.setFont('helvetica', 'bold');
+                pdf.setFontSize(12);
+                pdf.setTextColor(10, 24, 43);
+                pdf.text(isEn ? 'CONTAINER STOWAGE ATTACHMENT' : 'LAMPIRAN SUSUNAN BARANG DALAM KONTAINER', margin, 16);
+                pdf.setFont('helvetica', 'normal');
+                pdf.setFontSize(8.5);
+                pdf.text(`No: ${record.invNumber || '-'}  |  Buyer: ${record.custName || '-'}`, margin, 22);
+                const cRows = record.containerStowageRows.map((r, i) => [
+                    String(i + 1),
+                    String(r.tier || '-'),
+                    String(r.productName || '-'),
+                    String(r.size || '-'),
+                    String(r.jumlah || 0),
+                    String(r.unit || 'Box')
+                ]);
+                pdf.autoTable({
+                    startY: 27,
+                    margin: { left: margin, right: margin },
+                    head: [['No', 'Tier', 'Product', 'Size', 'Qty', 'Unit']],
+                    body: cRows,
+                    theme: 'grid',
+                    styles: { fontSize: 8, cellPadding: 2 }
+                });
+            }
+
+            return pdf.output('blob');
+        }
+
+        window.openVectorCloudPdf = async function() {
+            const btn = document.getElementById('btn-open-vector-pdf');
+            if (!cachedCloudPdfRecord) {
+                showToast('Data dokumen belum siap.', 'warning');
+                return;
+            }
+            if (btn) btn.disabled = true;
+            try {
+                let blobUrl = cachedVectorPdfBlobUrl;
+                if (!blobUrl) {
+                    const blob = await buildVectorPdfBlob(cachedCloudPdfRecord);
+                    if (blob) {
+                        blobUrl = URL.createObjectURL(blob);
+                        cachedVectorPdfBlobUrl = blobUrl;
+                    }
+                }
+                if (blobUrl) {
+                    const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+                    if (isMobile) {
+                        const a = document.createElement('a');
+                        const safeNo = String(cachedCloudPdfRecord.invNumber || 'DOKUMEN').replace(/[\/:*?"<>|\s]+/g, '_');
+                        a.href = blobUrl;
+                        a.download = `${cachedCloudPdfRecord.docMode || 'INVOICE'}_${safeNo}.pdf`;
+                        a.target = '_blank';
+                        document.body.appendChild(a);
+                        a.click();
+                        a.remove();
+                    } else {
+                        window.open(blobUrl, '_blank');
+                    }
+                } else {
+                    printInvoiceDocument();
+                }
+            } finally {
+                if (btn) btn.disabled = false;
+            }
+        };
+
         window.loadCloudPdfDocumentView = async function(db, appId, docKeySafe, getDoc, doc, docParam, modeParam) {
             const statusEl = document.getElementById('cloud-pdf-status');
             if (!docParam) {
@@ -7594,7 +7958,24 @@
                 updateElectronicSignatureQR();
                 updatePrintTimestamp();
 
-                if (statusEl) statusEl.textContent = `Dokumen ${docParam} terverifikasi • Siap dicetak / disimpan PDF`;
+                cachedCloudPdfRecord = { ...data, docMode: targetMode };
+                if (statusEl) statusEl.textContent = `Dokumen ${docParam} terverifikasi`;
+                setTimeout(async () => {
+                    try {
+                        const pdfBlob = await buildVectorPdfBlob(cachedCloudPdfRecord, targetMode);
+                        if (pdfBlob) {
+                            cachedVectorPdfBlobUrl = URL.createObjectURL(pdfBlob);
+                            const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+                            const frame = document.getElementById('cloud-native-pdf-frame');
+                            if (!isMobile && frame) {
+                                frame.src = cachedVectorPdfBlobUrl;
+                                document.body.classList.add('has-native-pdf-frame');
+                            }
+                        }
+                    } catch (pdfErr) {
+                        console.warn('Vector PDF preview skip:', pdfErr);
+                    }
+                }, 150);
             } catch (err) {
                 console.error('Cloud PDF load error:', err);
                 const msg = (err && (err.code === 'permission-denied' || String(err.message).includes('permission')))
