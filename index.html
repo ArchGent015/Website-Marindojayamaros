@@ -71,6 +71,7 @@
     </script>
 
     <style>
+        html, body { max-width: 100%; overflow-x: clip; }
         html, body {
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
@@ -150,9 +151,9 @@
         <!-- Indikator Progres Scroll -->
         <div id="scroll-progress-bar" aria-hidden="true" class="absolute bottom-0 left-0 right-0 h-[3px] bg-gradient-to-r from-navy-950 via-ocean-500 to-cyan-400 pointer-events-none z-50"></div>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-16 sm:h-[74px] gap-4 lg:gap-10 xl:gap-14">
+            <div class="flex items-center justify-between h-16 sm:h-[74px] gap-2 sm:gap-4 lg:gap-10 xl:gap-14">
                 <!-- Brand & Logo -->
-                <a href="#beranda" class="inline-flex items-center gap-2.5 sm:gap-3 shrink-0 whitespace-nowrap group">
+                <a href="#beranda" class="inline-flex items-center gap-2 sm:gap-3 min-w-0 flex-1 lg:flex-initial group">
                     <div class="w-10 h-10 sm:w-11 sm:h-11 flex items-center justify-center overflow-hidden shrink-0">
                         <img id="nav-logo-img" src="LOGO MARINDO.png" onerror="this.classList.add('hidden'); document.getElementById('nav-logo-fallback').classList.remove('hidden');" alt="Logo PT. Marindo Jaya Maros" class="w-full h-full object-contain">
                         <div id="nav-logo-fallback" class="hidden w-full h-full flex items-center justify-center">
@@ -182,9 +183,9 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="leading-tight shrink-0 whitespace-nowrap">
-                        <span style="white-space: nowrap; word-break: keep-all; overflow-wrap: normal;" class="font-display font-extrabold text-[11px] sm:text-sm md:text-[15px] xl:text-base tracking-tight text-navy-950 inline-block whitespace-nowrap shrink-0">PT. MARINDO JAYA MAROS</span>
-                        <span class="text-[9.5px] sm:text-[11px] font-semibold text-ocean-600 tracking-wide block whitespace-nowrap">Seafood Processing, Cold Storage &amp; Export - Domestic</span>
+                    <div class="leading-tight min-w-0 flex-1 lg:flex-initial">
+                        <span class="font-display font-extrabold text-[11px] sm:text-sm md:text-[15px] xl:text-base tracking-tight text-navy-950 block truncate">PT. MARINDO JAYA MAROS</span>
+                        <span class="text-[9px] sm:text-[11px] font-semibold text-ocean-600 tracking-wide block truncate">Seafood Processing, Cold Storage &amp; Export - Domestic</span>
                     </div>
                 </a>
 
@@ -200,7 +201,7 @@
                 </nav>
 
                 <!-- Tombol Aksi, Switcher Bahasa & Mobile Menu -->
-                <div class="flex items-center gap-2.5 sm:gap-3.5 shrink-0">
+                <div class="flex items-center gap-1.5 sm:gap-3 shrink-0">
                     <!-- Language Switcher ID / EN -->
                     <div role="group" aria-label="Pilih Bahasa" class="inline-flex items-center gap-0.5 p-1 rounded-xl bg-slate-100 border border-slate-200/90 text-[11px] font-bold">
                         <button type="button" data-lang-btn="id" onclick="setLanguage('id')" class="lang-switch-btn px-2.5 py-1 rounded-lg border border-navy-950 bg-navy-950 text-white shadow-2xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 transition cursor-pointer">ID</button>
@@ -209,7 +210,7 @@
 
                     <span class="hidden sm:block h-6 w-px bg-slate-200 mx-0.5" aria-hidden="true"></span>
 
-                    <button type="button" onclick="openLoginBranchModal()" class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-[13px] font-bold border border-navy-950 bg-navy-950 hover:bg-ocean-600 hover:border-ocean-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/50 text-white shadow-2xs transition-all whitespace-nowrap cursor-pointer">
+                    <button type="button" onclick="openLoginBranchModal()" class="inline-flex items-center gap-2 px-2.5 sm:px-4 py-1.5 sm:py-2 rounded-xl text-[11px] sm:text-[13px] font-bold border border-navy-950 bg-navy-950 hover:bg-ocean-600 hover:border-ocean-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/50 text-white shadow-2xs transition-all whitespace-nowrap cursor-pointer">
                         <i data-lucide="lock" class="w-3.5 h-3.5 text-ocean-400"></i>
                         <span data-i18n="btn_system_login">Login</span>
                     </button>
@@ -871,9 +872,9 @@
 
     <footer class="bg-navy-950 text-slate-300 border-t border-white/10 py-8">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-            <div class="text-center sm:text-left shrink-0 whitespace-nowrap">
-                <p style="white-space: nowrap; word-break: keep-all; overflow-wrap: normal;" class="font-display font-extrabold text-white text-xs sm:text-sm md:text-base tracking-tight inline-block whitespace-nowrap shrink-0">PT. MARINDO JAYA MAROS</p>
-                <p class="text-ocean-300 font-medium mt-0.5 whitespace-nowrap">Seafood Processing, Cold Storage &amp; Export - Domestic</p>
+            <div class="text-center sm:text-left min-w-0">
+                <p class="font-display font-extrabold text-white text-xs sm:text-sm md:text-base tracking-tight">PT. MARINDO JAYA MAROS</p>
+                <p class="text-ocean-300 font-medium mt-0.5 text-[11px] sm:text-xs">Seafood Processing, Cold Storage &amp; Export - Domestic</p>
             </div>
             <div class="flex flex-wrap items-center justify-center gap-5">
                 <a href="#tentang" data-i18n="footer_about" class="hover:text-white transition">Tentang</a>
