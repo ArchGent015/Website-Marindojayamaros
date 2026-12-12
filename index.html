@@ -1,0 +1,2836 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT. MARINDO JAYA MAROS — Seafood Processing, Cold Storage & Export - Domestic</title>
+    <meta name="description" content="PT. Marindo Jaya Maros — Mitra terpercaya pengolahan hasil laut beku (Seafood Processing), penyimpanan rantai dingin (Cold Storage), dan distribusi ekspor maupun domestik dari Sulawesi Selatan.">
+    <meta name="keywords" content="PT Marindo Jaya Maros, Cold Storage Maros, Seafood Processing Sulawesi Selatan, Ekspor Ikan Beku Makassar, Cephalopoda, Pelagic, Demersal, Vannamei Shrimp">
+    <meta name="author" content="PT. Marindo Jaya Maros">
+    <meta name="theme-color" content="#0a182b">
+
+    <!-- Open Graph / WhatsApp & Social Media Share Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="PT. MARINDO JAYA MAROS">
+    <meta property="og:title" content="PT. MARINDO JAYA MAROS — Seafood Processing, Cold Storage & Export - Domestic">
+    <meta property="og:description" content="Pengolahan produk perikanan beku standar ekspor & domestik, fasilitas Cold Storage -25°C, dan logistik rantai dingin terintegrasi di Maros, Sulawesi Selatan.">
+    <meta property="og:locale" content="id_ID">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PT. MARINDO JAYA MAROS — Seafood Processing & Cold Storage">
+    <meta name="twitter:description" content="Mitra terpercaya pengolahan hasil laut, Cold Storage, dan distribusi ekspor & domestik dari Sulawesi Selatan.">
+
+    <!-- Favicon Logo Asli PT. Marindo Jaya Maros (dengan fallback SVG otomatis) -->
+    <link id="dynamic-favicon" rel="icon" type="image/png" href="LOGO MARINDO.png">
+    <link rel="shortcut icon" type="image/png" href="LOGO MARINDO.png">
+    <link rel="apple-touch-icon" href="LOGO MARINDO.png">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Manrope & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Manrope', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            50: '#f0f5fa',
+                            100: '#dce7f3',
+                            200: '#bed4ea',
+                            300: '#92b7dc',
+                            400: '#5f92ca',
+                            500: '#3b74b8',
+                            600: '#2a5a9a',
+                            700: '#23497d',
+                            800: '#1e3e68',
+                            900: '#102642',
+                            950: '#0a182b',
+                        },
+                        ocean: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html, body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+        }
+        body {
+            font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+        }
+        .glass-card {
+            background: linear-gradient(155deg, rgba(15, 35, 62, 0.78) 0%, rgba(15, 35, 62, 0.58) 100%);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            box-shadow:
+                0 25px 50px -12px rgba(2, 6, 23, 0.55),
+                inset 0 1px 0 0 rgba(255, 255, 255, 0.16);
+        }
+        .hero-grid-pattern {
+            background-image:
+                linear-gradient(to right, rgba(186, 230, 253, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(186, 230, 253, 0.06) 1px, transparent 1px);
+            background-size: 40px 40px;
+            mask-image: radial-gradient(ellipse 75% 70% at 65% 40%, #000 35%, transparent 100%);
+            -webkit-mask-image: radial-gradient(ellipse 75% 70% at 65% 40%, #000 35%, transparent 100%);
+        }
+
+        /* Animasi Scroll Reveal Halus & Teks Tetap Tajam */
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+                        transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-on-scroll.reveal-left {
+            transform: translateX(-24px);
+        }
+        .reveal-on-scroll.reveal-right {
+            transform: translateX(24px);
+        }
+        .reveal-on-scroll.reveal-scale {
+            transform: scale(0.96) translateY(16px);
+        }
+        .reveal-on-scroll.is-visible {
+            opacity: 1;
+            transform: none;
+        }
+        .reveal-delay-100 { transition-delay: 100ms; }
+        .reveal-delay-200 { transition-delay: 200ms; }
+        .reveal-delay-300 { transition-delay: 300ms; }
+        .reveal-delay-400 { transition-delay: 400ms; }
+        .reveal-delay-500 { transition-delay: 500ms; }
+
+        /* Scroll Progress Bar */
+        #scroll-progress-bar {
+            transform-origin: left center;
+            transform: scaleX(0);
+            transition: transform 80ms linear;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .reveal-on-scroll {
+                opacity: 1 !important;
+                transform: none !important;
+                transition: none !important;
+            }
+            #scroll-progress-bar {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden selection:bg-navy-900 selection:text-white">
+
+    <!-- ===================================================================== -->
+    <!-- NAVBAR UTAMA                                                          -->
+    <!-- ===================================================================== -->
+    <header id="main-navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-lg border-b border-slate-200 transition-all duration-200 relative">
+        <!-- Indikator Progres Scroll -->
+        <div id="scroll-progress-bar" aria-hidden="true" class="absolute bottom-0 left-0 right-0 h-[3px] bg-gradient-to-r from-navy-950 via-ocean-500 to-cyan-400 pointer-events-none z-50"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-[74px] gap-4 lg:gap-10 xl:gap-14">
+                <!-- Brand & Logo -->
+                <a href="#beranda" class="inline-flex items-center gap-2.5 sm:gap-3 shrink-0 whitespace-nowrap group">
+                    <div class="w-10 h-10 sm:w-11 sm:h-11 flex items-center justify-center overflow-hidden shrink-0">
+                        <img id="nav-logo-img" src="LOGO MARINDO.png" onerror="this.classList.add('hidden'); document.getElementById('nav-logo-fallback').classList.remove('hidden');" alt="Logo PT. Marindo Jaya Maros" class="w-full h-full object-contain">
+                        <div id="nav-logo-fallback" class="hidden w-full h-full flex items-center justify-center">
+                            <!-- Emblem Logo PT. Marindo Jaya Maros -->
+                            <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo PT. Marindo Jaya Maros">
+                                <defs>
+                                    <linearGradient id="mjmShield" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#0a182b"/>
+                                        <stop offset="55%" stop-color="#1e3e68"/>
+                                        <stop offset="100%" stop-color="#0284c7"/>
+                                    </linearGradient>
+                                    <linearGradient id="mjmWave" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#38bdf8"/>
+                                        <stop offset="100%" stop-color="#bae6fd"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect x="4" y="4" width="112" height="112" rx="24" fill="url(#mjmShield)"/>
+                                <circle cx="60" cy="60" r="46" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2"/>
+                                <!-- Siluet Ikan & Jangkar Maritim -->
+                                <path d="M26 52 C42 34, 72 34, 92 48 C76 54, 52 54, 34 62 L22 68 L27 56 L20 46 Z" fill="#ffffff"/>
+                                <circle cx="78" cy="46" r="2.6" fill="#0a182b"/>
+                                <!-- Gelombang Laut -->
+                                <path d="M22 76 Q38 68, 54 76 T86 76 T98 74" fill="none" stroke="url(#mjmWave)" stroke-width="4.5" stroke-linecap="round"/>
+                                <path d="M26 88 Q42 81, 58 88 T92 88" fill="none" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="3.5" stroke-linecap="round"/>
+                                <!-- Monogram MJM -->
+                                <text x="60" y="103" text-anchor="middle" fill="#ffffff" font-family="Manrope, sans-serif" font-weight="800" font-size="13" letter-spacing="1.5">MJM</text>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="leading-tight shrink-0 whitespace-nowrap">
+                        <span style="white-space: nowrap; word-break: keep-all; overflow-wrap: normal;" class="font-display font-extrabold text-[11px] sm:text-sm md:text-[15px] xl:text-base tracking-tight text-navy-950 inline-block whitespace-nowrap shrink-0">PT. MARINDO JAYA MAROS</span>
+                        <span class="text-[9.5px] sm:text-[11px] font-semibold text-ocean-600 tracking-wide block whitespace-nowrap">Seafood Processing, Cold Storage &amp; Export - Domestic</span>
+                    </div>
+                </a>
+
+                <!-- Menu Navigasi Desktop -->
+                <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-1 xl:gap-2 text-[13px] font-semibold text-slate-600 shrink-0 lg:ml-6 xl:ml-10">
+                    <a href="#beranda" data-nav-link="beranda" data-i18n="nav_home" class="nav-link px-3 py-2 rounded-xl border border-transparent hover:border-slate-200 hover:text-navy-950 hover:bg-slate-100/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 focus-visible:border-ocean-400 transition-all whitespace-nowrap">Beranda</a>
+                    <a href="#tentang" data-nav-link="tentang" data-i18n="nav_about" class="nav-link px-3.5 py-2 rounded-xl border border-transparent hover:border-slate-200 hover:text-navy-950 hover:bg-slate-100/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 focus-visible:border-ocean-400 transition-all whitespace-nowrap">Tentang Kami</a>
+                    <a href="#layanan" data-nav-link="layanan" data-i18n="nav_services" class="nav-link px-3.5 py-2 rounded-xl border border-transparent hover:border-slate-200 hover:text-navy-950 hover:bg-slate-100/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 focus-visible:border-ocean-400 transition-all whitespace-nowrap">Layanan</a>
+                    <a href="#fasilitas" data-nav-link="fasilitas" data-i18n="nav_facilities" class="nav-link px-3.5 py-2 rounded-xl border border-transparent hover:border-slate-200 hover:text-navy-950 hover:bg-slate-100/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 focus-visible:border-ocean-400 transition-all whitespace-nowrap">Fasilitas &amp; Mutu</a>
+                    <a href="#produk" data-nav-link="produk" data-i18n="nav_products" class="nav-link px-3.5 py-2 rounded-xl border border-transparent hover:border-slate-200 hover:text-navy-950 hover:bg-slate-100/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 focus-visible:border-ocean-400 transition-all whitespace-nowrap">Komoditas</a>
+                    <a href="#galeri" data-nav-link="galeri" data-i18n="nav_gallery" class="nav-link px-3.5 py-2 rounded-xl border border-transparent hover:border-slate-200 hover:text-navy-950 hover:bg-slate-100/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 focus-visible:border-ocean-400 transition-all whitespace-nowrap">Galeri</a>
+                    <a href="#kontak" data-nav-link="kontak" data-i18n="nav_contact" class="nav-link px-3.5 py-2 rounded-xl border border-transparent hover:border-slate-200 hover:text-navy-950 hover:bg-slate-100/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 focus-visible:border-ocean-400 transition-all whitespace-nowrap">Kontak</a>
+                </nav>
+
+                <!-- Tombol Aksi, Switcher Bahasa & Mobile Menu -->
+                <div class="flex items-center gap-2.5 sm:gap-3.5 shrink-0">
+                    <!-- Language Switcher ID / EN -->
+                    <div role="group" aria-label="Pilih Bahasa" class="inline-flex items-center gap-0.5 p-1 rounded-xl bg-slate-100 border border-slate-200/90 text-[11px] font-bold">
+                        <button type="button" data-lang-btn="id" onclick="setLanguage('id')" class="lang-switch-btn px-2.5 py-1 rounded-lg border border-navy-950 bg-navy-950 text-white shadow-2xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 transition cursor-pointer">ID</button>
+                        <button type="button" data-lang-btn="en" onclick="setLanguage('en')" class="lang-switch-btn px-2.5 py-1 rounded-lg border border-transparent text-slate-600 hover:text-navy-950 hover:border-slate-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 transition cursor-pointer">EN</button>
+                    </div>
+
+                    <span class="hidden sm:block h-6 w-px bg-slate-200 mx-0.5" aria-hidden="true"></span>
+
+                    <button type="button" onclick="openLoginBranchModal()" class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-[13px] font-bold border border-navy-950 bg-navy-950 hover:bg-ocean-600 hover:border-ocean-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/50 text-white shadow-2xs transition-all whitespace-nowrap cursor-pointer">
+                        <i data-lucide="lock" class="w-3.5 h-3.5 text-ocean-400"></i>
+                        <span data-i18n="btn_system_login">Login</span>
+                    </button>
+                    <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-expanded="false" aria-label="Buka Menu Navigasi" class="lg:hidden p-2 rounded-xl border border-slate-200/90 bg-slate-50/70 text-slate-700 hover:bg-slate-100 hover:border-slate-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 transition cursor-pointer">
+                        <i id="mobile-menu-icon" data-lucide="menu" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dropdown Menu Mobile -->
+        <div id="mobile-menu-drawer" class="hidden lg:hidden bg-white/95 backdrop-blur-lg border-t border-slate-200 px-4 py-4 space-y-2 shadow-xl">
+            <a href="#beranda" data-i18n="nav_home" onclick="toggleMobileMenu(false)" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Beranda</a>
+            <a href="#tentang" data-i18n="nav_about" onclick="toggleMobileMenu(false)" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Tentang Kami</a>
+            <a href="#layanan" data-i18n="nav_services_mobile" onclick="toggleMobileMenu(false)" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Layanan Utama</a>
+            <a href="#fasilitas" data-i18n="nav_facilities" onclick="toggleMobileMenu(false)" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Fasilitas &amp; Mutu</a>
+            <a href="#produk" data-i18n="nav_products" onclick="toggleMobileMenu(false)" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Komoditas Produk</a>
+            <a href="#galeri" data-i18n="nav_gallery" onclick="toggleMobileMenu(false)" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Galeri</a>
+            <a href="#kontak" data-i18n="nav_contact_mobile" onclick="toggleMobileMenu(false)" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Kontak &amp; Lokasi</a>
+            <div class="pt-3 mt-1 border-t border-slate-200/80">
+                <button type="button" onclick="toggleMobileMenu(false); openLoginBranchModal();" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold bg-navy-950 text-white cursor-pointer">
+                    <i data-lucide="log-in" class="w-4 h-4 text-ocean-400"></i>
+                    <span data-i18n="btn_enter_portal_system">Masuk ke Portal Sistem</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- HERO SECTION                                                          -->
+    <!-- ===================================================================== -->
+    <section id="beranda" class="relative overflow-hidden bg-gradient-to-br from-navy-950 via-[#0d223e] to-navy-800 text-white">
+        <div class="absolute inset-0 hero-grid-pattern pointer-events-none"></div>
+        <div id="hero-parallax-orbs" class="absolute inset-0 pointer-events-none transition-transform duration-150 ease-out will-change-transform">
+            <div class="absolute -top-28 -right-24 w-[28rem] h-[28rem] rounded-full bg-ocean-500/20 blur-3xl"></div>
+            <div class="absolute top-1/2 left-1/3 w-72 h-72 rounded-full bg-cyan-400/10 blur-3xl"></div>
+            <div class="absolute -bottom-24 -left-16 w-80 h-80 rounded-full bg-sky-500/15 blur-3xl"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Kolom Kiri -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-xs font-semibold text-ocean-100 shadow-sm">
+                        <span class="relative flex h-2 w-2">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
+                        </span>
+                        <span data-i18n="hero_badge">Seafood Processing, Cold Storage &amp; Export - Domestic</span>
+                    </div>
+
+                    <h1 data-i18n-html="hero_title" class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[54px] tracking-tight leading-[1.12] text-white">
+                        Mitra Terpercaya Pengolahan Hasil Laut &amp; <span class="text-sky-300">Cold Storage</span>
+                    </h1>
+
+                    <p data-i18n="hero_desc" class="text-base sm:text-[17px] text-slate-100 leading-relaxed max-w-2xl font-normal">
+                        PT. Marindo Jaya Maros menghadirkan standar mutu tinggi dalam pengolahan produk perikanan beku, penyimpanan rantai dingin berkapasitas besar, serta distribusi ekspor dan domestik yang tepat waktu.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-3.5 pt-2">
+                        <a href="#produk" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-sm font-bold bg-gradient-to-r from-ocean-600 to-ocean-500 hover:from-ocean-500 hover:to-sky-400 text-white shadow-lg shadow-ocean-950/40 ring-1 ring-white/20 transition-all duration-200 hover:-translate-y-0.5">
+                            <span data-i18n="hero_cta_products">Lihat Komoditas Produk</span>
+                            <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#kontak" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-sm font-bold bg-white/10 hover:bg-white/15 text-white border border-white/20 backdrop-blur-xs transition-all duration-200 hover:-translate-y-0.5">
+                            <i data-lucide="message-square" class="w-4 h-4 text-ocean-300"></i>
+                            <span data-i18n="hero_cta_quote">Minta Penawaran Harga</span>
+                        </a>
+                    </div>
+
+                    <!-- Highlight Keunggulan Singkat -->
+                    <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-6 border-t border-white/15 max-w-xl">
+                        <div class="reveal-on-scroll reveal-scale reveal-delay-100 rounded-2xl bg-white/[0.04] border border-white/10 px-3.5 py-3">
+                            <p class="font-display font-extrabold text-xl sm:text-2xl text-white">-25°C</p>
+                            <p data-i18n="hero_stat_1" class="text-[11px] sm:text-xs text-navy-200 mt-0.5">Cold Storage Terkontrol</p>
+                        </div>
+                        <div class="reveal-on-scroll reveal-scale reveal-delay-200 rounded-2xl bg-white/[0.04] border border-white/10 px-3.5 py-3">
+                            <p class="font-display font-extrabold text-xl sm:text-2xl text-sky-300">23+</p>
+                            <p data-i18n="hero_stat_2" class="text-[11px] sm:text-xs text-navy-200 mt-0.5">Komoditas Laut Pilihan</p>
+                        </div>
+                        <div class="reveal-on-scroll reveal-scale reveal-delay-300 rounded-2xl bg-white/[0.04] border border-white/10 px-3.5 py-3">
+                            <p class="font-display font-extrabold text-xl sm:text-2xl text-white">B2B</p>
+                            <p data-i18n="hero_stat_3" class="text-[11px] sm:text-xs text-navy-200 mt-0.5">Ekspor &amp; Antar Pulau</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Kartu Fasilitas Terintegrasi -->
+                <div class="lg:col-span-5 reveal-on-scroll reveal-right reveal-delay-200">
+                    <div class="glass-card border border-white/15 rounded-3xl p-6 sm:p-8 space-y-6">
+                        <div class="flex items-center justify-between border-b border-white/15 pb-4">
+                            <div>
+                                <p data-i18n="hero_card_kicker" class="text-[11px] uppercase tracking-widest text-ocean-300 font-bold">Standar Operasional</p>
+                                <h2 data-i18n="hero_card_title" class="font-display font-bold text-lg text-white mt-0.5">Kualitas &amp; Ketertelusuran</h2>
+                            </div>
+                            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-ocean-500/25 to-sky-400/10 border border-ocean-300/30 flex items-center justify-center text-sky-300 shadow-inner">
+                                <i data-lucide="snowflake" class="w-6 h-6"></i>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4 text-sm">
+                            <div class="flex items-start gap-3.5 p-2.5 -mx-2.5 rounded-2xl hover:bg-white/[0.05] transition-colors">
+                                <div class="w-9 h-9 rounded-xl bg-ocean-500/15 border border-white/10 flex items-center justify-center shrink-0 text-sky-300 mt-0.5">
+                                    <i data-lucide="factory" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <h3 data-i18n="hero_feat_1_title" class="font-display font-bold text-white">Seafood Processing Unit</h3>
+                                    <p data-i18n="hero_feat_1_desc" class="text-xs text-navy-200 mt-0.5 leading-relaxed">Sortasi ukuran (grading), pembersihan higienis, dan pembekuan cepat (ABF / IQF) untuk menjaga kesegaran alami.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5 p-2.5 -mx-2.5 rounded-2xl hover:bg-white/[0.05] transition-colors">
+                                <div class="w-9 h-9 rounded-xl bg-ocean-500/15 border border-white/10 flex items-center justify-center shrink-0 text-sky-300 mt-0.5">
+                                    <i data-lucide="thermometer-snowflake" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <h3 data-i18n="hero_feat_2_title" class="font-display font-bold text-white">Cold Storage Facility</h3>
+                                    <p data-i18n="hero_feat_2_desc" class="text-xs text-navy-200 mt-0.5 leading-relaxed">Gudang beku bersuhu stabil dengan pemantauan suhu berkala serta penataan palet dan tier kontainer yang terukur.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5 p-2.5 -mx-2.5 rounded-2xl hover:bg-white/[0.05] transition-colors">
+                                <div class="w-9 h-9 rounded-xl bg-ocean-500/15 border border-white/10 flex items-center justify-center shrink-0 text-sky-300 mt-0.5">
+                                    <i data-lucide="ship" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <h3 data-i18n="hero_feat_3_title" class="font-display font-bold text-white">Export &amp; Domestic Logistics</h3>
+                                    <p data-i18n="hero_feat_3_desc" class="text-xs text-navy-200 mt-0.5 leading-relaxed">Pengiriman kontainer berpendingin (Reefer Container) &amp; kargo udara dari pelabuhan dan bandara utama Makassar.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TENTANG PERUSAHAAN                                                    -->
+    <!-- ===================================================================== -->
+    <section id="tentang" class="scroll-mt-20 py-16 sm:py-24 bg-white border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6 space-y-5 reveal-on-scroll reveal-left">
+                    <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-ocean-600">
+                        <span class="w-6 h-0.5 bg-ocean-600"></span>
+                        <span data-i18n="about_kicker">Profil Perusahaan</span>
+                    </div>
+                    <h2 data-i18n="about_title" class="font-display font-extrabold text-2xl sm:text-3xl lg:text-[34px] text-navy-950 tracking-tight leading-snug text-left">
+                        Mengolah Kekayaan Laut Sulawesi Selatan untuk Pasar Nasional &amp; Global
+                    </h2>
+                    <p data-i18n-html="about_p1" class="text-sm sm:text-[15px] text-slate-600 leading-relaxed text-left">
+                        Berlokasi strategis di jalur poros Makassar – Pangkep, Kabupaten Maros, <strong class="whitespace-nowrap">PT. Marindo Jaya Maros</strong> bergerak di bidang pengolahan hasil perikanan, penyediaan jasa penyimpanan rantai dingin (<em>Cold Storage</em>), serta perdagangan komoditas laut unggulan untuk kebutuhan domestik maupun ekspor.
+                    </p>
+                    <p data-i18n="about_p2" class="text-sm sm:text-[15px] text-slate-600 leading-relaxed text-left">
+                        Didukung sumber bahan baku langsung dari perairan Sulawesi dan jaringan pemasok terpercaya, kami berkomitmen menghadirkan produk perikanan dengan spesifikasi ukuran yang akurat, bobot bersih terjamin, dan pengiriman tepat waktu.
+                    </p>
+
+                    <div class="pt-3 flex flex-wrap items-center gap-3">
+                        <a href="#fasilitas" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-navy-950 hover:bg-navy-800 text-white transition">
+                            <span data-i18n="about_cta_facilities">Jelajahi Fasilitas Kami</span>
+                            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#kontak" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold border border-slate-300 hover:border-navy-900 text-navy-950 transition">
+                            <span data-i18n="about_cta_visit">Jadwalkan Kunjungan</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="reveal-on-scroll reveal-delay-100 p-6 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-ocean-300 hover:bg-white hover:shadow-sm transition space-y-3">
+                        <div class="w-11 h-11 rounded-xl bg-navy-950 text-ocean-400 flex items-center justify-center">
+                            <i data-lucide="shield-check" class="w-5 h-5"></i>
+                        </div>
+                        <h3 data-i18n="about_card_1_title" class="font-display font-bold text-base text-navy-950">Jaminan Kualitas</h3>
+                        <p data-i18n="about_card_1_desc" class="text-xs sm:text-[13px] text-slate-600 leading-relaxed">
+                            Penerapan rantai dingin ketat dari proses penerimaan, pencucian, pembekuan, hingga pemuatan ke dalam kontainer berpendingin.
+                        </p>
+                    </div>
+
+                    <div class="reveal-on-scroll reveal-delay-200 p-6 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-ocean-300 hover:bg-white hover:shadow-sm transition space-y-3">
+                        <div class="w-11 h-11 rounded-xl bg-navy-950 text-ocean-400 flex items-center justify-center">
+                            <i data-lucide="scale" class="w-5 h-5"></i>
+                        </div>
+                        <h3 data-i18n="about_card_2_title" class="font-display font-bold text-base text-navy-950">Akurasi Timbangan &amp; Size</h3>
+                        <p data-i18n="about_card_2_desc" class="text-xs sm:text-[13px] text-slate-600 leading-relaxed">
+                            Setiap kemasan dilengkapi pencatatan Net Weight, Gross Weight, dan susunan tier kontainer yang terverifikasi.
+                        </p>
+                    </div>
+
+                    <div class="reveal-on-scroll reveal-delay-300 p-6 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-ocean-300 hover:bg-white hover:shadow-sm transition space-y-3">
+                        <div class="w-11 h-11 rounded-xl bg-navy-950 text-ocean-400 flex items-center justify-center">
+                            <i data-lucide="globe" class="w-5 h-5"></i>
+                        </div>
+                        <h3 data-i18n="about_card_3_title" class="font-display font-bold text-base text-navy-950">Ekspor &amp; Domestik</h3>
+                        <p data-i18n="about_card_3_desc" class="text-xs sm:text-[13px] text-slate-600 leading-relaxed">
+                            Melayani pengiriman antar-pulau domestik maupun kesiapan dokumen dan standar mutu untuk pasar ekspor internasional.
+                        </p>
+                    </div>
+
+                    <div class="reveal-on-scroll reveal-delay-400 p-6 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-ocean-300 hover:bg-white hover:shadow-sm transition space-y-3">
+                        <div class="w-11 h-11 rounded-xl bg-navy-950 text-ocean-400 flex items-center justify-center">
+                            <i data-lucide="handshake" class="w-5 h-5"></i>
+                        </div>
+                        <h3 data-i18n="about_card_4_title" class="font-display font-bold text-base text-navy-950">Kemitraan Jangka Panjang</h3>
+                        <p data-i18n="about_card_4_desc" class="text-xs sm:text-[13px] text-slate-600 leading-relaxed">
+                            Bekerja sama langsung dengan jaringan nelayan dan pemasok lokal Sulawesi Selatan demi kepastian pasokan sepanjang tahun.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- LAYANAN & FASILITAS                                                   -->
+    <!-- ===================================================================== -->
+    <section id="layanan" class="scroll-mt-20 py-16 sm:py-24 bg-slate-50 border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal-on-scroll text-center max-w-2xl mx-auto mb-14 space-y-3">
+                <span data-i18n="services_kicker" class="inline-block text-xs font-bold uppercase tracking-widest text-ocean-600">Layanan Utama</span>
+                <h2 data-i18n="services_title" class="font-display font-extrabold text-2xl sm:text-3xl lg:text-[34px] text-navy-950 tracking-tight">
+                    Solusi Lengkap Pengolahan &amp; Distribusi Perikanan
+                </h2>
+                <p data-i18n="services_desc" class="text-sm sm:text-[15px] text-slate-600">
+                    Tiga pilar utama operasional PT. Marindo Jaya Maros dalam menjaga mutu dan kesegaran produk hasil laut Anda.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Card 1 -->
+                <div class="reveal-on-scroll reveal-delay-100 bg-white rounded-2xl p-7 border border-slate-200/90 shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 rounded-2xl bg-ocean-50 text-ocean-600 border border-ocean-100 flex items-center justify-center">
+                            <i data-lucide="fish" class="w-6 h-6"></i>
+                        </div>
+                        <h3 data-i18n="srv_1_title" class="font-display font-bold text-lg text-navy-950">Seafood Processing</h3>
+                        <p data-i18n="srv_1_desc" class="text-sm text-slate-600 leading-relaxed">
+                            Pengolahan ikan pelagis, ikan demersal, udang, dan cephalopoda (cumi-cumi/gurita/sotong) dalam bentuk Whole Round, Gutted &amp; Scaled, Fillet, maupun Headless sesuai permintaan buyer.
+                        </p>
+                    </div>
+                    <ul class="mt-6 pt-4 border-t border-slate-100 space-y-2 text-xs text-slate-600 font-medium">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600"></i> <span data-i18n="srv_1_b1">Grading &amp; Sizing Presisi</span></li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600"></i> <span data-i18n="srv_1_b2">Pembekuan Cepat Air Blast Freezer</span></li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600"></i> <span data-i18n="srv_1_b3">Kemasan Master Carton (MC) &amp; Polybag</span></li>
+                    </ul>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="reveal-on-scroll reveal-delay-200 bg-white rounded-2xl p-7 border border-slate-200/90 shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 rounded-2xl bg-ocean-50 text-ocean-600 border border-ocean-100 flex items-center justify-center">
+                            <i data-lucide="warehouse" class="w-6 h-6"></i>
+                        </div>
+                        <h3 data-i18n="srv_2_title" class="font-display font-bold text-lg text-navy-950">Cold Storage &amp; Handling</h3>
+                        <p data-i18n="srv_2_desc" class="text-sm text-slate-600 leading-relaxed">
+                            Fasilitas penyimpanan beku bersuhu rendah untuk menjaga kualitas fisik, warna, dan tekstur komoditas laut sebelum didistribusikan ke tujuan akhir.
+                        </p>
+                    </div>
+                    <ul class="mt-6 pt-4 border-t border-slate-100 space-y-2 text-xs text-slate-600 font-medium">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600"></i> <span data-i18n="srv_2_b1">Kontrol Suhu Terjaga 24/7</span></li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600"></i> <span data-i18n="srv_2_b2">Manajemen Stok FIFO Teratur</span></li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600"></i> <span data-i18n="srv_2_b3">Layanan Stuffing Kontainer Higienis</span></li>
+                    </ul>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="reveal-on-scroll reveal-delay-300 bg-white rounded-2xl p-7 border border-slate-200/90 shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 rounded-2xl bg-ocean-50 text-ocean-600 border border-ocean-100 flex items-center justify-center">
+                            <i data-lucide="container" class="w-6 h-6"></i>
+                        </div>
+                        <h3 data-i18n="srv_3_title" class="font-display font-bold text-lg text-navy-950">Export &amp; Domestic Supply</h3>
+                        <p data-i18n="srv_3_desc" class="text-sm text-slate-600 leading-relaxed">
+                            Pengiriman skala kontainer (20ft / 40ft Reefer) maupun partai komersial ke seluruh pelabuhan utama Indonesia dan negara tujuan ekspor.
+                        </p>
+                    </div>
+                    <ul class="mt-6 pt-4 border-t border-slate-100 space-y-2 text-xs text-slate-600 font-medium">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600"></i> <span data-i18n="srv_3_b1">Dokumen Invoice, Packing List &amp; SJ Lengkap</span></li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600"></i> <span data-i18n="srv_3_b2">Peta Susunan Tier Kontainer</span></li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600"></i> <span data-i18n="srv_3_b3">Pengiriman Laut &amp; Udara Terjadwal</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- FASILITAS COLD STORAGE, ALUR RANTAI DINGIN & SERTIFIKASI MUTU         -->
+    <!-- ===================================================================== -->
+    <section id="fasilitas" class="scroll-mt-20 py-16 sm:py-24 bg-gradient-to-b from-slate-50 via-navy-50/45 to-white border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+            <!-- Header Seksi -->
+            <div class="reveal-on-scroll flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+                <div class="space-y-2.5 max-w-2xl">
+                    <span data-i18n="fac_kicker" class="inline-block text-xs font-bold uppercase tracking-widest text-ocean-600">Fasilitas &amp; Jaminan Mutu</span>
+                    <h2 data-i18n="fac_title" class="font-display font-extrabold text-2xl sm:text-3xl lg:text-[34px] text-navy-950 tracking-tight">
+                        Infrastruktur Rantai Dingin &amp; Standar Keamanan Pangan
+                    </h2>
+                    <p data-i18n="fac_desc" class="text-sm sm:text-[15px] text-slate-600 leading-relaxed">
+                        Setiap tahapan produksi dirancang untuk mempertahankan suhu inti ikan tetap stabil, higienis, dan siap memenuhi standar audit kualitas ekspor maupun domestik.
+                    </p>
+                </div>
+
+                <!-- Badge Sertifikasi & Kepatuhan -->
+                <div class="flex flex-wrap items-center gap-2.5">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-navy-950 border border-navy-800 text-white text-xs font-bold shadow-2xs">
+                        <i data-lucide="award" class="w-4 h-4 text-sky-400"></i>
+                        <span>HACCP System</span>
+                    </div>
+                    <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-ocean-50 border border-ocean-200 text-navy-950 text-xs font-bold">
+                        <i data-lucide="badge-check" class="w-4 h-4 text-ocean-600"></i>
+                        <span>SKP / GMP Compliant</span>
+                    </div>
+                    <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-navy-50 border border-navy-200 text-navy-900 text-xs font-bold">
+                        <i data-lucide="scan-barcode" class="w-4 h-4 text-ocean-600"></i>
+                        <span data-i18n="fac_badge_trace">Full Lot Traceability</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Parameter Teknis Fasilitas (4 Kartu Metrik) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="reveal-on-scroll reveal-delay-100 bg-navy-950 text-white rounded-2xl p-6 shadow-md relative overflow-hidden border border-navy-800">
+                    <div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full bg-ocean-500/20 blur-xl pointer-events-none"></div>
+                    <div class="w-10 h-10 rounded-xl bg-ocean-500/20 text-ocean-300 flex items-center justify-center mb-4">
+                        <i data-lucide="thermometer-snowflake" class="w-5 h-5"></i>
+                    </div>
+                    <p class="font-display font-extrabold text-2xl sm:text-3xl text-white">-25°C s/d -30°C</p>
+                    <p data-i18n="fac_metric_1_title" class="text-xs font-bold text-ocean-300 uppercase tracking-wider mt-1">Cold Storage Chamber</p>
+                    <p data-i18n="fac_metric_1_desc" class="text-xs text-navy-200 mt-2 leading-relaxed">Suhu penyimpanan beku stabil dengan sensor pemantauan berkala 24 jam.</p>
+                </div>
+
+                <div class="reveal-on-scroll reveal-delay-200 bg-navy-950 text-white rounded-2xl p-6 shadow-md relative overflow-hidden border border-navy-800">
+                    <div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full bg-ocean-500/20 blur-xl pointer-events-none"></div>
+                    <div class="w-10 h-10 rounded-xl bg-ocean-500/20 text-ocean-300 flex items-center justify-center mb-4">
+                        <i data-lucide="wind" class="w-5 h-5"></i>
+                    </div>
+                    <p class="font-display font-extrabold text-2xl sm:text-3xl text-white">-35°C s/d -40°C</p>
+                    <p data-i18n="fac_metric_2_title" class="text-xs font-bold text-ocean-300 uppercase tracking-wider mt-1">Air Blast Freezer (ABF)</p>
+                    <p data-i18n="fac_metric_2_desc" class="text-xs text-navy-200 mt-2 leading-relaxed">Pembekuan cepat bertekanan udara dingin tinggi untuk mengunci kesegaran sel daging.</p>
+                </div>
+
+                <div class="reveal-on-scroll reveal-delay-300 bg-navy-950 text-white rounded-2xl p-6 shadow-md relative overflow-hidden border border-navy-800">
+                    <div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full bg-ocean-500/20 blur-xl pointer-events-none"></div>
+                    <div class="w-10 h-10 rounded-xl bg-ocean-500/20 text-ocean-300 flex items-center justify-center mb-4">
+                        <i data-lucide="layers" class="w-5 h-5"></i>
+                    </div>
+                    <p class="font-display font-extrabold text-2xl sm:text-3xl text-white">20ft &amp; 40ft</p>
+                    <p data-i18n="fac_metric_3_title" class="text-xs font-bold text-ocean-300 uppercase tracking-wider mt-1">Reefer Loading Dock</p>
+                    <p data-i18n="fac_metric_3_desc" class="text-xs text-navy-200 mt-2 leading-relaxed">Area pemuatan kontainer tertutup dengan pemetaan tier barang yang presisi.</p>
+                </div>
+
+                <div class="reveal-on-scroll reveal-delay-400 bg-navy-950 text-white rounded-2xl p-6 shadow-md relative overflow-hidden border border-navy-800">
+                    <div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full bg-ocean-500/20 blur-xl pointer-events-none"></div>
+                    <div class="w-10 h-10 rounded-xl bg-ocean-500/20 text-ocean-300 flex items-center justify-center mb-4">
+                        <i data-lucide="clipboard-check" class="w-5 h-5"></i>
+                    </div>
+                    <p class="font-display font-extrabold text-2xl sm:text-3xl text-white">QC &amp; Lab</p>
+                    <p data-i18n="fac_metric_4_title" class="text-xs font-bold text-ocean-300 uppercase tracking-wider mt-1">Quality Control Ketat</p>
+                    <p data-i18n="fac_metric_4_desc" class="text-xs text-navy-200 mt-2 leading-relaxed">Pemeriksaan organoleptik, suhu inti, dan verifikasi bobot bersih setiap Master Carton.</p>
+                </div>
+            </div>
+
+            <!-- Alur Proses Cold Chain (4 Langkah) -->
+            <div class="reveal-on-scroll bg-white rounded-3xl p-6 sm:p-8 border border-navy-100 shadow-2xs">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-6 mb-6 border-b border-navy-100/80">
+                    <div>
+                        <h3 data-i18n="flow_title" class="font-display font-extrabold text-lg text-navy-950">Alur Standar Rantai Dingin (Cold Chain Workflow)</h3>
+                        <p data-i18n="flow_sub" class="text-xs text-slate-500 mt-0.5">Menjaga suhu inti produk tetap rendah sejak bahan baku tiba hingga pemuatan kontainer.</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold text-navy-900 bg-ocean-50 border border-ocean-200 px-3 py-1.5 rounded-lg self-start sm:self-auto">
+                        <i data-lucide="shield" class="w-3.5 h-3.5 text-ocean-600"></i>
+                        <span data-i18n="flow_badge">Zero Cold-Chain Break</span>
+                    </span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                    <div class="reveal-on-scroll reveal-delay-100 relative space-y-2.5">
+                        <div class="flex items-center gap-3">
+                            <span class="w-8 h-8 rounded-xl bg-navy-950 text-sky-300 font-display font-extrabold text-xs flex items-center justify-center shrink-0">01</span>
+                            <h4 data-i18n="flow_1_title" class="font-display font-bold text-sm text-navy-950">Penerimaan &amp; Sortasi</h4>
+                        </div>
+                        <p data-i18n="flow_1_desc" class="text-xs text-slate-600 leading-relaxed pl-11">
+                            Pengecekan kesegaran bahan baku (suhu &le; 4°C), pencucian air dingin higienis, dan grading ukuran presisi.
+                        </p>
+                    </div>
+
+                    <div class="reveal-on-scroll reveal-delay-200 relative space-y-2.5">
+                        <div class="flex items-center gap-3">
+                            <span class="w-8 h-8 rounded-xl bg-navy-900 text-sky-300 font-display font-extrabold text-xs flex items-center justify-center shrink-0">02</span>
+                            <h4 data-i18n="flow_2_title" class="font-display font-bold text-sm text-navy-950">Processing &amp; Freezing</h4>
+                        </div>
+                        <p data-i18n="flow_2_desc" class="text-xs text-slate-600 leading-relaxed pl-11">
+                            Pengolahan WR/WGG/Fillet dan pembekuan cepat melalui Air Blast Freezer hingga suhu inti mencapai -18°C atau lebih rendah.
+                        </p>
+                    </div>
+
+                    <div class="reveal-on-scroll reveal-delay-300 relative space-y-2.5">
+                        <div class="flex items-center gap-3">
+                            <span class="w-8 h-8 rounded-xl bg-navy-800 text-sky-300 font-display font-extrabold text-xs flex items-center justify-center shrink-0">03</span>
+                            <h4 data-i18n="flow_3_title" class="font-display font-bold text-sm text-navy-950">Glazing &amp; MC Packing</h4>
+                        </div>
+                        <p data-i18n="flow_3_desc" class="text-xs text-slate-600 leading-relaxed pl-11">
+                            Pelapisan es pelindung (glazing), penimbangan net weight akurat, serta pengemasan dalam polybag &amp; Master Carton berlabel lot.
+                        </p>
+                    </div>
+
+                    <div class="reveal-on-scroll reveal-delay-400 relative space-y-2.5">
+                        <div class="flex items-center gap-3">
+                            <span class="w-8 h-8 rounded-xl bg-ocean-600 text-white font-display font-extrabold text-xs flex items-center justify-center shrink-0">04</span>
+                            <h4 data-i18n="flow_4_title" class="font-display font-bold text-sm text-navy-950">Cold Storage &amp; Stuffing</h4>
+                        </div>
+                        <p data-i18n="flow_4_desc" class="text-xs text-slate-600 leading-relaxed pl-11">
+                            Penyimpanan teratur berbasis FIFO di ruang -25°C dan pemuatan cepat ke Reefer Container lengkap dengan dokumen ekspor/domestik.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- KATALOG KOMODITAS PRODUK                                              -->
+    <!-- ===================================================================== -->
+    <section id="produk" class="scroll-mt-20 py-12 sm:py-16 bg-white border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-7">
+            <div class="reveal-on-scroll flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+                <div class="space-y-2.5 max-w-2xl">
+                    <span data-i18n="products_kicker" class="inline-block text-xs font-bold uppercase tracking-widest text-ocean-600">Komoditas Unggulan</span>
+                    <h2 data-i18n="products_title" class="font-display font-extrabold text-2xl sm:text-3xl lg:text-[34px] text-navy-950 tracking-tight">
+                        Produk Hasil Laut Pilihan
+                    </h2>
+                    <p data-i18n="products_desc" class="text-sm sm:text-[15px] text-slate-600 leading-relaxed">
+                        Pilih kategori atau cari nama spesies di bawah untuk melihat spesifikasi ukuran (size), bentuk olahan, dan kemasan standar ekspor maupun domestik.
+                    </p>
+                </div>
+
+                <!-- Pencarian Komoditas -->
+                <div class="w-full lg:w-80 relative">
+                    <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                    <input
+                        type="search"
+                        id="product-search-input"
+                        oninput="handleProductSearch(this.value)"
+                        data-i18n-placeholder="search_placeholder"
+                        placeholder="Cari spesies / nama latin..."
+                        class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-navy-950 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-ocean-500/30 focus:border-ocean-500 transition"
+                    >
+                </div>
+            </div>
+
+            <!-- Filter Kategori -->
+            <div class="reveal-on-scroll reveal-delay-100 flex flex-wrap items-center gap-2">
+                <button type="button" data-filter="ALL" onclick="filterProducts('ALL')" class="prod-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-navy-950 text-white shadow-2xs transition cursor-pointer">
+                    Semua Produk (23)
+                </button>
+                <button type="button" data-filter="CEPHALOPODA" onclick="filterProducts('CEPHALOPODA')" class="prod-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">
+                    Cephalopoda (3)
+                </button>
+                <button type="button" data-filter="PELAGIC" onclick="filterProducts('PELAGIC')" class="prod-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">
+                    Pelagic (10)
+                </button>
+                <button type="button" data-filter="DEMERSAL" onclick="filterProducts('DEMERSAL')" class="prod-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">
+                    Demersal (8)
+                </button>
+                <button type="button" data-filter="CRUSTACEA" onclick="filterProducts('CRUSTACEA')" class="prod-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">
+                    Shrimp / Crustacea (2)
+                </button>
+            </div>
+
+            <!-- Grid Produk -->
+            <div id="products-showcase-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5"></div>
+            <div id="products-pagination-bar" class="pt-4 border-t border-slate-200/80 flex flex-col sm:flex-row items-center justify-between gap-3"></div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- GALERI FOTO PROSES, QC & PRODUK BEKU                                   -->
+    <!-- ===================================================================== -->
+    <section id="galeri" class="scroll-mt-20 py-12 sm:py-16 bg-gradient-to-b from-white via-slate-50/70 to-slate-50 border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 reveal-on-scroll">
+                <div class="max-w-2xl space-y-2.5">
+                    <span data-i18n="gal_kicker" class="inline-block text-xs font-bold uppercase tracking-widest text-ocean-600">Galeri Dokumentasi</span>
+                    <h2 data-i18n="gal_title" class="font-display font-extrabold text-2xl sm:text-3xl lg:text-[34px] text-navy-950 tracking-tight leading-snug">
+                        Dokumentasi Proses, QC &amp; Produk Beku
+                    </h2>
+                    <p data-i18n="gal_desc" class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                        Cuplikan langsung proses pemeriksaan mutu (Quality Control), pengemasan higienis, serta kondisi produk hasil laut beku PT. Marindo Jaya Maros.
+                    </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-2 shrink-0">
+                    <button type="button" onclick="filterGallery('ALL')" data-gal-filter="ALL" data-i18n="gal_filter_all" class="gal-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-navy-950 text-white shadow-xs transition cursor-pointer">Semua (26)</button>
+                    <button type="button" onclick="filterGallery('PROSES')" data-gal-filter="PROSES" data-i18n="gal_filter_proc" class="gal-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-ocean-400 transition cursor-pointer">Proses &amp; QC</button>
+                    <button type="button" onclick="filterGallery('PRODUK')" data-gal-filter="PRODUK" data-i18n="gal_filter_prod" class="gal-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-ocean-400 transition cursor-pointer">Produk Beku</button>
+                </div>
+            </div>
+
+            <div id="gallery-showcase-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5"></div>
+            <div id="gallery-pagination-bar" class="mt-6 flex flex-col sm:flex-row items-center justify-between gap-3 pt-4 border-t border-slate-200/80"></div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal Galeri (Resolusi Penuh) -->
+    <div id="galleryLightboxModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/90 backdrop-blur-sm p-4" onclick="if(event.target===this) closeGalleryLightbox()">
+        <div class="relative max-w-5xl w-full flex flex-col items-center">
+            <div class="w-full flex items-center justify-between text-white mb-3 px-1">
+                <div>
+                    <span id="lightbox-category" class="inline-block text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-ocean-600/90 text-white mb-1"></span>
+                    <h3 id="lightbox-title" class="font-display font-bold text-base sm:text-lg text-white"></h3>
+                </div>
+                <button type="button" onclick="closeGalleryLightbox()" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition cursor-pointer" aria-label="Close">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div class="relative w-full bg-black/40 rounded-2xl border border-white/15 overflow-hidden flex items-center justify-center">
+                <button type="button" onclick="stepGalleryLightbox(-1)" class="absolute left-3 z-10 w-10 h-10 rounded-full bg-navy-950/80 hover:bg-ocean-600 text-white flex items-center justify-center border border-white/20 transition cursor-pointer">
+                    <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                </button>
+                <img id="lightbox-img" src="" alt="" class="max-h-[78vh] w-auto max-w-full object-contain select-none" />
+                <button type="button" onclick="stepGalleryLightbox(1)" class="absolute right-3 z-10 w-10 h-10 rounded-full bg-navy-950/80 hover:bg-ocean-600 text-white flex items-center justify-center border border-white/20 transition cursor-pointer">
+                    <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <p id="lightbox-caption" class="text-xs sm:text-sm text-slate-300 text-center mt-3 max-w-2xl"></p>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- KONTAK, LOKASI & FORMULIR PENAWARAN                                    -->
+    <!-- ===================================================================== -->
+    <section id="kontak" class="scroll-mt-20 py-16 sm:py-24 bg-slate-50 border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+                <!-- Informasi Kontak & Alamat -->
+                <div class="lg:col-span-6 space-y-6 reveal-on-scroll reveal-left">
+                    <div class="space-y-2.5">
+                        <span data-i18n="contact_kicker" class="inline-block text-xs font-bold uppercase tracking-widest text-ocean-600">Hubungi Kami</span>
+                        <h2 data-i18n="contact_title" class="font-display font-extrabold text-2xl sm:text-3xl lg:text-[34px] text-navy-950 tracking-tight leading-snug">
+                            Siap Bekerja Sama untuk Kebutuhan Pasokan Hasil Laut Anda
+                        </h2>
+                        <p data-i18n="contact_desc" class="text-sm sm:text-[15px] text-slate-600 leading-relaxed">
+                            Silakan hubungi tim pemasaran dan operasional kami untuk informasi ketersediaan stok, spesifikasi ukuran, maupun penawaran harga terbaru.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="reveal-on-scroll reveal-delay-100 p-5 rounded-2xl bg-white border border-slate-200/90 flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-ocean-50 text-ocean-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="map-pin" class="w-5 h-5"></i>
+                            </div>
+                            <div class="space-y-1.5 text-xs sm:text-sm">
+                                <h3 data-i18n="contact_address_title" class="font-display font-bold text-navy-950">Alamat Kantor &amp; Cold Storage</h3>
+                                <p data-i18n="contact_address_text" class="text-slate-600 leading-relaxed">
+                                    JL. Dr. Ratulangi (Poros Makassar – Pangkep), Desa/Kelurahan Allepolea, Kec. Lau, Kab. Maros, Provinsi Sulawesi Selatan. Kode Pos: 90514
+                                </p>
+                                <a href="https://maps.google.com/?q=Maros+Sulawesi+Selatan" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-ocean-600 hover:text-ocean-700 pt-0.5">
+                                    <span data-i18n="contact_open_maps">Buka di Google Maps</span>
+                                    <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="reveal-on-scroll reveal-delay-200 p-5 rounded-2xl bg-white border border-slate-200/90 flex items-start gap-3.5">
+                                <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                                    <i data-lucide="phone-call" class="w-5 h-5"></i>
+                                </div>
+                                <div class="space-y-1 text-xs">
+                                    <h3 data-i18n="contact_phone_title" class="font-display font-bold text-sm text-navy-950">Telepon / WhatsApp</h3>
+                                    <a href="https://wa.me/6282187051818" target="_blank" rel="noopener noreferrer" class="text-slate-600 hover:text-emerald-600 font-semibold block">+62 821-8705-1818</a>
+                                </div>
+                            </div>
+
+                            <div class="reveal-on-scroll reveal-delay-300 p-5 rounded-2xl bg-white border border-slate-200/90 flex items-start gap-3.5">
+                                <div class="w-10 h-10 rounded-xl bg-ocean-50 text-ocean-600 flex items-center justify-center shrink-0">
+                                    <i data-lucide="mail" class="w-5 h-5"></i>
+                                </div>
+                                <div class="space-y-1 text-xs min-w-0">
+                                    <h3 data-i18n="contact_email_title" class="font-display font-bold text-sm text-navy-950">Email Resmi</h3>
+                                    <a href="mailto:marindojayamaros@gmail.com" class="text-slate-600 hover:text-ocean-600 font-semibold block truncate">marindojayamaros@gmail.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulir Permintaan Penawaran WhatsApp -->
+                <div class="lg:col-span-6 reveal-on-scroll reveal-right">
+                    <form onsubmit="sendInquiryWhatsApp(event)" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-5">
+                        <div class="border-b border-slate-100 pb-4">
+                            <h3 data-i18n="form_title" class="font-display font-bold text-lg text-navy-950">Formulir Permintaan Penawaran</h3>
+                            <p data-i18n="form_desc" class="text-xs text-slate-500 mt-0.5">Isi kebutuhan komoditas Anda untuk terhubung langsung ke WhatsApp tim marketing kami.</p>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="space-y-1.5">
+                                <label for="inq-name" data-i18n="form_label_name" class="block text-xs font-bold text-navy-950">Nama Lengkap</label>
+                                <input type="text" id="inq-name" required data-i18n-placeholder="form_ph_name" placeholder="Nama PIC / Pemesan" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-navy-950 focus:bg-white focus:outline-none focus:ring-2 focus:ring-ocean-500/30 focus:border-ocean-500 transition">
+                            </div>
+
+                            <div class="space-y-1.5">
+                                <label for="inq-company" data-i18n="form_label_company" class="block text-xs font-bold text-navy-950">Nama Perusahaan</label>
+                                <input type="text" id="inq-company" data-i18n-placeholder="form_ph_company" placeholder="PT / CV / Buyer" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-navy-950 focus:bg-white focus:outline-none focus:ring-2 focus:ring-ocean-500/30 focus:border-ocean-500 transition">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="space-y-1.5">
+                                <label for="inq-product" data-i18n="form_label_product" class="block text-xs font-bold text-navy-950">Komoditas yang Diminati</label>
+                                <select id="inq-product" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-navy-950 focus:bg-white focus:outline-none focus:ring-2 focus:ring-ocean-500/30 focus:border-ocean-500 transition">
+                                    <option id="inq-opt-coldstorage" value="Jasa Cold Storage">Jasa Cold Storage</option>
+                                    <option value="Cuttle Fish (Sepia sp)">Cuttle Fish (Sepia sp)</option>
+                                    <option value="Octopus (Octopus vulgaris)">Octopus (Octopus vulgaris)</option>
+                                    <option value="Squid (Loligo sp)">Squid (Loligo sp)</option>
+                                    <option value="Ribbon Fish (Trichiurus lepturus)">Ribbon Fish (Trichiurus lepturus)</option>
+                                    <option value="Mahi-Mahi (Coryphaena hippurus)">Mahi-Mahi (Coryphaena hippurus)</option>
+                                    <option value="Marlin (Istiompax indica)">Marlin (Istiompax indica)</option>
+                                    <option value="Sardine (Sardinella lemuru)">Sardine (Sardinella lemuru)</option>
+                                    <option value="Flying Fish (Cypselurus poecilopterus)">Flying Fish (Cypselurus poecilopterus)</option>
+                                    <option value="Bukur / Sukang (Aluterus monoceros)">Bukur / Sukang (Aluterus monoceros)</option>
+                                    <option value="Ikan Pecah Piring / Silver Sillago (Sillago sihama)">Ikan Pecah Piring / Silver Sillago (Sillago sihama)</option>
+                                    <option value="Yellowfin Tuna (Thunnus albacares)">Yellowfin Tuna (Thunnus albacares)</option>
+                                    <option value="Skipjack Tuna (Katsuwonus pelamis)">Skipjack Tuna (Katsuwonus pelamis)</option>
+                                    <option value="Parrot Fish (Scarus sp)">Parrot Fish (Scarus sp)</option>
+                                    <option value="Grouper (Epinephelus sp)">Grouper (Epinephelus sp)</option>
+                                    <option value="Coral Trout (Plectropomus leopardus)">Coral Trout (Plectropomus leopardus)</option>
+                                    <option value="Lyretail Grouper (Variola sp)">Lyretail Grouper (Variola sp)</option>
+                                    <option value="Red Grouper (Epinephelus morio)">Red Grouper (Epinephelus morio)</option>
+                                    <option value="Barramundi (Lates calcarifer)">Barramundi (Lates calcarifer)</option>
+                                    <option value="Opang-Opang (Pleuronectiformes)">Opang-Opang (Pleuronectiformes)</option>
+                                    <option value="Conger Eel (Anguilliformes)">Conger Eel (Anguilliformes)</option>
+                                    <option value="Vannamei Shrimp (Litopenaeus vannamei)">Vannamei Shrimp (Litopenaeus vannamei)</option>
+                                    <option value="Black Tiger Shrimp (Penaeus monodon)">Black Tiger Shrimp (Penaeus monodon)</option>
+                                </select>
+                            </div>
+
+                            <div class="space-y-1.5">
+                                <label for="inq-dest" data-i18n="form_label_dest" class="block text-xs font-bold text-navy-950">Tujuan Pengiriman</label>
+                                <input type="text" id="inq-dest" data-i18n-placeholder="form_ph_dest" placeholder="Domestik / Negara Tujuan" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-navy-950 focus:bg-white focus:outline-none focus:ring-2 focus:ring-ocean-500/30 focus:border-ocean-500 transition">
+                            </div>
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label for="inq-notes" data-i18n="form_label_notes" class="block text-xs font-bold text-navy-950">Detail Kebutuhan (Size, Estimasi Tonase/Box)</label>
+                            <textarea id="inq-notes" rows="3" data-i18n-placeholder="form_ph_notes" placeholder="Tuliskan spesifikasi ukuran dan perkiraan volume kebutuhan Anda..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-navy-950 focus:bg-white focus:outline-none focus:ring-2 focus:ring-ocean-500/30 focus:border-ocean-500 transition"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-3.5 px-6 rounded-xl text-xs sm:text-sm font-bold bg-navy-950 hover:bg-ocean-600 text-white shadow-sm inline-flex items-center justify-center gap-2 transition cursor-pointer">
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                            <span data-i18n="form_submit">Kirim Permintaan via WhatsApp</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-navy-950 text-slate-300 border-t border-white/10 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <div class="text-center sm:text-left shrink-0 whitespace-nowrap">
+                <p style="white-space: nowrap; word-break: keep-all; overflow-wrap: normal;" class="font-display font-extrabold text-white text-xs sm:text-sm md:text-base tracking-tight inline-block whitespace-nowrap shrink-0">PT. MARINDO JAYA MAROS</p>
+                <p class="text-ocean-300 font-medium mt-0.5 whitespace-nowrap">Seafood Processing, Cold Storage &amp; Export - Domestic</p>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-5">
+                <a href="#tentang" data-i18n="footer_about" class="hover:text-white transition">Tentang</a>
+                <a href="#produk" data-i18n="footer_products" class="hover:text-white transition">Produk</a>
+                <a href="Invoice.html?target=invoice" data-i18n="footer_portal" class="text-ocean-400 hover:text-ocean-300 font-semibold transition">Portal Billing Staf →</a>
+                <a href="Invoice.html?target=stuffing" class="text-emerald-400 hover:text-emerald-300 font-semibold transition">Sistem Stuffing &amp; Karantina →</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Tombol Floating WhatsApp Cepat (Quick Chat) -->
+    <a
+        href="https://wa.me/6282187051818?text=Halo%20PT.%20Marindo%20Jaya%20Maros%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20hasil%20laut%20dan%20layanan%20cold%20storage."
+        target="_blank"
+        rel="noopener noreferrer"
+        data-i18n-title="floating_wa_label"
+        aria-label="Chat WhatsApp PT. Marindo Jaya Maros"
+        title="Chat WhatsApp Marketing"
+        class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-500 active:scale-95 text-white shadow-xl shadow-emerald-950/30 border border-emerald-400/30 transition-all duration-200 group"
+    >
+        <span class="w-7 h-7 rounded-full bg-white/15 flex items-center justify-center shrink-0">
+            <i data-lucide="message-circle" class="w-4 h-4 text-white"></i>
+        </span>
+        <span data-i18n="floating_wa_label" class="hidden sm:inline text-xs font-bold tracking-wide pr-1">Chat WhatsApp</span>
+    </a>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL DETAIL SPESIFIKASI PRODUK                                       -->
+    <!-- ===================================================================== -->
+    <div id="product-detail-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/70 backdrop-blur-xs p-4" onclick="if(event.target === this) closeProductModal()">
+        <div class="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-slate-200">
+            <div class="relative h-56 bg-slate-100">
+                <img id="modal-prod-img" src="" alt="Foto Produk" class="w-full h-full object-cover">
+                <button type="button" onclick="closeProductModal()" aria-label="Tutup Detail Produk" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-navy-950/80 hover:bg-navy-950 text-white flex items-center justify-center transition cursor-pointer">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+                <span id="modal-prod-badge" class="absolute bottom-3 left-3 px-3 py-1 rounded-full bg-navy-950/85 text-white text-[11px] font-bold"></span>
+            </div>
+            <div class="p-6 space-y-4">
+                <div>
+                    <h3 id="modal-prod-title" class="font-display font-extrabold text-xl text-navy-950"></h3>
+                    <p id="modal-prod-latin" class="text-xs italic text-slate-500 mt-0.5"></p>
+                </div>
+                <p id="modal-prod-desc" class="text-sm text-slate-600 leading-relaxed"></p>
+                <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200/80 space-y-2 text-xs">
+                    <div class="flex justify-between gap-4">
+                        <span data-i18n="modal_label_form" class="text-slate-500 font-medium">Bentuk Olahan:</span>
+                        <span id="modal-prod-form" class="font-bold text-navy-950 text-right"></span>
+                    </div>
+                    <div class="flex justify-between gap-4">
+                        <span data-i18n="modal_label_sizes" class="text-slate-500 font-medium">Pilihan Size:</span>
+                        <span id="modal-prod-sizes" class="font-bold text-navy-950 text-right"></span>
+                    </div>
+                    <div class="flex justify-between gap-4">
+                        <span data-i18n="modal_label_pack" class="text-slate-500 font-medium">Pembekuan &amp; Kemasan:</span>
+                        <span id="modal-prod-pack" class="font-bold text-navy-950 text-right"></span>
+                    </div>
+                </div>
+                <div class="flex items-center justify-end gap-2.5 pt-2">
+                    <button type="button" onclick="closeProductModal()" data-i18n="btn_close" class="px-4 py-2.5 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100 transition cursor-pointer">
+                        Tutup
+                    </button>
+                    <button type="button" id="modal-prod-inquire-btn" class="px-5 py-2.5 rounded-xl text-xs font-bold bg-ocean-600 hover:bg-ocean-500 text-white shadow-sm inline-flex items-center gap-1.5 transition cursor-pointer">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <span data-i18n="btn_inquire_this_product">Tanyakan Penawaran Produk Ini</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Kamus Terjemahan Multi-Bahasa (ID / EN)
+        const UI_TRANSLATIONS = {
+            id: {
+                page_title: 'PT. MARINDO JAYA MAROS — Seafood Processing, Cold Storage & Export - Domestic',
+                nav_home: 'Beranda',
+                nav_about: 'Tentang Kami',
+                nav_services: 'Layanan',
+                nav_services_mobile: 'Layanan Utama',
+                nav_facilities: 'Fasilitas & Mutu',
+                nav_products: 'Komoditas',
+                nav_gallery: 'Galeri',
+                gal_kicker: 'Galeri Dokumentasi',
+                gal_title: 'Dokumentasi Proses, QC & Produk Beku',
+                gal_desc: 'Cuplikan langsung proses pemeriksaan mutu (Quality Control), pengemasan higienis, serta kondisi produk hasil laut beku PT. Marindo Jaya Maros.',
+                gal_filter_all: 'Semua (26)',
+                gal_filter_proc: 'Proses & QC',
+                gal_filter_prod: 'Produk Beku',
+                nav_contact: 'Kontak',
+                nav_contact_mobile: 'Kontak & Lokasi',
+                btn_contact_us: 'Hubungi Kami',
+                btn_system_login: 'Login',
+                btn_enter_invoice_system: 'Masuk ke Sistem Invoice',
+                btn_enter_portal_system: 'Masuk ke Portal Sistem',
+                branch_modal_title: 'Pilih Sistem Tujuan Login',
+                branch_modal_sub: 'Portal Administrasi Terpadu PT. Marindo Jaya Maros',
+                branch_inv_title: 'Sistem Invoice & Billing',
+                branch_inv_desc: 'Kelola Invoice, Packing List, Surat Jalan, Kwitansi, Database Buyer & Rekapitulasi.',
+                branch_inv_cta: 'Masuk ke Invoice',
+                branch_stf_title: 'Sistem Stuffing & Karantina',
+                branch_stf_desc: 'Permohonan Stuffing, Berita Acara, Foto Kegiatan, Pernyataan & Rekap Kontainer.',
+                branch_stf_cta: 'Masuk ke Stuffing',
+                branch_auth_note: 'Kedua sistem menggunakan autentikasi staf PT. Marindo Jaya Maros.',
+                floating_wa_label: 'Chat WhatsApp',
+                hero_badge: 'Seafood Processing, Cold Storage & Export - Domestic',
+                hero_title: 'Mitra Terpercaya Pengolahan Hasil Laut &amp; <span class="text-sky-300">Cold Storage</span>',
+                hero_desc: 'PT. Marindo Jaya Maros menghadirkan standar mutu tinggi dalam pengolahan produk perikanan beku, penyimpanan rantai dingin berkapasitas besar, serta distribusi ekspor dan domestik yang tepat waktu.',
+                hero_cta_products: 'Lihat Komoditas Produk',
+                hero_cta_quote: 'Minta Penawaran Harga',
+                hero_stat_1: 'Cold Storage Terkontrol',
+                hero_stat_2: 'Komoditas Laut Pilihan',
+                hero_stat_3: 'Ekspor & Antar Pulau',
+                hero_card_kicker: 'Standar Operasional',
+                hero_card_title: 'Kualitas & Ketertelusuran',
+                hero_feat_1_title: 'Seafood Processing Unit',
+                hero_feat_1_desc: 'Sortasi ukuran (grading), pembersihan higienis, dan pembekuan cepat (ABF / IQF) untuk menjaga kesegaran alami.',
+                hero_feat_2_title: 'Cold Storage Facility',
+                hero_feat_2_desc: 'Gudang beku bersuhu stabil dengan pemantauan suhu berkala serta penataan palet dan tier kontainer yang terukur.',
+                hero_feat_3_title: 'Export & Domestic Logistics',
+                hero_feat_3_desc: 'Pengiriman kontainer berpendingin (Reefer Container) & kargo udara dari pelabuhan dan bandara utama Makassar.',
+                hero_portal_title: 'Portal Administrasi Staf',
+                hero_portal_sub: 'Invoice, Packing List & Surat Jalan',
+                btn_open_system: 'Buka Sistem',
+                about_kicker: 'Profil Perusahaan',
+                about_title: 'Mengolah Kekayaan Laut Sulawesi Selatan untuk Pasar Nasional & Global',
+                about_p1: 'Berlokasi strategis di jalur poros Makassar – Pangkep, Kabupaten Maros, <strong class="whitespace-nowrap">PT. Marindo Jaya Maros</strong> bergerak di bidang pengolahan hasil perikanan, penyediaan jasa penyimpanan rantai dingin (<em>Cold Storage</em>), serta perdagangan komoditas laut unggulan untuk kebutuhan domestik maupun ekspor.',
+                about_p2: 'Didukung sumber bahan baku langsung dari perairan Sulawesi dan jaringan pemasok terpercaya, kami berkomitmen menghadirkan produk perikanan dengan spesifikasi ukuran yang akurat, bobot bersih terjamin, dan pengiriman tepat waktu.',
+                about_cta_facilities: 'Jelajahi Fasilitas Kami',
+                about_cta_visit: 'Jadwalkan Kunjungan',
+                about_card_1_title: 'Jaminan Kualitas',
+                about_card_1_desc: 'Penerapan rantai dingin ketat dari proses penerimaan, pencucian, pembekuan, hingga pemuatan ke dalam kontainer berpendingin.',
+                about_card_2_title: 'Akurasi Timbangan & Size',
+                about_card_2_desc: 'Setiap kemasan dilengkapi pencatatan Net Weight, Gross Weight, dan susunan tier kontainer yang terverifikasi.',
+                about_card_3_title: 'Ekspor & Domestik',
+                about_card_3_desc: 'Melayani pengiriman antar-pulau domestik maupun kesiapan dokumen dan standar mutu untuk pasar ekspor internasional.',
+                about_card_4_title: 'Kemitraan Jangka Panjang',
+                about_card_4_desc: 'Bekerja sama langsung dengan jaringan nelayan dan pemasok lokal Sulawesi Selatan demi kepastian pasokan sepanjang tahun.',
+                services_kicker: 'Layanan Utama',
+                services_title: 'Solusi Lengkap Pengolahan & Distribusi Perikanan',
+                services_desc: 'Tiga pilar utama operasional PT. Marindo Jaya Maros dalam menjaga mutu dan kesegaran produk hasil laut Anda.',
+                srv_1_title: 'Seafood Processing',
+                srv_1_desc: 'Pengolahan ikan pelagis, ikan demersal, udang, dan cephalopoda (cumi-cumi/gurita/sotong) dalam bentuk Whole Round, Gutted & Scaled, Fillet, maupun Headless sesuai permintaan buyer.',
+                srv_1_b1: 'Grading & Sizing Presisi',
+                srv_1_b2: 'Pembekuan Cepat Air Blast Freezer',
+                srv_1_b3: 'Kemasan Master Carton (MC) & Polybag',
+                srv_2_title: 'Cold Storage & Handling',
+                srv_2_desc: 'Fasilitas penyimpanan beku bersuhu rendah untuk menjaga kualitas fisik, warna, dan tekstur komoditas laut sebelum didistribusikan ke tujuan akhir.',
+                srv_2_b1: 'Kontrol Suhu Terjaga 24/7',
+                srv_2_b2: 'Manajemen Stok FIFO Teratur',
+                srv_2_b3: 'Layanan Stuffing Kontainer Higienis',
+                srv_3_title: 'Export & Domestic Supply',
+                srv_3_desc: 'Pengiriman skala kontainer (20ft / 40ft Reefer) maupun partai komersial ke seluruh pelabuhan utama Indonesia dan negara tujuan ekspor.',
+                srv_3_b1: 'Dokumen Invoice, Packing List & SJ Lengkap',
+                srv_3_b2: 'Peta Susunan Tier Kontainer',
+                srv_3_b3: 'Pengiriman Laut & Udara Terjadwal',
+                fac_kicker: 'Fasilitas & Jaminan Mutu',
+                fac_title: 'Infrastruktur Rantai Dingin & Standar Keamanan Pangan',
+                fac_desc: 'Setiap tahapan produksi dirancang untuk mempertahankan suhu inti ikan tetap stabil, higienis, dan siap memenuhi standar audit kualitas ekspor maupun domestik.',
+                fac_badge_trace: 'Ketertelusuran Lot Penuh',
+                fac_metric_1_title: 'Cold Storage Chamber',
+                fac_metric_1_desc: 'Suhu penyimpanan beku stabil dengan sensor pemantauan berkala 24 jam.',
+                fac_metric_2_title: 'Air Blast Freezer (ABF)',
+                fac_metric_2_desc: 'Pembekuan cepat bertekanan udara dingin tinggi untuk mengunci kesegaran sel daging.',
+                fac_metric_3_title: 'Reefer Loading Dock',
+                fac_metric_3_desc: 'Area pemuatan kontainer tertutup dengan pemetaan tier barang yang presisi.',
+                fac_metric_4_title: 'Quality Control Ketat',
+                fac_metric_4_desc: 'Pemeriksaan organoleptik, suhu inti, dan verifikasi bobot bersih setiap Master Carton.',
+                flow_title: 'Alur Standar Rantai Dingin (Cold Chain Workflow)',
+                flow_sub: 'Menjaga suhu inti produk tetap rendah sejak bahan baku tiba hingga pemuatan kontainer.',
+                flow_badge: 'Zero Cold-Chain Break',
+                flow_1_title: 'Penerimaan & Sortasi',
+                flow_1_desc: 'Pengecekan kesegaran bahan baku (suhu ≤ 4°C), pencucian air dingin higienis, dan grading ukuran presisi.',
+                flow_2_title: 'Processing & Freezing',
+                flow_2_desc: 'Pengolahan WR/WGG/Fillet dan pembekuan cepat melalui Air Blast Freezer hingga suhu inti mencapai -18°C atau lebih rendah.',
+                flow_3_title: 'Glazing & MC Packing',
+                flow_3_desc: 'Pelapisan es pelindung (glazing), penimbangan net weight akurat, serta pengemasan dalam polybag & Master Carton berlabel lot.',
+                flow_4_title: 'Cold Storage & Stuffing',
+                flow_4_desc: 'Penyimpanan teratur berbasis FIFO di ruang -25°C dan pemuatan cepat ke Reefer Container lengkap dengan dokumen ekspor/domestik.',
+                products_kicker: 'Komoditas Unggulan',
+                products_title: 'Produk Hasil Laut Pilihan',
+                products_desc: 'Pilih kategori atau cari nama spesies di bawah untuk melihat spesifikasi ukuran (size), bentuk olahan, dan kemasan standar ekspor maupun domestik.',
+                search_placeholder: 'Cari spesies / nama latin...',
+                filter_all: 'Semua Produk (23)',
+                filter_cephalopoda: 'Cephalopoda (3)',
+                filter_pelagic: 'Pelagic (10)',
+                filter_demersal: 'Demersal (8)',
+                filter_crustacea: 'Shrimp / Crustacea (2)',
+                empty_search_title: 'Komoditas tidak ditemukan',
+                empty_search_desc: 'Coba gunakan kata kunci lain atau tampilkan semua kategori produk.',
+                empty_search_reset: 'Tampilkan Semua Produk',
+                card_label_form: 'Bentuk:',
+                card_label_size: 'Size:',
+                card_btn_specs: 'Spesifikasi',
+                card_btn_inquire_title: 'Minta Penawaran Produk Ini',
+                contact_kicker: 'Hubungi Kami',
+                contact_title: 'Siap Bekerja Sama untuk Kebutuhan Pasokan Hasil Laut Anda',
+                contact_desc: 'Silakan hubungi tim pemasaran dan operasional kami untuk informasi ketersediaan stok, spesifikasi ukuran, maupun penawaran harga terbaru.',
+                contact_address_title: 'Alamat Kantor & Cold Storage',
+                contact_address_text: 'JL. Dr. Ratulangi (Poros Makassar – Pangkep), Desa/Kelurahan Allepolea, Kec. Lau, Kab. Maros, Provinsi Sulawesi Selatan. Kode Pos: 90514',
+                contact_open_maps: 'Buka di Google Maps',
+                contact_phone_title: 'Telepon / WhatsApp',
+                contact_email_title: 'Email Resmi',
+                form_title: 'Formulir Permintaan Penawaran',
+                form_desc: 'Isi kebutuhan komoditas Anda untuk terhubung langsung ke WhatsApp tim marketing kami.',
+                form_label_name: 'Nama Lengkap',
+                form_ph_name: 'Nama PIC / Pemesan',
+                form_label_company: 'Nama Perusahaan',
+                form_ph_company: 'PT / CV / Buyer',
+                form_label_product: 'Komoditas yang Diminati',
+                form_opt_coldstorage: 'Jasa Cold Storage',
+                form_label_dest: 'Tujuan Pengiriman',
+                form_ph_dest: 'Domestik / Negara Tujuan',
+                form_label_notes: 'Detail Kebutuhan (Size, Estimasi Tonase/Box)',
+                form_ph_notes: 'Tuliskan spesifikasi ukuran dan perkiraan volume kebutuhan Anda...',
+                form_submit: 'Kirim Permintaan via WhatsApp',
+                footer_about: 'Tentang',
+                footer_products: 'Produk',
+                footer_portal: 'Portal Billing Staf →',
+                modal_label_form: 'Bentuk Olahan:',
+                modal_label_sizes: 'Pilihan Size:',
+                modal_label_pack: 'Pembekuan & Kemasan:',
+                btn_close: 'Tutup',
+                btn_inquire_this_product: 'Tanyakan Penawaran Produk Ini'
+            },
+            en: {
+                page_title: 'PT. MARINDO JAYA MAROS — Seafood Processing, Cold Storage & Export - Domestic',
+                nav_home: 'Home',
+                nav_about: 'About Us',
+                nav_services: 'Services',
+                nav_services_mobile: 'Core Services',
+                nav_facilities: 'Facilities & QA',
+                nav_products: 'Commodities',
+                nav_gallery: 'Gallery',
+                gal_kicker: 'Photo Documentation',
+                gal_title: 'Processing, QC & Frozen Product Gallery',
+                gal_desc: 'Direct snapshots of Quality Control inspection, hygienic packaging, and frozen seafood condition at PT. Marindo Jaya Maros.',
+                gal_filter_all: 'All (26)',
+                gal_filter_proc: 'Processing & QC',
+                gal_filter_prod: 'Frozen Products',
+                nav_contact: 'Contact',
+                nav_contact_mobile: 'Contact & Location',
+                btn_contact_us: 'Contact Us',
+                btn_system_login: 'Login',
+                btn_enter_invoice_system: 'Enter Invoice System',
+                btn_enter_portal_system: 'Enter System Portal',
+                branch_modal_title: 'Select Login Destination',
+                branch_modal_sub: 'Integrated Staff Portal — PT. Marindo Jaya Maros',
+                branch_inv_title: 'Invoice & Billing System',
+                branch_inv_desc: 'Manage Invoices, Packing Lists, Delivery Orders, Receipts, Buyer DB & Reports.',
+                branch_inv_cta: 'Enter Invoice System',
+                branch_stf_title: 'Stuffing & Quarantine System',
+                branch_stf_desc: 'Stuffing Requests, Minutes, Activity Photos, Declarations & Container Recap.',
+                branch_stf_cta: 'Enter Stuffing System',
+                branch_auth_note: 'Both systems use PT. Marindo Jaya Maros staff authentication.',
+                floating_wa_label: 'Chat WhatsApp',
+                hero_badge: 'Seafood Processing, Cold Storage & Export - Domestic',
+                hero_title: 'Trusted Partner for Seafood Processing &amp; <span class="text-sky-300">Cold Storage</span>',
+                hero_desc: 'PT. Marindo Jaya Maros delivers high quality standards in frozen seafood processing, large-capacity cold chain storage, and punctual export and domestic distribution.',
+                hero_cta_products: 'Explore Commodities',
+                hero_cta_quote: 'Request a Quote',
+                hero_stat_1: 'Controlled Cold Storage',
+                hero_stat_2: 'Selected Marine Species',
+                hero_stat_3: 'Export & Inter-Island',
+                hero_card_kicker: 'Operational Standards',
+                hero_card_title: 'Quality & Traceability',
+                hero_feat_1_title: 'Seafood Processing Unit',
+                hero_feat_1_desc: 'Accurate size grading, hygienic cleaning, and rapid freezing (ABF / IQF) to preserve natural freshness.',
+                hero_feat_2_title: 'Cold Storage Facility',
+                hero_feat_2_desc: 'Temperature-stabilized cold warehouse with continuous monitoring and measurable pallet & container tier arrangement.',
+                hero_feat_3_title: 'Export & Domestic Logistics',
+                hero_feat_3_desc: 'Reefer container shipping and air cargo dispatch from Makassar’s primary seaports and international airport.',
+                hero_portal_title: 'Staff Administration Portal',
+                hero_portal_sub: 'Invoice, Packing List & Delivery Order',
+                btn_open_system: 'Open System',
+                about_kicker: 'Company Profile',
+                about_title: 'Processing South Sulawesi’s Marine Harvest for National & Global Markets',
+                about_p1: 'Strategically located along the Makassar – Pangkep main corridor in Maros Regency, <strong class="whitespace-nowrap">PT. Marindo Jaya Maros</strong> specializes in seafood processing, cold chain storage services (<em>Cold Storage</em>), and premium marine commodity trading for domestic and export markets.',
+                about_p2: 'Supported by direct raw material sourcing from Sulawesi waters and trusted supplier networks, we are committed to delivering seafood products with accurate size grading, verified net weight, and on-time delivery.',
+                about_cta_facilities: 'Explore Our Facilities',
+                about_cta_visit: 'Schedule a Visit',
+                about_card_1_title: 'Quality Assurance',
+                about_card_1_desc: 'Strict cold chain management from raw material receiving, washing, and freezing to loading into refrigerated containers.',
+                about_card_2_title: 'Weight & Size Accuracy',
+                about_card_2_desc: 'Every shipment includes verified Net Weight, Gross Weight, and container tier stowage records.',
+                about_card_3_title: 'Export & Domestic',
+                about_card_3_desc: 'Serving inter-island domestic shipments as well as full documentation and quality compliance for international export.',
+                about_card_4_title: 'Long-Term Partnership',
+                about_card_4_desc: 'Working directly with local fishermen and supplier networks across South Sulawesi to ensure year-round supply.',
+                services_kicker: 'Core Services',
+                services_title: 'Complete Seafood Processing & Distribution Solutions',
+                services_desc: 'Three operational pillars of PT. Marindo Jaya Maros in preserving the quality and freshness of your marine products.',
+                srv_1_title: 'Seafood Processing',
+                srv_1_desc: 'Processing of pelagic fish, demersal fish, shrimp, and cephalopods (squid/octopus/cuttlefish) in Whole Round, Gutted & Scaled, Fillet, or Headless forms per buyer specifications.',
+                srv_1_b1: 'Precision Grading & Sizing',
+                srv_1_b2: 'Rapid Air Blast Freezing',
+                srv_1_b3: 'Master Carton (MC) & Polybag Packaging',
+                srv_2_title: 'Cold Storage & Handling',
+                srv_2_desc: 'Low-temperature frozen storage facilities designed to maintain physical quality, color, and texture prior to final distribution.',
+                srv_2_b1: '24/7 Temperature Control',
+                srv_2_b2: 'Structured FIFO Inventory Management',
+                srv_2_b3: 'Hygienic Container Stuffing Service',
+                srv_3_title: 'Export & Domestic Supply',
+                srv_3_desc: 'Full container shipments (20ft / 40ft Reefer) and commercial consignments to major Indonesian ports and international export destinations.',
+                srv_3_b1: 'Complete Invoice, Packing List & Delivery Docs',
+                srv_3_b2: 'Container Tier Stowage Plan',
+                srv_3_b3: 'Scheduled Sea & Air Freight',
+                fac_kicker: 'Facilities & Quality Assurance',
+                fac_title: 'Cold Chain Infrastructure & Food Safety Standards',
+                fac_desc: 'Every stage of production is engineered to keep product core temperatures stable, hygienic, and compliant with export and domestic quality audits.',
+                fac_badge_trace: 'Full Lot Traceability',
+                fac_metric_1_title: 'Cold Storage Chamber',
+                fac_metric_1_desc: 'Stabilized frozen storage with 24-hour continuous digital temperature monitoring.',
+                fac_metric_2_title: 'Air Blast Freezer (ABF)',
+                fac_metric_2_desc: 'High-velocity cold air rapid freezing to lock in cellular moisture and freshness.',
+                fac_metric_3_title: 'Reefer Loading Dock',
+                fac_metric_3_desc: 'Enclosed container loading bay with accurate tier-by-tier stowage mapping.',
+                fac_metric_4_title: 'Strict Quality Control',
+                fac_metric_4_desc: 'Organoleptic inspection, core temperature checks, and net weight verification per Master Carton.',
+                flow_title: 'Standard Cold Chain Workflow',
+                flow_sub: 'Maintaining low core temperatures from raw material arrival through container stuffing.',
+                flow_badge: 'Zero Cold-Chain Break',
+                flow_1_title: 'Receiving & Grading',
+                flow_1_desc: 'Freshness & temperature inspection (≤ 4°C), hygienic chilled water washing, and precision size grading.',
+                flow_2_title: 'Processing & Freezing',
+                flow_2_desc: 'WR/WGG/Fillet preparation followed by rapid Air Blast Freezing until core temperature reaches -18°C or lower.',
+                flow_3_title: 'Glazing & MC Packing',
+                flow_3_desc: 'Protective ice glazing, verified net weighing, and packaging in inner polybags & lot-labeled Master Cartons.',
+                flow_4_title: 'Cold Storage & Stuffing',
+                flow_4_desc: 'FIFO-managed storage at -25°C and rapid loading into Reefer Containers with complete shipping documents.',
+                products_kicker: 'Featured Commodities',
+                products_title: 'Selected Marine Products',
+                products_desc: 'Select a category or search by species name below to view size specifications, processing forms, and standard export or domestic packaging.',
+                search_placeholder: 'Search species / scientific name...',
+                filter_all: 'All Products (23)',
+                filter_cephalopoda: 'Cephalopods (3)',
+                filter_pelagic: 'Pelagic (10)',
+                filter_demersal: 'Demersal (8)',
+                filter_crustacea: 'Shrimp / Crustacea (2)',
+                empty_search_title: 'No matching commodities found',
+                empty_search_desc: 'Try another keyword or reset the filter to view all available seafood products.',
+                empty_search_reset: 'Show All Products',
+                card_label_form: 'Form:',
+                card_label_size: 'Size:',
+                card_btn_specs: 'Specifications',
+                card_btn_inquire_title: 'Request Quote for This Product',
+                contact_kicker: 'Contact Us',
+                contact_title: 'Ready to Partner for Your Seafood Supply Needs',
+                contact_desc: 'Reach out to our marketing and operations team for stock availability, size specifications, and our latest price quotations.',
+                contact_address_title: 'Office & Cold Storage Address',
+                contact_address_text: 'JL. Dr. Ratulangi (Poros Makassar – Pangkep), Allepolea, Lau District, Maros Regency, South Sulawesi, Indonesia. Postal Code: 90514',
+                contact_open_maps: 'Open in Google Maps',
+                contact_phone_title: 'Phone / WhatsApp',
+                contact_email_title: 'Official Email',
+                form_title: 'Quotation Request Form',
+                form_desc: 'Fill in your commodity requirements to connect directly with our marketing team via WhatsApp.',
+                form_label_name: 'Full Name',
+                form_ph_name: 'PIC / Buyer Name',
+                form_label_company: 'Company Name',
+                form_ph_company: 'Company / Importer / Buyer',
+                form_label_product: 'Interested Commodity',
+                form_opt_coldstorage: 'Cold Storage Service',
+                form_label_dest: 'Destination',
+                form_ph_dest: 'Domestic / Destination Country',
+                form_label_notes: 'Requirement Details (Size, Est. Tonnage/Boxes)',
+                form_ph_notes: 'Specify desired sizes and estimated order volume...',
+                form_submit: 'Send Inquiry via WhatsApp',
+                footer_about: 'About',
+                footer_products: 'Products',
+                footer_portal: 'Staff Billing Portal →',
+                modal_label_form: 'Processing Form:',
+                modal_label_sizes: 'Available Sizes:',
+                modal_label_pack: 'Freezing & Packaging:',
+                btn_close: 'Close',
+                btn_inquire_this_product: 'Request Quote for This Product'
+            }
+        };
+
+        let currentLang = localStorage.getItem('mjm_landing_lang') === 'en' ? 'en' : 'id';
+        let currentProductFilter = 'ALL';
+        let currentProductSearch = '';
+
+        function t(key) {
+            return (UI_TRANSLATIONS[currentLang] && UI_TRANSLATIONS[currentLang][key])
+                || UI_TRANSLATIONS.id[key]
+                || key;
+        }
+
+        // Data Komoditas Produk PT. Marindo Jaya Maros (23 Komoditas Unggulan)
+        const PRODUCTS_CATALOG = [
+            // ==================== CEPHALOPODA ====================
+            {
+                id: 'cuttle-fish',
+                category: 'CEPHALOPODA',
+                badge: 'Cephalopoda',
+                badgeEn: 'Cephalopod',
+                title: 'Cuttle Fish',
+                latin: 'Sepia sp',
+                wikiTitle: 'Common_cuttlefish',
+                inquiryOption: 'Cuttle Fish (Sepia sp)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Sepia_officinalis_%28aquarium%29.jpg/800px-Sepia_officinalis_%28aquarium%29.jpg',
+                fallbackColor: '#0f172a',
+                shortDesc: 'Sotong / Cuttle Fish segar tangkapan perairan Sulawesi, diproses higienis dengan standar pembekuan ekspor maupun domestik.',
+                shortDescEn: 'Fresh cuttlefish harvested from Sulawesi waters, hygienically processed under export and domestic freezing standards.',
+                form: 'Whole Round (WR), Roll & Etc.',
+                sizes: '100 / 1000 gr Up',
+                packaging: 'IQF, Semi IQF or Block, Customer Packing'
+            },
+            {
+                id: 'octopus',
+                category: 'CEPHALOPODA',
+                badge: 'Cephalopoda',
+                badgeEn: 'Cephalopod',
+                title: 'Octopus',
+                latin: 'Octopus vulgaris',
+                wikiTitle: 'Octopus_vulgaris',
+                inquiryOption: 'Octopus (Octopus vulgaris)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Octopus2.jpg/800px-Octopus2.jpg',
+                fallbackColor: '#1e293b',
+                shortDesc: 'Gurita pilihan berkualitas tinggi dengan tekstur kenyal alami, tersedia dalam bentuk Whole Round, Ball Type, hingga potongan Yucatan.',
+                shortDescEn: 'Premium-grade octopus with natural firm texture, available in Whole Round, Ball Type, and Yucatan cuts.',
+                form: 'Whole Round, Ball Type, Yucatan & Etc.',
+                sizes: '100 gr Up',
+                packaging: 'IQF, Semi IQF or Block, Customer Packing'
+            },
+            {
+                id: 'squid',
+                category: 'CEPHALOPODA',
+                badge: 'Cephalopoda',
+                badgeEn: 'Cephalopod',
+                title: 'Squid',
+                latin: 'Loligo sp',
+                wikiTitle: 'Loligo_vulgaris',
+                inquiryOption: 'Squid (Loligo sp)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Loligo_vulgaris.jpg/800px-Loligo_vulgaris.jpg',
+                fallbackColor: '#0c4a6e',
+                shortDesc: 'Cumi-cumi segar hasil tangkapan laut Sulawesi yang dibekukan cepat untuk mempertahankan warna cerah dan kesegarannya.',
+                shortDescEn: 'Fresh squid caught in Sulawesi seas, rapidly frozen to preserve bright skin color and natural freshness.',
+                form: 'Whole Round (WR), Roll & Etc.',
+                sizes: '100 gr Up',
+                packaging: 'IQF, Semi IQF or Block, Customer Packing'
+            },
+
+            // ==================== PELAGIC ====================
+            {
+                id: 'ribbon-fish',
+                category: 'PELAGIC',
+                badge: 'Pelagic',
+                title: 'Ribbon Fish',
+                latin: 'Trichiurus lepturus',
+                wikiTitle: 'Largehead_hairtail',
+                inquiryOption: 'Ribbon Fish (Trichiurus lepturus)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Trichiurus_lepturus.jpg/800px-Trichiurus_lepturus.jpg',
+                fallbackColor: '#1e3a8a',
+                shortDesc: 'Ikan Layur (Ribbon Fish) dengan kilap kulit perak alami yang terjaga melalui rantai dingin terkontrol sejak pendaratan.',
+                shortDescEn: 'Ribbon fish with natural silver skin sheen preserved through strict cold chain handling from landing.',
+                form: 'WR, WG & Etc.',
+                sizes: '100 / 1000 gr Up',
+                packaging: 'IQF, Semi IQF or Block'
+            },
+            {
+                id: 'mahi-mahi',
+                category: 'PELAGIC',
+                badge: 'Pelagic',
+                title: 'Mahi-Mahi',
+                latin: 'Coryphaena hippurus',
+                wikiTitle: 'Mahi-mahi',
+                inquiryOption: 'Mahi-Mahi (Coryphaena hippurus)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Coryphaena_hippurus.jpg/800px-Coryphaena_hippurus.jpg',
+                fallbackColor: '#0369a1',
+                shortDesc: 'Ikan Lemadang / Mahi-Mahi berdaging tebal untuk kebutuhan industri fillet, steak, maupun ekspor whole round.',
+                shortDescEn: 'Thick-fleshed Mahi-Mahi ideal for filleting, steak processing, and whole round export shipments.',
+                form: 'WR, Fillet & Etc.',
+                sizes: '2/4 Kg – 4 Kg Up',
+                packaging: 'IQF, Glazing, Tube & Etc.'
+            },
+            {
+                id: 'marlin',
+                category: 'PELAGIC',
+                badge: 'Pelagic',
+                title: 'Marlin',
+                latin: 'Istiompax indica',
+                wikiTitle: 'Black_marlin',
+                inquiryOption: 'Marlin (Istiompax indica)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Black_marlin.jpg/800px-Black_marlin.jpg',
+                fallbackColor: '#102642',
+                shortDesc: 'Ikan Marlin laut dalam bertekstur padat, diproses menjadi loin, fillet, maupun whole round beku darat (Land Frozen).',
+                shortDescEn: 'Firm-textured deep-sea Marlin processed into loins, fillets, or land-frozen whole round.',
+                form: 'WR, Loin, Fillet & Etc.',
+                sizes: 'By Request',
+                packaging: 'IQF, Land Frozen'
+            },
+            {
+                id: 'sardine',
+                category: 'PELAGIC',
+                badge: 'Pelagic',
+                title: 'Sardine',
+                latin: 'Sardinella lemuru',
+                wikiTitle: 'European_pilchard',
+                inquiryOption: 'Sardine (Sardinella lemuru)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Sardina_pilchardus_2011.jpg/800px-Sardina_pilchardus_2011.jpg',
+                fallbackColor: '#1e40af',
+                shortDesc: 'Ikan Sarden / Lemuru pelagis segar yang dibekukan dalam blok maupun Semi IQF untuk pasokan industri pengolahan dan distribusi.',
+                shortDescEn: 'Fresh pelagic sardines frozen in block or Semi IQF formats for industrial processing and wholesale supply.',
+                form: 'WR, WG & Etc.',
+                sizes: '10 gr Up',
+                packaging: 'Semi IQF, Block Frozen'
+            },
+            {
+                id: 'flying-fish',
+                category: 'PELAGIC',
+                badge: 'Pelagic',
+                title: 'Flying Fish',
+                latin: 'Cypselurus poecilopterus',
+                wikiTitle: 'Flying_fish',
+                useCustomImage: true,
+                inquiryOption: 'Flying Fish (Cypselurus poecilopterus)',
+                image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pink-wing_flying_fish.jpg?width=800',
+                fallbackUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Flying_fish_from_water.jpg?width=800',
+                fallbackColor: '#0284c7',
+                shortDesc: 'Ikan Terbang / Tuing-tuing khas perairan Sulawesi Selatan dengan sortasi ukuran seragam dan pembekuan cepat.',
+                shortDescEn: 'Signature South Sulawesi flying fish sorted into uniform grades and rapidly frozen.',
+                form: 'WR, WGG & Etc.',
+                sizes: '10 gr Up',
+                packaging: 'IQF, Semi IQF or Block'
+            },
+            {
+                id: 'bukur-sukang',
+                category: 'PELAGIC',
+                badge: 'Pelagic',
+                title: 'Bukur / Sukang',
+                latin: 'Aluterus monoceros',
+                wikiTitle: 'Unicorn_leatherjacket_filefish',
+                inquiryOption: 'Bukur / Sukang (Aluterus monoceros)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Aluterus_monoceros_1.jpg/800px-Aluterus_monoceros_1.jpg',
+                fallbackColor: '#0f766e',
+                shortDesc: 'Ikan Ayam-Ayam / Bukur / Sukang berdaging putih bersih yang banyak diminati pasar ekspor Asia dan domestik.',
+                shortDescEn: 'Clean white-fleshed Unicorn Leatherjacket (Bukur / Sukang) highly sought after in Asian export and domestic markets.',
+                form: 'WR, WGG & Etc.',
+                sizes: '100 gr Up',
+                packaging: 'IQF, Semi IQF or Block'
+            },
+            {
+                id: 'silver-sillago',
+                category: 'PELAGIC',
+                badge: 'Pelagic',
+                title: 'Ikan Pecah Piring / Silver Sillago',
+                latin: 'Sillago sihama',
+                wikiTitle: 'Northern_whiting',
+                useCustomImage: true,
+                inquiryOption: 'Ikan Pecah Piring / Silver Sillago (Sillago sihama)',
+                image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sillago_sihama_South_Africa.jpg?width=800',
+                fallbackUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sillago_sihama_Thailand.jpg?width=800',
+                fallbackColor: '#0369a1',
+                shortDesc: 'Ikan Pecah Piring / Rejung (Silver Sillago) segar dengan daging putih lembut, ukuran terstandarisasi, dan pembekuan Semi IQF maupun Block Frozen.',
+                shortDescEn: 'Fresh Silver Sillago (Ikan Pecah Piring) featuring tender white flesh, standardized size grading, and Semi IQF or Block Frozen packaging.',
+                form: 'WR, WGG & Etc.',
+                sizes: '10 gr Up',
+                packaging: 'Semi IQF, Block Frozen'
+            },
+            {
+                id: 'yellowfin-tuna',
+                category: 'PELAGIC',
+                badge: 'Pelagic',
+                title: 'Yellowfin Tuna',
+                latin: 'Thunnus albacares',
+                wikiTitle: 'Yellowfin_tuna',
+                inquiryOption: 'Yellowfin Tuna (Thunnus albacares)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Thunnus_albacares.png/800px-Thunnus_albacares.png',
+                fallbackColor: '#1e3a8a',
+                shortDesc: 'Ikan Tuna Sirip Kuning (Yellowfin Tuna) diproses menjadi Loin, Saku, Steak, maupun Ground Meat untuk pasar ekspor & horeca.',
+                shortDescEn: 'Yellowfin Tuna processed into Loins, Saku blocks, Steaks, and Ground Meat for export and HoReCa supply.',
+                form: 'Loin, Saku, Steak, GG',
+                sizes: '2/3 Kg, 3/5 Kg, 5 Kg Up',
+                packaging: 'Vacuum Pack, IVP, Master Carton'
+            },
+            {
+                id: 'skipjack-tuna',
+                category: 'PELAGIC',
+                badge: 'Pelagic',
+                title: 'Skipjack Tuna',
+                latin: 'Katsuwonus pelamis',
+                wikiTitle: 'Skipjack_tuna',
+                inquiryOption: 'Skipjack Tuna (Katsuwonus pelamis)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Katsuwonus_pelamis.png/800px-Katsuwonus_pelamis.png',
+                fallbackColor: '#172554',
+                shortDesc: 'Ikan Cakalang (Skipjack Tuna) tangkapan perairan timur Indonesia untuk pasokan industri pengalengan, loin, dan distribusi domestik.',
+                shortDescEn: 'Skipjack Tuna caught in eastern Indonesian waters for canning plants, cooked/raw loins, and domestic distribution.',
+                form: 'Whole Round (WR), Loin',
+                sizes: '1.0 – 3.5 Kg Up',
+                packaging: 'Brine / Air Blast Frozen, Bulk / MC'
+            },
+
+            // ==================== DEMERSAL ====================
+            {
+                id: 'parrot-fish',
+                category: 'DEMERSAL',
+                badge: 'Demersal',
+                title: 'Parrot Fish',
+                latin: 'Scarus sp',
+                wikiTitle: 'Scarus_ghobban',
+                inquiryOption: 'Parrot Fish (Scarus sp)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Scarus_ghobban_in_Maldives.jpg/800px-Scarus_ghobban_in_Maldives.jpg',
+                fallbackColor: '#0e7490',
+                shortDesc: 'Ikan Kakatua (Parrot Fish) perairan karang Sulawesi, tersedia dalam bentuk Fillet, Whole Round, maupun WGG.',
+                shortDescEn: 'Sulawesi reef Parrot Fish available in Fillet, Whole Round, and WGG processing formats.',
+                form: 'Fillet, WR, WGG & Etc.',
+                sizes: '300 gr Up',
+                packaging: 'IQF, Semi IQF or Block Frozen'
+            },
+            {
+                id: 'grouper',
+                category: 'DEMERSAL',
+                badge: 'Demersal',
+                title: 'Grouper',
+                latin: 'Epinephelus sp',
+                wikiTitle: 'Malabar_grouper',
+                inquiryOption: 'Grouper (Epinephelus sp)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Epinephelus_malabaricus.jpg/800px-Epinephelus_malabaricus.jpg',
+                fallbackColor: '#0c4a6e',
+                shortDesc: 'Ikan Kerapu (Grouper) komoditas unggulan ekspor dengan daging putih lembut, diolah higienis sesuai standar buyer.',
+                shortDescEn: 'Export-grade Grouper featuring tender white flesh, hygienically processed to buyer specifications.',
+                form: 'Fillet, WR, WGG & Etc.',
+                sizes: '100 gr Up',
+                packaging: 'IQF, Semi IQF or Block'
+            },
+            {
+                id: 'coral-trout',
+                category: 'DEMERSAL',
+                badge: 'Demersal',
+                title: 'Coral Trout',
+                latin: 'Plectropomus leopardus',
+                wikiTitle: 'Leopard_coral_grouper',
+                inquiryOption: 'Coral Trout (Plectropomus leopardus)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Plectropomus_leopardus.jpg/800px-Plectropomus_leopardus.jpg',
+                fallbackColor: '#991b1b',
+                shortDesc: 'Ikan Sunu Merah (Coral Trout) kualitas premium dengan warna kulit merah cerah alami dan kesegaran terjamin.',
+                shortDescEn: 'Premium Leopard Coral Trout with vibrant natural red skin color and guaranteed freshness.',
+                form: 'Fillet, WR, WGG & Etc.',
+                sizes: '300 gr Up',
+                packaging: 'IQF, Semi IQF or Block'
+            },
+            {
+                id: 'lyretail-grouper',
+                category: 'DEMERSAL',
+                badge: 'Demersal',
+                title: 'Lyretail Grouper',
+                latin: 'Variola louti',
+                wikiTitle: 'Yellow-edged_lyretail',
+                inquiryOption: 'Lyretail Grouper (Variola sp)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Variola_louti_1.jpg/800px-Variola_louti_1.jpg',
+                fallbackColor: '#9a3412',
+                shortDesc: 'Ikan Kerapu Ekor Gunting (Lyretail Grouper) pilihan dengan sortasi size presisi dan pembekuan cepat.',
+                shortDescEn: 'Selected Lyretail Grouper graded with high size accuracy and rapid freezing.',
+                form: 'Fillet, WR, WGG & Etc.',
+                sizes: '200 gr Up',
+                packaging: 'IQF, Block Frozen'
+            },
+            {
+                id: 'red-grouper',
+                category: 'DEMERSAL',
+                badge: 'Demersal',
+                title: 'Red Grouper',
+                latin: 'Epinephelus morio',
+                wikiTitle: 'Red_grouper',
+                inquiryOption: 'Red Grouper (Epinephelus morio)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Epinephelus_morio.jpg/800px-Epinephelus_morio.jpg',
+                fallbackColor: '#7f1d1d',
+                shortDesc: 'Ikan Kerapu Merah (Red Grouper) segar untuk kebutuhan ekspor restoran, hotel, dan distributor seafood.',
+                shortDescEn: 'Fresh Red Grouper tailored for restaurant, hospitality, and international seafood distributor supply.',
+                form: 'Fillet, WR, WGG & Etc.',
+                sizes: '200 gr Up',
+                packaging: 'IQF, Semi IQF or Block Frozen'
+            },
+            {
+                id: 'barramundi',
+                category: 'DEMERSAL',
+                badge: 'Demersal',
+                title: 'Barramundi',
+                latin: 'Lates calcarifer',
+                wikiTitle: 'Barramundi',
+                inquiryOption: 'Barramundi (Lates calcarifer)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Lates_calcarifer.jpg/800px-Lates_calcarifer.jpg',
+                fallbackColor: '#1e3a8a',
+                shortDesc: 'Ikan Kakap Putih (Barramundi) berdaging tebal dan gurih, tersedia dalam potongan Fillet maupun Whole Round.',
+                shortDescEn: 'Thick-fleshed, flavorful Barramundi available in precision-cut Fillets and Whole Round.',
+                form: 'Fillet, WR, WGG & Etc.',
+                sizes: '300 gr Up',
+                packaging: 'IQF, Semi IQF or Block Frozen'
+            },
+            {
+                id: 'opang-opang',
+                category: 'DEMERSAL',
+                badge: 'Demersal',
+                title: 'Opang-Opang',
+                latin: 'Pseudorhombus arsius',
+                wikiTitle: 'Largetooth_flounder',
+                inquiryOption: 'Opang-Opang (Pleuronectiformes)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Pseudorhombus_arsius.jpg/800px-Pseudorhombus_arsius.jpg',
+                fallbackColor: '#334155',
+                shortDesc: 'Ikan Sebelah / Opang-Opang (Flatfish) perairan demersal dengan ukuran besar dan kualitas beku terjaga.',
+                shortDescEn: 'Large-sized demersal Flatfish (Opang-Opang) with maintained frozen quality.',
+                form: 'WR & Etc.',
+                sizes: '800 gr Up',
+                packaging: 'IQF, Semi IQF or Block'
+            },
+            {
+                id: 'conger-eel',
+                category: 'DEMERSAL',
+                badge: 'Demersal',
+                title: 'Conger Eel',
+                latin: 'Conger cinereus',
+                wikiTitle: 'Longfin_African_conger',
+                inquiryOption: 'Conger Eel (Anguilliformes)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Conger_conger.jpg/800px-Conger_conger.jpg',
+                fallbackColor: '#0f172a',
+                shortDesc: 'Ikan Sidat / Conger Eel laut olahan Fillet siap ekspor dengan pembekuan Block Frozen higienis.',
+                shortDescEn: 'Export-ready marine Conger Eel fillets processed under hygienic Block Frozen standards.',
+                form: 'Fillet & Etc.',
+                sizes: 'By Request',
+                packaging: 'Block Frozen'
+            },
+
+            // ==================== SHRIMP / CRUSTACEA ====================
+            {
+                id: 'vannamei-shrimp',
+                category: 'CRUSTACEA',
+                badge: 'Shrimp / Crustacea',
+                badgeEn: 'Shrimp / Crustacea',
+                title: 'Vannamei Shrimp',
+                latin: 'Litopenaeus vannamei',
+                wikiTitle: 'Whiteleg_shrimp',
+                inquiryOption: 'Vannamei Shrimp (Litopenaeus vannamei)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Litopenaeus_vannamei.jpg/800px-Litopenaeus_vannamei.jpg',
+                fallbackColor: '#0369a1',
+                shortDesc: 'Udang Vannamei Sulawesi Selatan dengan sortasi ukuran presisi, tersedia dalam bentuk HOSO, HLSO, maupun PD/PTO.',
+                shortDescEn: 'South Sulawesi Vannamei Shrimp graded with precision sizing, available in HOSO, HLSO, and PD/PTO forms.',
+                form: 'HOSO, HLSO, PD, PTO',
+                sizes: '20/30 – 100/120 pcs/kg',
+                packaging: 'IQF, Semi IQF, Block Frozen'
+            },
+            {
+                id: 'black-tiger-shrimp',
+                category: 'CRUSTACEA',
+                badge: 'Shrimp / Crustacea',
+                badgeEn: 'Shrimp / Crustacea',
+                title: 'Black Tiger Shrimp',
+                latin: 'Penaeus monodon',
+                wikiTitle: 'Penaeus_monodon',
+                inquiryOption: 'Black Tiger Shrimp (Penaeus monodon)',
+                image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Penaeus_monodon.jpg/800px-Penaeus_monodon.jpg',
+                fallbackColor: '#0f172a',
+                shortDesc: 'Udang Windu (Black Tiger) pilihan dari tambak dan perairan Sulawesi dengan warna cangkang cerah dan tekstur padat.',
+                shortDescEn: 'Selected Black Tiger Shrimp harvested from Sulawesi ponds and coastal waters with vibrant shell color and firm texture.',
+                form: 'HOSO, HLSO, Easy Peel',
+                sizes: 'U10 – 41/50 pcs/lb',
+                packaging: 'Semi IQF, Block Frozen (1.8kg / 2kg)'
+            }
+        ];
+
+        function applyLanguageTranslations() {
+            document.documentElement.lang = currentLang;
+            document.title = t('page_title');
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (key) el.textContent = t(key);
+            });
+
+            document.querySelectorAll('[data-i18n-html]').forEach(el => {
+                const key = el.getAttribute('data-i18n-html');
+                if (key) el.innerHTML = t(key);
+            });
+
+            document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+                const key = el.getAttribute('data-i18n-placeholder');
+                if (key) el.setAttribute('placeholder', t(key));
+            });
+
+            document.querySelectorAll('[data-i18n-title]').forEach(el => {
+                const key = el.getAttribute('data-i18n-title');
+                if (key) el.setAttribute('title', t(key));
+            });
+
+            const coldStorageOpt = document.getElementById('inq-opt-coldstorage');
+            if (coldStorageOpt) {
+                coldStorageOpt.textContent = t('form_opt_coldstorage');
+                coldStorageOpt.value = currentLang === 'en' ? 'Cold Storage Service' : 'Jasa Cold Storage';
+            }
+
+            const filterLabelMap = {
+                ALL: t('filter_all'),
+                CEPHALOPODA: t('filter_cephalopoda'),
+                PELAGIC: t('filter_pelagic'),
+                DEMERSAL: t('filter_demersal'),
+                CRUSTACEA: t('filter_crustacea')
+            };
+            document.querySelectorAll('.prod-filter-btn').forEach(btn => {
+                const f = btn.dataset.filter;
+                if (filterLabelMap[f]) btn.textContent = filterLabelMap[f];
+            });
+
+            document.querySelectorAll('.lang-switch-btn').forEach(btn => {
+                const isActive = btn.dataset.langBtn === currentLang;
+                btn.setAttribute('aria-pressed', String(isActive));
+                btn.className = isActive
+                    ? 'lang-switch-btn px-2.5 py-1 rounded-lg border border-navy-950 bg-navy-950 text-white shadow-2xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 transition cursor-pointer'
+                    : 'lang-switch-btn px-2.5 py-1 rounded-lg border border-transparent text-slate-600 hover:text-navy-950 hover:border-slate-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 transition cursor-pointer';
+            });
+        }
+
+
+        const GALLERY_ITEMS = [
+            {
+                src: 'galeri/galeri-01.jpg',
+                cat: 'PROSES',
+                catId: 'Proses & QC',
+                catEn: 'Processing & QC',
+                titleId: 'Pemeriksaan Mutu & Kemasan Master Carton',
+                titleEn: 'Quality Control & Master Carton Inspection',
+                descId: 'Tim QC memeriksa kesesuaian berat, segel plastik higienis, dan pelabelan master carton sebelum masuk cold storage.',
+                descEn: 'QC team inspecting weight accuracy, hygienic inner polybag sealing, and master carton labeling prior to cold storage.'
+            },
+            {
+                src: 'galeri/galeri-02.jpg',
+                cat: 'PROSES',
+                catId: 'Proses & QC',
+                catEn: 'Processing & QC',
+                titleId: 'Inspeksi Ikan Layur (Ribbon Fish) Beku',
+                titleEn: 'Frozen Ribbon Fish Quality Inspection',
+                descId: 'Pengecekan keseragaman ukuran dan keutuhan fisik ikan layur di ruang proses berpendingin.',
+                descEn: 'Size uniformity and physical integrity check of frozen ribbon fish inside the temperature-controlled processing room.'
+            },
+            {
+                src: 'galeri/galeri-03.jpg',
+                cat: 'PROSES',
+                catId: 'Proses & QC',
+                catEn: 'Processing & QC',
+                titleId: 'Verifikasi Pembekuan & Glazing Produk',
+                titleEn: 'Freezing & Glazing Verification',
+                descId: 'Pemeriksaan lapisan es pelindung (glazing) dan suhu inti produk beku guna menjaga kesegaran selama distribusi.',
+                descEn: 'Inspecting protective ice glazing and core freezing condition to preserve freshness throughout distribution.'
+            },
+            {
+                src: 'galeri/galeri-04.jpg',
+                cat: 'PRODUK',
+                catId: 'Produk Beku',
+                catEn: 'Frozen Products',
+                titleId: 'Penataan Ikan Blok Beku (Block Frozen)',
+                titleEn: 'Block Frozen Whole Fish Arrangement',
+                descId: 'Susunan rapi ikan utuh hasil pembekuan contact/air blast freezer dalam kondisi seragam dan bersih.',
+                descEn: 'Neatly arranged block-frozen whole fish processed with clean, uniform freezing standards.'
+            },
+            {
+                src: 'galeri/galeri-05.jpg',
+                cat: 'PRODUK',
+                catId: 'Produk Beku',
+                catEn: 'Frozen Products',
+                titleId: 'Fillet Ikan Kulit Bercorak (Skin-On Fillet)',
+                titleEn: 'Frozen Skin-On Fish Fillet',
+                descId: 'Potongan fillet rapi memperlihatkan tekstur daging putih bersih dan lapisan kulit utuh.',
+                descEn: 'Cleanly trimmed skin-on fillet showing bright white meat texture and intact outer skin.'
+            },
+            {
+                src: 'galeri/galeri-06.jpg',
+                cat: 'PRODUK',
+                catId: 'Produk Beku',
+                catEn: 'Frozen Products',
+                titleId: 'Produk Olahan Fillet Beku Siap Kemas',
+                titleEn: 'Frozen Trimmed Fillet Ready for Packing',
+                descId: 'Hasil pemotongan dan pembekuan fillet sesuai spesifikasi ekspor dan permintaan buyer.',
+                descEn: 'Trimmed and frozen fillet cut prepared to export and buyer specifications.'
+            },
+            {
+                src: 'galeri/galeri-07.jpg',
+                cat: 'PRODUK',
+                catId: 'Produk Beku',
+                catEn: 'Frozen Products',
+                titleId: 'Sotong / Cuttle Fish Beku (Sepia sp)',
+                titleEn: 'Frozen Cuttlefish (Sepia sp)',
+                descId: 'Sotong utuh beku dengan mutu terjaga di atas meja sortir food-grade.',
+                descEn: 'Whole frozen cuttlefish inspected on a food-grade sorting tray.'
+            },
+            {
+                src: 'galeri/galeri-08.jpg',
+                cat: 'PRODUK',
+                catId: 'Produk Beku',
+                catEn: 'Frozen Products',
+                titleId: 'Ikan Ayam-Ayam / Leatherjacket Beku',
+                titleEn: 'Frozen Leatherjacket Fish',
+                descId: 'Ikan demersal pilihan hasil pembekuan cepat untuk mempertahankan kualitas daging.',
+                descEn: 'Selected demersal fish processed via quick freezing to maintain firm flesh quality.'
+            },
+            {
+                src: 'galeri/galeri-09.jpg',
+                cat: 'PRODUK',
+                catId: 'Produk Beku',
+                catEn: 'Frozen Products',
+                titleId: 'Blok Produk Olahan Laut Beku',
+                titleEn: 'Frozen Seafood Block Pack',
+                descId: 'Blok produk laut beku dengan lapisan es pelindung merata untuk menjaga kadar air dan mutu.',
+                descEn: 'Frozen seafood block with even protective glazing to preserve moisture and quality.'
+            },
+            {
+                src: 'galeri/galeri-10.jpg',
+                cat: 'PRODUK',
+                catId: 'Produk Beku',
+                catEn: 'Frozen Products',
+                titleId: 'Loin / Fillet Ikan Pelagis & Demersal Beku',
+                titleEn: 'Frozen Pelagic & Demersal Fish Loin',
+                descId: 'Potongan loin ikan bersisik bersih hasil pembekuan standar industri perikanan.',
+                descEn: 'Cleanly scaled frozen fish loin processed to fishery industry cold-chain standards.'
+            },
+            {
+                src: 'galeri/galeri-11.jpg',
+                cat: 'PROSES',
+                catId: 'Proses & QC',
+                catEn: 'Processing & QC',
+                titleId: 'Pengemasan Fillet ke Plastik Food-Grade',
+                titleEn: 'Food-Grade Plastic Fillet Packing',
+                descId: 'Proses pengemasan potongan fillet ikan beku ke dalam plastik pelindung di area ruang dingin.',
+                descEn: 'Packing frozen fish fillet cuts into protective food-grade polybags inside the cold room.'
+            },
+            {
+                src: 'galeri/galeri-12.jpg',
+                cat: 'PROSES',
+                catId: 'Proses & QC',
+                catEn: 'Processing & QC',
+                titleId: 'Penataan & Kontrol Rak Pembekuan (ABF)',
+                titleEn: 'Air Blast Freezer (ABF) Rack Inspection',
+                descId: 'Petugas memeriksa susunan pan produk pada rak pembekuan cepat untuk memastikan suhu merata.',
+                descEn: 'Staff inspecting product pan arrangement on quick-freezing racks to ensure uniform cooling.'
+            },
+            {
+                src: 'galeri/galeri-13.jpg',
+                cat: 'PROSES',
+                catId: 'Proses & QC',
+                catEn: 'Processing & QC',
+                titleId: 'Area Pembersihan & Proses Produksi',
+                titleEn: 'Hygienic Cleaning & Processing Line',
+                descId: 'Tim produksi bekerja di meja stainless steel dengan perlengkapan sanitasi lengkap (masker, hairnet, sarung tangan).',
+                descEn: 'Production team working at stainless steel tables with full sanitation gear (masks, hairnets, gloves).'
+            },
+            {
+                src: 'galeri/galeri-14.jpg',
+                cat: 'PROSES',
+                catId: 'Proses & QC',
+                catEn: 'Processing & QC',
+                titleId: 'Pencucian & Sortir Sotong Segar',
+                titleEn: 'Fresh Cuttlefish Washing & Sorting',
+                descId: 'Pencucian dan pemilihan ukuran sotong segar menggunakan air dingin bersih sebelum tahap pembekuan.',
+                descEn: 'Washing and size-sorting fresh cuttlefish with chilled clean water prior to freezing.'
+            },
+            {
+                src: 'galeri/galeri-15.jpg',
+                cat: 'PROSES',
+                catId: 'Proses & QC',
+                catEn: 'Processing & QC',
+                titleId: 'Penerimaan Bahan Baku di Meja Sortir',
+                titleEn: 'Raw Material Receiving at Sorting Table',
+                descId: 'Penuangan bahan baku hasil laut segar ke meja sortir stainless steel untuk pemeriksaan awal mutu.',
+                descEn: 'Transferring fresh seafood raw material onto stainless steel sorting tables for initial quality checks.'
+            },
+            {
+                src: 'galeri/galeri-16.jpg',
+                cat: 'PROSES',
+                catId: 'Proses & QC',
+                catEn: 'Processing & QC',
+                titleId: 'Proses Filleting Ikan Segar',
+                titleEn: 'Fresh Fish Filleting Process',
+                descId: 'Pemisahan daging fillet dari tulang secara presisi dan higienis oleh tenaga terlatih.',
+                descEn: 'Precision and hygienic filleting performed by trained processing staff.'
+            },
+            {
+                src: 'galeri/galeri-17.jpg',
+                cat: 'PROSES',
+                catId: 'Proses & QC',
+                catEn: 'Processing & QC',
+                titleId: 'Detail Pemotongan Fillet Berkualitas',
+                titleEn: 'Precision Fillet Cut Close-Up',
+                descId: 'Pemotongan fillet ikan berdaging segar dan bersih dengan standar keamanan pangan.',
+                descEn: 'Close-up of clean, fresh fish fillet cutting under strict food-safety standards.'
+            },
+            {
+                src: 'galeri/galeri-18.jpg',
+                cat: 'PROSES',
+                catId: 'Proses & QC',
+                catEn: 'Processing & QC',
+                titleId: 'Pemeriksaan Ikan Segar di Receiving Area',
+                titleEn: 'Fresh Fish Inspection at Receiving Area',
+                descId: 'Pengecekan kesegaran fisik ikan Mahi-Mahi oleh petugas penerimaan bahan baku sebelum proses pencucian.',
+                descEn: 'Physical freshness inspection of Mahi-Mahi by receiving staff prior to washing and processing.'
+            },
+            {
+                src: 'galeri/galeri-19.jpg',
+                cat: 'PROSES',
+                catId: 'Proses & QC',
+                catEn: 'Processing & QC',
+                titleId: 'Penimbangan Digital Presisi Bahan Baku',
+                titleEn: 'Precision Digital Raw Material Weighing',
+                descId: 'Pencatatan berat bahan baku menggunakan timbangan digital terkalibrasi di area penerimaan.',
+                descEn: 'Accurate weight recording using calibrated digital scales in the receiving area.'
+            },
+            {
+                src: 'galeri/galeri-20.jpg',
+                cat: 'PROSES',
+                catId: 'Proses & QC',
+                catEn: 'Processing & QC',
+                titleId: 'Proses Penimbangan Standar Higienis',
+                titleEn: 'Hygienic Standard Weighing Process',
+                descId: 'Petugas mengenakan pakaian sanitasi lengkap saat menimbang bahan baku di meja stainless steel.',
+                descEn: 'Staff wearing full sanitation gear while weighing raw materials on stainless steel tables.'
+            },
+            {
+                src: 'galeri/galeri-21.jpg',
+                cat: 'PROSES',
+                catId: 'Proses & QC',
+                catEn: 'Processing & QC',
+                titleId: 'Seleksi Langsung Bahan Baku dari Nelayan',
+                titleEn: 'Direct Raw Material Selection from Fishermen',
+                descId: 'Pemilihan ikan tangkapan segar langsung di sentra pendaratan ikan untuk menjaga rantai mutu sejak awal.',
+                descEn: 'Hand-selecting fresh catch directly at the landing center to ensure quality from the very start.'
+            },
+            {
+                src: 'galeri/galeri-22.jpg',
+                cat: 'PROSES',
+                catId: 'Proses & QC',
+                catEn: 'Processing & QC',
+                titleId: 'Sortir & Timbang Ikan Pelagis Segar',
+                titleEn: 'Fresh Pelagic Fish Sorting & Weighing',
+                descId: 'Proses penimbangan dan penyortiran ikan pelagis segar di lokasi pendaratan sebelum diangkut dengan rantai dingin.',
+                descEn: 'Weighing and sorting fresh pelagic fish at the landing site prior to cold-chain transport.'
+            },
+            {
+                src: 'galeri/galeri-23.jpg',
+                cat: 'PRODUK',
+                catId: 'Produk Beku',
+                catEn: 'Frozen Products',
+                titleId: 'Ikan Tongkol / Tuna Pilihan',
+                titleEn: 'Selected Fresh Skipjack / Tuna',
+                descId: 'Ikan pelagis bermutu tinggi dengan kondisi kulit mengkilap dan mata jernih siap masuk tahap pengolahan.',
+                descEn: 'High-grade pelagic fish with bright skin and clear eyes ready for processing.'
+            },
+            {
+                src: 'galeri/galeri-24.jpg',
+                cat: 'PRODUK',
+                catId: 'Produk Beku',
+                catEn: 'Frozen Products',
+                titleId: 'Ikan Kakap Merah / Anggoli Segar',
+                titleEn: 'Fresh Red Snapper Selection',
+                descId: 'Komoditas ikan karang unggulan berwarna merah cerah dengan kesegaran terjaga.',
+                descEn: 'Prime reef fish commodity with vibrant red color and preserved freshness.'
+            },
+            {
+                src: 'galeri/galeri-25.jpg',
+                cat: 'PRODUK',
+                catId: 'Produk Beku',
+                catEn: 'Frozen Products',
+                titleId: 'Ikan Kurisi / Lencam Bermutu Ekspor',
+                titleEn: 'Export-Grade Threadfin / Emperor Fish',
+                descId: 'Hasil tangkapan perairan Sulawesi Selatan yang disortir ketat untuk memenuhi standar pasar ekspor dan domestik.',
+                descEn: 'South Sulawesi catch strictly sorted to meet both export and domestic market standards.'
+            },
+            {
+                src: 'galeri/galeri-26.jpg',
+                cat: 'PROSES',
+                catId: 'Proses & QC',
+                catEn: 'Processing & QC',
+                titleId: 'Pengadaan Bahan Baku di TPI Maros',
+                titleEn: 'Raw Material Sourcing at Maros Fish Market',
+                descId: 'Aktivitas pengadaan bahan baku hasil laut segar langsung dari Tempat Pelelangan Ikan (TPI) Maros.',
+                descEn: 'Direct sourcing of fresh seafood raw materials from the Maros Fish Auction Center (TPI).'
+            }
+        ];
+
+        const GALLERY_PAGE_SIZE = 8;
+        let currentGalleryFilter = 'ALL';
+        let currentGalleryPage = 1;
+        let galleryShowAll = false;
+        let currentLightboxIndex = 0;
+
+        function getFilteredGalleryItems() {
+            if (currentGalleryFilter === 'ALL') return GALLERY_ITEMS;
+            return GALLERY_ITEMS.filter(item => item.cat === currentGalleryFilter);
+        }
+
+        function filterGallery(cat) {
+            currentGalleryFilter = cat || 'ALL';
+            currentGalleryPage = 1;
+            galleryShowAll = false;
+            document.querySelectorAll('.gal-filter-btn').forEach(btn => {
+                const active = btn.getAttribute('data-gal-filter') === currentGalleryFilter;
+                btn.className = active
+                    ? 'gal-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-navy-950 text-white shadow-xs transition cursor-pointer'
+                    : 'gal-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-ocean-400 transition cursor-pointer';
+            });
+            renderGalleryShowcase();
+        }
+
+        function setGalleryPage(page) {
+            const items = getFilteredGalleryItems();
+            const totalPages = Math.max(1, Math.ceil(items.length / GALLERY_PAGE_SIZE));
+            currentGalleryPage = Math.min(Math.max(1, page), totalPages);
+            galleryShowAll = false;
+            renderGalleryShowcase();
+            const galSection = document.getElementById('galeri');
+            if (galSection) {
+                const topOffset = galSection.getBoundingClientRect().top + window.scrollY - 80;
+                if (window.scrollY > topOffset + 120) {
+                    window.scrollTo({ top: topOffset, behavior: 'smooth' });
+                }
+            }
+        }
+
+        function toggleGalleryShowAll() {
+            galleryShowAll = !galleryShowAll;
+            if (!galleryShowAll) {
+                currentGalleryPage = 1;
+            }
+            renderGalleryShowcase();
+        }
+
+        function renderGalleryShowcase() {
+            const grid = document.getElementById('gallery-showcase-grid');
+            const pagBar = document.getElementById('gallery-pagination-bar');
+            if (!grid) return;
+            const items = getFilteredGalleryItems();
+            const isEn = currentLang === 'en';
+            const totalItems = items.length;
+            const totalPages = Math.max(1, Math.ceil(totalItems / GALLERY_PAGE_SIZE));
+            if (currentGalleryPage > totalPages) currentGalleryPage = totalPages;
+
+            const startIdx = galleryShowAll ? 0 : (currentGalleryPage - 1) * GALLERY_PAGE_SIZE;
+            const endIdx = galleryShowAll ? totalItems : Math.min(startIdx + GALLERY_PAGE_SIZE, totalItems);
+            const visibleItems = items.slice(startIdx, endIdx);
+
+            grid.innerHTML = visibleItems.map((item, idx) => {
+                const globalIdx = startIdx + idx;
+                return `
+                <button type="button" onclick="openGalleryLightbox(${globalIdx})" class="group text-left bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-xs hover:shadow-lg hover:border-ocean-300 transition-all duration-300 flex flex-col cursor-pointer">
+                    <div class="relative aspect-[4/3] w-full bg-slate-100 overflow-hidden">
+                        <img src="${item.src}" alt="${isEn ? item.titleEn : item.titleId}" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                        <span class="absolute top-2 left-2 px-2 py-0.5 rounded-full text-[9px] sm:text-[10px] font-bold uppercase tracking-wider bg-navy-950/80 text-white backdrop-blur-xs">
+                            ${isEn ? item.catEn : item.catId}
+                        </span>
+                        <span class="absolute bottom-2 right-2 w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-white/90 text-navy-950 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity shadow-sm">
+                            <i data-lucide="zoom-in" class="w-3.5 h-3.5 sm:w-4 sm:h-4"></i>
+                        </span>
+                    </div>
+                    <div class="p-2.5 sm:p-3.5 flex-1 flex flex-col">
+                        <h3 class="font-display font-bold text-xs sm:text-sm text-navy-950 group-hover:text-ocean-700 transition-colors leading-snug line-clamp-2">${isEn ? item.titleEn : item.titleId}</h3>
+                        <p class="hidden sm:line-clamp-2 text-xs text-slate-600 mt-1 leading-relaxed">${isEn ? item.descEn : item.descId}</p>
+                    </div>
+                </button>
+            `;
+            }).join('');
+
+            if (pagBar) {
+                if (totalItems === 0) {
+                    pagBar.innerHTML = '';
+                } else {
+                    const infoText = isEn
+                        ? `Showing <strong class="text-navy-950">${startIdx + 1}–${endIdx}</strong> of <strong class="text-navy-950">${totalItems}</strong> photos`
+                        : `Menampilkan <strong class="text-navy-950">${startIdx + 1}–${endIdx}</strong> dari <strong class="text-navy-950">${totalItems}</strong> foto`;
+
+                    let pageButtonsHtml = '';
+                    if (!galleryShowAll && totalPages > 1) {
+                        const prevDisabled = currentGalleryPage <= 1;
+                        const nextDisabled = currentGalleryPage >= totalPages;
+                        pageButtonsHtml += `
+                            <button type="button" onclick="setGalleryPage(${currentGalleryPage - 1})" ${prevDisabled ? 'disabled' : ''} class="w-8 h-8 rounded-lg border border-slate-200 bg-white text-slate-700 flex items-center justify-center text-xs font-bold transition ${prevDisabled ? 'opacity-40 cursor-not-allowed' : 'hover:border-ocean-400 hover:text-ocean-700 cursor-pointer'}" aria-label="Previous">
+                                <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                            </button>
+                        `;
+                        for (let pg = 1; pg <= totalPages; pg++) {
+                            const isActivePg = pg === currentGalleryPage;
+                            pageButtonsHtml += `
+                                <button type="button" onclick="setGalleryPage(${pg})" class="w-8 h-8 rounded-lg text-xs font-bold transition cursor-pointer ${isActivePg ? 'bg-navy-950 text-white shadow-xs' : 'bg-white text-slate-700 border border-slate-200 hover:border-ocean-400 hover:text-ocean-700'}">${pg}</button>
+                            `;
+                        }
+                        pageButtonsHtml += `
+                            <button type="button" onclick="setGalleryPage(${currentGalleryPage + 1})" ${nextDisabled ? 'disabled' : ''} class="w-8 h-8 rounded-lg border border-slate-200 bg-white text-slate-700 flex items-center justify-center text-xs font-bold transition ${nextDisabled ? 'opacity-40 cursor-not-allowed' : 'hover:border-ocean-400 hover:text-ocean-700 cursor-pointer'}" aria-label="Next">
+                                <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                            </button>
+                        `;
+                    }
+
+                    const toggleBtnHtml = totalItems > GALLERY_PAGE_SIZE ? `
+                        <button type="button" onclick="toggleGalleryShowAll()" class="px-3.5 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${galleryShowAll ? 'bg-slate-200/80 text-navy-950 border-slate-300 hover:bg-slate-300/80' : 'bg-ocean-50 text-ocean-700 border-ocean-200 hover:bg-ocean-100'}">
+                            ${galleryShowAll
+                                ? (isEn ? 'Show Compact (8/page)' : 'Tampilkan Ringkas (8/hal)')
+                                : (isEn ? `View All (${totalItems})` : `Lihat Semua (${totalItems})`)}
+                        </button>
+                    ` : '';
+
+                    pagBar.innerHTML = `
+                        <div class="text-xs text-slate-600">${infoText}</div>
+                        <div class="flex flex-wrap items-center justify-center gap-1.5">
+                            ${pageButtonsHtml}
+                            ${toggleBtnHtml}
+                        </div>
+                    `;
+                }
+            }
+            if (window.lucide) lucide.createIcons();
+        }
+
+        function openGalleryLightbox(idx) {
+            const items = getFilteredGalleryItems();
+            if (!items.length) return;
+            currentLightboxIndex = (idx + items.length) % items.length;
+            const item = items[currentLightboxIndex];
+            const isEn = currentLang === 'en';
+            document.getElementById('lightbox-img').src = item.src;
+            document.getElementById('lightbox-img').alt = isEn ? item.titleEn : item.titleId;
+            document.getElementById('lightbox-category').textContent = isEn ? item.catEn : item.catId;
+            document.getElementById('lightbox-title').textContent = isEn ? item.titleEn : item.titleId;
+            document.getElementById('lightbox-caption').textContent = isEn ? item.descEn : item.descId;
+            const modal = document.getElementById('galleryLightboxModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+            if (window.lucide) lucide.createIcons();
+        }
+
+        function stepGalleryLightbox(delta) {
+            openGalleryLightbox(currentLightboxIndex + delta);
+        }
+
+        function closeGalleryLightbox() {
+            const modal = document.getElementById('galleryLightboxModal');
+            if (!modal) return;
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        function setLanguage(lang) {
+            currentLang = lang === 'en' ? 'en' : 'id';
+            try {
+                localStorage.setItem('mjm_landing_lang', currentLang);
+            } catch (e) {}
+            applyLanguageTranslations();
+            renderProductsShowcase(currentProductFilter);
+            renderGalleryShowcase();
+        }
+
+        function buildProductFallbackDataUri(prod) {
+            const safeTitle = String(prod?.title || 'Produk Laut').replace(/[<>&'"]/g, '');
+            const safeLatin = String(prod?.latin || '').replace(/[<>&'"]/g, '');
+            const bgHex = prod?.fallbackColor || '#0284c7';
+            const id = prod?.id || '';
+
+            let silhouetteSvg = `
+                <path d="M230 235 C310 165, 460 165, 555 235 C460 305, 310 305, 230 235 Z" fill="#e0f2fe" fill-opacity="0.26"/>
+                <polygon points="235,235 175,190 190,235 175,280" fill="#e0f2fe" fill-opacity="0.32"/>
+                <circle cx="495" cy="222" r="7" fill="#ffffff" fill-opacity="0.85"/>
+            `;
+            if (id === 'octopus') {
+                silhouetteSvg = `
+                    <ellipse cx="400" cy="180" rx="58" ry="68" fill="#e0f2fe" fill-opacity="0.28"/>
+                    <path d="M350 230 Q310 275 270 265 M375 238 Q350 295 315 300 M400 242 Q400 305 385 310 M425 238 Q450 295 485 300 M450 230 Q490 275 530 265" stroke="#e0f2fe" stroke-opacity="0.34" stroke-width="14" stroke-linecap="round" fill="none"/>
+                    <circle cx="380" cy="195" r="6" fill="#ffffff" fill-opacity="0.85"/>
+                    <circle cx="420" cy="195" r="6" fill="#ffffff" fill-opacity="0.85"/>
+                `;
+            } else if (id === 'squid' || id === 'cuttle-fish') {
+                silhouetteSvg = `
+                    <path d="M250 235 L330 185 L510 215 L510 255 L330 285 Z" fill="#e0f2fe" fill-opacity="0.26"/>
+                    <path d="M510 220 L575 205 M510 235 L585 235 M510 250 L575 265" stroke="#e0f2fe" stroke-opacity="0.34" stroke-width="10" stroke-linecap="round"/>
+                    <circle cx="485" cy="225" r="6" fill="#ffffff" fill-opacity="0.85"/>
+                `;
+            } else if (id.includes('shrimp')) {
+                silhouetteSvg = `
+                    <path d="M250 260 C270 180, 440 165, 530 225 C465 215, 340 225, 300 275 Z" fill="#e0f2fe" fill-opacity="0.3"/>
+                    <path d="M530 225 L595 200 M530 232 L590 242" stroke="#e0f2fe" stroke-opacity="0.4" stroke-width="5" stroke-linecap="round"/>
+                    <circle cx="505" cy="216" r="6" fill="#ffffff" fill-opacity="0.9"/>
+                `;
+            } else if (id === 'ribbon-fish' || id === 'conger-eel') {
+                silhouetteSvg = `
+                    <path d="M170 245 Q280 205 400 235 T620 225 Q500 265 390 252 T170 245 Z" fill="#e0f2fe" fill-opacity="0.28"/>
+                    <circle cx="565" cy="228" r="6" fill="#ffffff" fill-opacity="0.85"/>
+                `;
+            } else if (id === 'marlin') {
+                silhouetteSvg = `
+                    <path d="M235 235 C315 175, 455 175, 535 235 L645 235 L535 245 C455 295, 315 295, 235 235 Z" fill="#e0f2fe" fill-opacity="0.28"/>
+                    <polygon points="240,235 180,185 200,235 180,285" fill="#e0f2fe" fill-opacity="0.34"/>
+                    <polygon points="370,192 395,140 425,192" fill="#e0f2fe" fill-opacity="0.32"/>
+                    <circle cx="505" cy="224" r="6" fill="#ffffff" fill-opacity="0.85"/>
+                `;
+            } else if (id === 'flying-fish') {
+                silhouetteSvg = `
+                    <path d="M240 245 C320 200, 460 200, 545 245 C460 285, 320 285, 240 245 Z" fill="#e0f2fe" fill-opacity="0.26"/>
+                    <polygon points="430,225 320,155 375,235" fill="#bae6fd" fill-opacity="0.35"/>
+                    <polygon points="245,245 185,205 200,245 185,285" fill="#e0f2fe" fill-opacity="0.32"/>
+                    <circle cx="495" cy="235" r="6" fill="#ffffff" fill-opacity="0.85"/>
+                `;
+            }
+
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+                <defs>
+                    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#0a182b"/>
+                        <stop offset="100%" stop-color="${bgHex}"/>
+                    </linearGradient>
+                </defs>
+                <rect width="800" height="500" fill="url(#g)"/>
+                <circle cx="650" cy="110" r="140" fill="#38bdf8" fill-opacity="0.14"/>
+                ${silhouetteSvg}
+                <text x="400" y="380" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-weight="700" font-size="26">${safeTitle}</text>
+                <text x="400" y="414" text-anchor="middle" fill="#bae6fd" font-family="sans-serif" font-style="italic" font-size="16">${safeLatin}</text>
+            </svg>`;
+            return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+        }
+
+        const PRODUCTS_PAGE_SIZE = 8;
+        let currentProductPage = 1;
+        let productsShowAll = false;
+
+        function handleProductSearch(query) {
+            currentProductSearch = String(query || '').trim().toLowerCase();
+            currentProductPage = 1;
+            productsShowAll = false;
+            renderProductsShowcase(currentProductFilter);
+        }
+
+        function resetProductFilters() {
+            currentProductSearch = '';
+            currentProductPage = 1;
+            productsShowAll = false;
+            const searchInput = document.getElementById('product-search-input');
+            if (searchInput) searchInput.value = '';
+            filterProducts('ALL');
+        }
+
+        function setProductPage(page) {
+            currentProductPage = Math.max(1, page);
+            productsShowAll = false;
+            renderProductsShowcase(currentProductFilter);
+            const prodSection = document.getElementById('produk');
+            if (prodSection) {
+                const topOffset = prodSection.getBoundingClientRect().top + window.scrollY - 80;
+                if (window.scrollY > topOffset + 120) {
+                    window.scrollTo({ top: topOffset, behavior: 'smooth' });
+                }
+            }
+        }
+
+        function toggleProductsShowAll() {
+            productsShowAll = !productsShowAll;
+            if (!productsShowAll) currentProductPage = 1;
+            renderProductsShowcase(currentProductFilter);
+        }
+
+        function renderProductsShowcase(filterCategory = 'ALL') {
+            currentProductFilter = filterCategory;
+            const grid = document.getElementById('products-showcase-grid');
+            const pagBar = document.getElementById('products-pagination-bar');
+            if (!grid) return;
+
+            const filtered = PRODUCTS_CATALOG.filter(p => {
+                const matchCat = filterCategory === 'ALL' || p.category === filterCategory;
+                if (!matchCat) return false;
+                if (!currentProductSearch) return true;
+                const haystack = `${p.title} ${p.latin} ${p.shortDesc} ${p.shortDescEn} ${p.form}`.toLowerCase();
+                return haystack.includes(currentProductSearch);
+            });
+
+            if (!filtered.length) {
+                grid.innerHTML = `
+                    <div class="col-span-full py-12 px-6 text-center bg-slate-50 rounded-3xl border border-dashed border-slate-300 space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-white border border-slate-200 text-slate-400 flex items-center justify-center mx-auto">
+                            <i data-lucide="search-x" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-base text-navy-950">${t('empty_search_title')}</h3>
+                        <p class="text-xs text-slate-500 max-w-md mx-auto">${t('empty_search_desc')}</p>
+                        <button type="button" onclick="resetProductFilters()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-navy-950 text-white text-xs font-bold hover:bg-ocean-600 transition cursor-pointer">
+                            ${t('empty_search_reset')}
+                        </button>
+                    </div>
+                `;
+                if (pagBar) pagBar.innerHTML = '';
+                if (window.lucide) window.lucide.createIcons();
+                return;
+            }
+
+            const isEn = currentLang === 'en';
+            const totalItems = filtered.length;
+            const totalPages = Math.max(1, Math.ceil(totalItems / PRODUCTS_PAGE_SIZE));
+            if (currentProductPage > totalPages) currentProductPage = totalPages;
+
+            const startIdx = productsShowAll ? 0 : (currentProductPage - 1) * PRODUCTS_PAGE_SIZE;
+            const endIdx = productsShowAll ? totalItems : Math.min(startIdx + PRODUCTS_PAGE_SIZE, totalItems);
+            const visibleProducts = filtered.slice(startIdx, endIdx);
+
+            grid.innerHTML = visibleProducts.map((prod, idx) => {
+                const displayBadge = isEn ? (prod.badgeEn || prod.badge) : prod.badge;
+                const displayDesc = isEn ? (prod.shortDescEn || prod.shortDesc) : prod.shortDesc;
+
+                return `
+                <article class="reveal-on-scroll reveal-scale reveal-delay-${Math.min(400, ((idx % 4) + 1) * 100)} group rounded-2xl border border-slate-200/90 bg-white overflow-hidden shadow-2xs hover:shadow-lg hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-28 sm:h-40 ${prod.spriteCrop ? 'bg-white border-b border-slate-100' : 'bg-navy-950'} overflow-hidden">
+                            <img
+                                id="prod-img-${prod.id}"
+                                src="${prod.image}"
+                                alt="${prod.title} (${prod.latin})"
+                                loading="lazy"
+                                onerror="const item = PRODUCTS_CATALOG.find(i => i.id === '${prod.id}'); if (item && item.fallbackUrl && this.src !== item.fallbackUrl) { this.src = item.fallbackUrl; return; } this.onerror=null; this.src=buildProductFallbackDataUri(item);"
+                                class="w-full h-full ${prod.spriteCrop ? 'object-contain p-2 sm:p-3' : 'object-cover'} group-hover:scale-105 transition-transform duration-500"
+                            >
+                            <div class="absolute inset-0 ${prod.spriteCrop ? 'bg-gradient-to-t from-navy-950/65 via-transparent to-transparent' : 'bg-gradient-to-t from-navy-950/75 via-navy-950/15 to-transparent'} pointer-events-none"></div>
+                            <span class="absolute top-2 left-2 px-2 py-0.5 rounded-md bg-navy-950/85 backdrop-blur-xs text-white text-[9px] sm:text-[10px] font-bold tracking-wide border border-white/15">
+                                ${displayBadge}
+                            </span>
+                            <span class="absolute bottom-2 left-2 right-2 text-[10px] sm:text-[11px] font-semibold italic ${prod.spriteCrop ? 'text-white drop-shadow-xs' : 'text-ocean-200'} truncate">
+                                ${prod.latin}
+                            </span>
+                        </div>
+
+                        <div class="p-3 sm:p-4 space-y-1.5 sm:space-y-2">
+                            <h3 class="font-display font-bold text-xs sm:text-sm text-navy-950 leading-snug line-clamp-1">${prod.title}</h3>
+                            <p class="hidden sm:line-clamp-2 text-xs text-slate-600 leading-relaxed">${displayDesc}</p>
+                            <div class="pt-1.5 border-t border-slate-100 space-y-0.5 text-[10px] sm:text-[11px] text-slate-500">
+                                <div class="flex justify-between gap-1.5">
+                                    <span class="shrink-0">${t('card_label_form')}</span>
+                                    <span class="font-semibold text-slate-700 text-right truncate">${prod.form}</span>
+                                </div>
+                                <div class="flex justify-between gap-1.5">
+                                    <span class="shrink-0">${t('card_label_size')}</span>
+                                    <span class="font-semibold text-navy-900 text-right truncate">${prod.sizes}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-3 pb-3 sm:px-4 sm:pb-4 pt-0.5 flex items-center gap-1.5 sm:gap-2">
+                        <button type="button" onclick="openProductModal('${prod.id}')" class="flex-1 py-1.5 sm:py-2 px-2 sm:px-3 rounded-xl text-[11px] sm:text-xs font-bold bg-slate-100 hover:bg-slate-200 text-navy-950 transition cursor-pointer truncate">
+                            ${t('card_btn_specs')}
+                        </button>
+                        <button type="button" onclick="inquireProduct('${prod.id}')" class="py-1.5 sm:py-2 px-2.5 sm:px-3 rounded-xl text-xs font-bold bg-ocean-600 hover:bg-ocean-500 text-white transition cursor-pointer shrink-0" title="${t('card_btn_inquire_title')}">
+                            <i data-lucide="send" class="w-3.5 h-3.5"></i>
+                        </button>
+                    </div>
+                </article>
+            `;
+            }).join('');
+
+            if (pagBar) {
+                const infoText = isEn
+                    ? `Showing <strong class="text-navy-950">${startIdx + 1}–${endIdx}</strong> of <strong class="text-navy-950">${totalItems}</strong> commodities`
+                    : `Menampilkan <strong class="text-navy-950">${startIdx + 1}–${endIdx}</strong> dari <strong class="text-navy-950">${totalItems}</strong> komoditas`;
+
+                let pageButtonsHtml = '';
+                if (!productsShowAll && totalPages > 1) {
+                    const prevDisabled = currentProductPage <= 1;
+                    const nextDisabled = currentProductPage >= totalPages;
+                    pageButtonsHtml += `
+                        <button type="button" onclick="setProductPage(${currentProductPage - 1})" ${prevDisabled ? 'disabled' : ''} class="w-8 h-8 rounded-lg border border-slate-200 bg-white text-slate-700 flex items-center justify-center text-xs font-bold transition ${prevDisabled ? 'opacity-40 cursor-not-allowed' : 'hover:border-ocean-400 hover:text-ocean-700 cursor-pointer'}" aria-label="Previous">
+                            <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                        </button>
+                    `;
+                    for (let pg = 1; pg <= totalPages; pg++) {
+                        const isActivePg = pg === currentProductPage;
+                        pageButtonsHtml += `
+                            <button type="button" onclick="setProductPage(${pg})" class="w-8 h-8 rounded-lg text-xs font-bold transition cursor-pointer ${isActivePg ? 'bg-navy-950 text-white shadow-xs' : 'bg-white text-slate-700 border border-slate-200 hover:border-ocean-400 hover:text-ocean-700'}">${pg}</button>
+                        `;
+                    }
+                    pageButtonsHtml += `
+                        <button type="button" onclick="setProductPage(${currentProductPage + 1})" ${nextDisabled ? 'disabled' : ''} class="w-8 h-8 rounded-lg border border-slate-200 bg-white text-slate-700 flex items-center justify-center text-xs font-bold transition ${nextDisabled ? 'opacity-40 cursor-not-allowed' : 'hover:border-ocean-400 hover:text-ocean-700 cursor-pointer'}" aria-label="Next">
+                            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                        </button>
+                    `;
+                }
+
+                const toggleBtnHtml = totalItems > PRODUCTS_PAGE_SIZE ? `
+                    <button type="button" onclick="toggleProductsShowAll()" class="px-3.5 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${productsShowAll ? 'bg-slate-200/80 text-navy-950 border-slate-300 hover:bg-slate-300/80' : 'bg-ocean-50 text-ocean-700 border-ocean-200 hover:bg-ocean-100'}">
+                        ${productsShowAll
+                            ? (isEn ? 'Show Compact (8/page)' : 'Tampilkan Ringkas (8/hal)')
+                            : (isEn ? `View All (${totalItems})` : `Lihat Semua (${totalItems})`)}
+                    </button>
+                ` : '';
+
+                pagBar.innerHTML = `
+                    <div class="text-xs text-slate-600">${infoText}</div>
+                    <div class="flex flex-wrap items-center justify-center gap-1.5">
+                        ${pageButtonsHtml}
+                        ${toggleBtnHtml}
+                    </div>
+                `;
+            }
+
+            observeScrollElements();
+            hydrateRealSpeciesPhotos();
+            if (window.lucide) window.lucide.createIcons();
+        }
+
+        // Memotong area spesifik dari gambar katalog multi-produk menggunakan Canvas
+        function cropImageRegionFromSource(prod) {
+            return new Promise((resolve) => {
+                if (!prod || !prod.spriteCrop) {
+                    resolve(null);
+                    return;
+                }
+                const img = new Image();
+                img.onload = function() {
+                    try {
+                        const sx = Math.round(img.naturalWidth * prod.spriteCrop.x);
+                        const sy = Math.round(img.naturalHeight * prod.spriteCrop.y);
+                        const sw = Math.round(img.naturalWidth * prod.spriteCrop.w);
+                        const sh = Math.round(img.naturalHeight * prod.spriteCrop.h);
+
+                        const canvas = document.createElement('canvas');
+                        canvas.width = 640;
+                        canvas.height = 480;
+                        const ctx = canvas.getContext('2d');
+                        ctx.fillStyle = '#ffffff';
+                        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                        const pad = 24;
+                        const availW = canvas.width - pad * 2;
+                        const availH = canvas.height - pad * 2;
+                        const scale = Math.min(availW / sw, availH / sh);
+                        const dw = Math.round(sw * scale);
+                        const dh = Math.round(sh * scale);
+                        const dx = Math.round((canvas.width - dw) / 2);
+                        const dy = Math.round((canvas.height - dh) / 2);
+
+                        ctx.drawImage(img, sx, sy, sw, sh, dx, dy, dw, dh);
+                        resolve(canvas.toDataURL('image/png'));
+                    } catch (e) {
+                        resolve(null);
+                    }
+                };
+                img.onerror = function() {
+                    resolve(null);
+                };
+                img.src = prod.image;
+            });
+        }
+
+        // Mengambil foto asli masing-masing spesies berdasarkan judul artikel spesies Wikipedia yang akurat
+        const resolvedPhotoCache = {};
+
+        async function fetchRealSpeciesPhoto(prod) {
+            if (prod.useCustomImage) return prod.image;
+            if (resolvedPhotoCache[prod.id]) return resolvedPhotoCache[prod.id];
+
+            if (prod.spriteCrop) {
+                const croppedDataUrl = await cropImageRegionFromSource(prod);
+                if (croppedDataUrl) {
+                    resolvedPhotoCache[prod.id] = croppedDataUrl;
+                    return croppedDataUrl;
+                }
+            }
+
+            const exactTitles = [
+                prod.wikiTitle,
+                prod.latin.replace(/\s+sp\.?$/i, '').replace(/\s+/g, '_')
+            ].filter(Boolean);
+
+            for (const pageTitle of exactTitles) {
+                try {
+                    const exactApi = `https://en.wikipedia.org/w/api.php?action=query&titles=${encodeURIComponent(pageTitle)}&redirects=1&prop=pageimages&piprop=thumbnail&pithumbsize=800&format=json&origin=*`;
+                    const res = await fetch(exactApi);
+                    if (!res.ok) continue;
+                    const data = await res.json();
+                    const pages = Object.values(data?.query?.pages || {});
+                    const match = pages.find(p => p?.thumbnail?.source && !/\.svg$/i.test(p.thumbnail.source));
+                    if (match?.thumbnail?.source) {
+                        resolvedPhotoCache[prod.id] = match.thumbnail.source;
+                        return match.thumbnail.source;
+                    }
+                } catch (e) {}
+            }
+
+            try {
+                const commonsQuery = `${prod.latin.replace(/\s+sp\.?$/i, '')} fish`;
+                const commonsApi = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrsearch=${encodeURIComponent(commonsQuery)}&gsrlimit=5&prop=imageinfo&iiprop=url&iiurlwidth=800&format=json&origin=*`;
+                const res = await fetch(commonsApi);
+                if (res.ok) {
+                    const data = await res.json();
+                    const pages = Object.values(data?.query?.pages || {}).sort((a, b) => (a.index || 99) - (b.index || 99));
+                    const matchImg = pages.find(p => {
+                        const title = (p?.title || '').toLowerCase();
+                        const url = p?.imageinfo?.[0]?.thumburl || p?.imageinfo?.[0]?.url || '';
+                        return url && /\.(jpg|jpeg|png|webp)(\?|$)/i.test(url) && !title.includes('diagram') && !title.includes('map');
+                    });
+                    const finalUrl = matchImg?.imageinfo?.[0]?.thumburl || matchImg?.imageinfo?.[0]?.url;
+                    if (finalUrl) {
+                        resolvedPhotoCache[prod.id] = finalUrl;
+                        return finalUrl;
+                    }
+                }
+            } catch (e) {}
+
+            return prod.image;
+        }
+
+        function hydrateRealSpeciesPhotos() {
+            PRODUCTS_CATALOG.forEach(async (prod) => {
+                const realUrl = await fetchRealSpeciesPhoto(prod);
+                if (!realUrl) return;
+                if (prod.image && prod.image.startsWith('./')) {
+                    prod.fallbackUrl = realUrl;
+                    return;
+                }
+                prod.image = realUrl;
+                const imgEl = document.getElementById(`prod-img-${prod.id}`);
+                if (imgEl && imgEl.src !== realUrl) {
+                    imgEl.src = realUrl;
+                }
+            });
+        }
+
+        function filterProducts(category) {
+            currentProductPage = 1;
+            productsShowAll = false;
+            document.querySelectorAll('.prod-filter-btn').forEach(btn => {
+                const isActive = btn.dataset.filter === category;
+                btn.className = isActive
+                    ? 'prod-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-navy-950 text-white shadow-2xs transition cursor-pointer'
+                    : 'prod-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer';
+            });
+            renderProductsShowcase(category);
+        }
+
+        function openProductModal(productId) {
+            const prod = PRODUCTS_CATALOG.find(p => p.id === productId);
+            const modal = document.getElementById('product-detail-modal');
+            if (!prod || !modal) return;
+
+            const imgEl = document.getElementById('modal-prod-img');
+            imgEl.className = prod.spriteCrop
+                ? 'w-full h-full object-contain bg-white p-4'
+                : 'w-full h-full object-cover';
+            imgEl.src = resolvedPhotoCache[prod.id] || prod.image;
+            imgEl.onerror = function() {
+                if (prod.fallbackUrl && this.src !== prod.fallbackUrl) {
+                    this.src = prod.fallbackUrl;
+                    return;
+                }
+                this.onerror = null;
+                this.src = buildProductFallbackDataUri(prod);
+            };
+
+            document.getElementById('modal-prod-badge').textContent = currentLang === 'en' ? (prod.badgeEn || prod.badge) : prod.badge;
+            document.getElementById('modal-prod-title').textContent = prod.title;
+            document.getElementById('modal-prod-latin').textContent = prod.latin;
+            document.getElementById('modal-prod-desc').textContent = currentLang === 'en' ? (prod.shortDescEn || prod.shortDesc) : prod.shortDesc;
+            document.getElementById('modal-prod-form').textContent = prod.form;
+            document.getElementById('modal-prod-sizes').textContent = prod.sizes;
+            document.getElementById('modal-prod-pack').textContent = prod.packaging;
+
+            const inquireBtn = document.getElementById('modal-prod-inquire-btn');
+            if (inquireBtn) {
+                inquireBtn.onclick = function() {
+                    closeProductModal();
+                    inquireProduct(prod.id);
+                };
+            }
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            if (window.lucide) window.lucide.createIcons();
+        }
+
+        function closeProductModal() {
+            const modal = document.getElementById('product-detail-modal');
+            if (!modal) return;
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function inquireProduct(productId) {
+            const prod = PRODUCTS_CATALOG.find(p => p.id === productId);
+            const selectEl = document.getElementById('inq-product');
+            const notesEl = document.getElementById('inq-notes');
+            if (prod && selectEl) {
+                selectEl.value = prod.inquiryOption;
+            }
+            if (prod && notesEl && !notesEl.value.trim()) {
+                notesEl.value = currentLang === 'en'
+                    ? `Please provide stock availability and price quotation for ${prod.title} (${prod.sizes}).`
+                    : `Mohon informasi ketersediaan stok dan penawaran harga untuk ${prod.title} (${prod.sizes}).`;
+            }
+            document.getElementById('kontak')?.scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => document.getElementById('inq-name')?.focus(), 500);
+        }
+
+        function toggleMobileMenu(forceState) {
+            const drawer = document.getElementById('mobile-menu-drawer');
+            const btn = document.getElementById('mobile-menu-btn');
+            const icon = document.getElementById('mobile-menu-icon');
+            if (!drawer) return;
+
+            const shouldOpen = typeof forceState === 'boolean'
+                ? forceState
+                : drawer.classList.contains('hidden');
+
+            drawer.classList.toggle('hidden', !shouldOpen);
+            if (btn) btn.setAttribute('aria-expanded', String(shouldOpen));
+            if (icon) {
+                icon.setAttribute('data-lucide', shouldOpen ? 'x' : 'menu');
+                if (window.lucide) window.lucide.createIcons();
+            }
+        }
+
+        function sendInquiryWhatsApp(event) {
+            event.preventDefault();
+            const name = document.getElementById('inq-name').value.trim();
+            const company = document.getElementById('inq-company').value.trim();
+            const product = document.getElementById('inq-product').value;
+            const dest = document.getElementById('inq-dest').value.trim();
+            const notes = document.getElementById('inq-notes').value.trim();
+
+            const text = currentLang === 'en'
+                ? [
+                    'Hello PT. Marindo Jaya Maros,',
+                    '',
+                    `Name: ${name}`,
+                    company ? `Company: ${company}` : '',
+                    `Commodity: ${product}`,
+                    dest ? `Destination: ${dest}` : '',
+                    notes ? `Requirements: ${notes}` : '',
+                    '',
+                    'Please share your current stock availability and price quotation. Thank you.'
+                ].filter(Boolean).join('\n')
+                : [
+                    'Halo PT. Marindo Jaya Maros,',
+                    '',
+                    `Nama: ${name}`,
+                    company ? `Perusahaan: ${company}` : '',
+                    `Komoditas: ${product}`,
+                    dest ? `Tujuan Pengiriman: ${dest}` : '',
+                    notes ? `Kebutuhan: ${notes}` : '',
+                    '',
+                    'Mohon informasi ketersediaan stok dan penawaran harganya. Terima kasih.'
+                ].filter(Boolean).join('\n');
+
+            const waUrl = `https://wa.me/6282187051818?text=${encodeURIComponent(text)}`;
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+        }
+
+        // Highlight link navigasi aktif saat di-scroll
+        let navClickLockId = null;
+        let navClickLockTimer = null;
+
+        function applyNavActiveState(activeId) {
+            document.querySelectorAll('.nav-link').forEach(link => {
+                const isCurrent = link.dataset.navLink === activeId;
+                if (isCurrent) {
+                    link.setAttribute('aria-current', 'page');
+                } else {
+                    link.removeAttribute('aria-current');
+                }
+                link.classList.toggle('text-ocean-600', isCurrent);
+                link.classList.toggle('bg-ocean-50/80', isCurrent);
+                link.classList.toggle('border-ocean-300', isCurrent);
+                link.classList.toggle('border-transparent', !isCurrent);
+                link.classList.toggle('font-bold', isCurrent);
+            });
+        }
+
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                const targetId = link.dataset.navLink;
+                if (!targetId) return;
+                navClickLockId = targetId;
+                applyNavActiveState(targetId);
+                clearTimeout(navClickLockTimer);
+                navClickLockTimer = setTimeout(() => {
+                    navClickLockId = null;
+                    updateActiveNavLink();
+                }, 750);
+            });
+        });
+
+        function updateActiveNavLink() {
+            const sections = ['beranda', 'tentang', 'layanan', 'fasilitas', 'produk', 'galeri', 'kontak'];
+            let activeId = 'beranda';
+
+            if (navClickLockId) {
+                activeId = navClickLockId;
+            } else {
+                const atBottom = (window.innerHeight + window.scrollY) >= (document.documentElement.scrollHeight - 80);
+                if (atBottom) {
+                    activeId = 'kontak';
+                } else {
+                    sections.forEach(id => {
+                        const sec = document.getElementById(id);
+                        if (sec && sec.getBoundingClientRect().top <= 160) {
+                            activeId = id;
+                        }
+                    });
+                }
+            }
+
+            applyNavActiveState(activeId);
+
+            const navbar = document.getElementById('main-navbar');
+            if (navbar) {
+                navbar.classList.toggle('shadow-sm', window.scrollY > 12);
+                navbar.classList.toggle('border-slate-300/90', window.scrollY > 12);
+                navbar.classList.toggle('border-slate-200', window.scrollY <= 12);
+            }
+
+            // Update Scroll Progress Bar
+            const progressBar = document.getElementById('scroll-progress-bar');
+            if (progressBar) {
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const progress = docHeight > 0 ? Math.min(1, Math.max(0, window.scrollY / docHeight)) : 0;
+                progressBar.style.transform = `scaleX(${progress})`;
+            }
+
+            // Efek Parallax ringan pada latar Hero saat di-scroll ke bawah
+            const heroOrbs = document.getElementById('hero-parallax-orbs');
+            if (heroOrbs && window.scrollY < 900) {
+                heroOrbs.style.transform = `translate3d(0, ${Math.round(window.scrollY * 0.22)}px, 0)`;
+            }
+        }
+
+        // Inisialisasi IntersectionObserver untuk animasi saat halaman di-scroll
+        let scrollRevealObserver = null;
+
+        function observeScrollElements() {
+            const targets = document.querySelectorAll('.reveal-on-scroll:not(.is-visible)');
+            if (!targets.length) return;
+
+            if (!('IntersectionObserver' in window)) {
+                targets.forEach(el => el.classList.add('is-visible'));
+                return;
+            }
+
+            if (!scrollRevealObserver) {
+                scrollRevealObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, {
+                    threshold: 0.08,
+                    rootMargin: '0px 0px -30px 0px'
+                });
+            }
+
+            targets.forEach(el => scrollRevealObserver.observe(el));
+        }
+
+        window.addEventListener('scroll', updateActiveNavLink, { passive: true });
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') { closeProductModal(); closeGalleryLightbox(); }
+        });
+
+        window.addEventListener('DOMContentLoaded', () => {
+            // Pastikan favicon menggunakan logo asli (LOGO MARINDO.png), fallback ke SVG jika file belum ada
+            const faviconTest = new Image();
+            faviconTest.onerror = function() {
+                const favLink = document.getElementById('dynamic-favicon');
+                if (favLink) {
+                    favLink.type = 'image/svg+xml';
+                    favLink.href = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect x='4' y='4' width='112' height='112' rx='24' fill='%230a182b'/%3E%3Cpath d='M26 52 C42 34, 72 34, 92 48 C76 54, 52 54, 34 62 L22 68 L27 56 L20 46 Z' fill='%23ffffff'/%3E%3Cpath d='M22 76 Q38 68, 54 76 T86 76 T98 74' fill='none' stroke='%2338bdf8' stroke-width='6' stroke-linecap='round'/%3E%3Ctext x='60' y='103' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-weight='800' font-size='15'%3EMJM%3C/text%3E%3C/svg%3E";
+                }
+            };
+            faviconTest.src = 'LOGO MARINDO.png';
+
+            applyLanguageTranslations();
+            renderProductsShowcase(currentProductFilter);
+            filterGallery(currentGalleryFilter);
+            updateActiveNavLink();
+            observeScrollElements();
+            if (window.lucide) window.lucide.createIcons();
+        });
+    </script>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL PERCABANGAN LOGIN (SISTEM INVOICE VS SISTEM STUFFING)           -->
+    <!-- ===================================================================== -->
+    <div id="login-branch-modal" class="fixed inset-0 z-[70] hidden items-center justify-center bg-navy-950/70 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="login-branch-title" onclick="if(event.target===this) closeLoginBranchModal()">
+        <div class="w-full max-w-xl bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden animate-fade-in">
+            <div class="bg-gradient-to-r from-navy-950 via-navy-900 to-ocean-700 px-6 py-4 text-white flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center">
+                        <i data-lucide="git-branch" class="w-4 h-4 text-ocean-300"></i>
+                    </div>
+                    <div>
+                        <h3 id="login-branch-title" data-i18n="branch_modal_title" class="font-display font-bold text-base">Pilih Sistem Tujuan Login</h3>
+                        <p data-i18n="branch_modal_sub" class="text-[11px] text-navy-200">Portal Administrasi Terpadu PT. Marindo Jaya Maros</p>
+                    </div>
+                </div>
+                <button type="button" onclick="closeLoginBranchModal()" aria-label="Tutup" class="p-1.5 rounded-lg text-white/70 hover:text-white hover:bg-white/10 transition cursor-pointer">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <div class="p-5 sm:p-6 space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <!-- Pilihan 1: Sistem Invoice -->
+                    <a href="Invoice.html?target=invoice" class="group flex flex-col justify-between p-4 rounded-xl border-2 border-slate-200 hover:border-ocean-500 hover:bg-sky-50/40 transition-all shadow-2xs hover:shadow-md">
+                        <div class="space-y-2.5">
+                            <div class="w-10 h-10 rounded-xl bg-navy-950 text-ocean-400 group-hover:bg-ocean-600 group-hover:text-white flex items-center justify-center transition-colors">
+                                <i data-lucide="receipt" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 data-i18n="branch_inv_title" class="font-display font-bold text-sm text-navy-950">Sistem Invoice &amp; Billing</h4>
+                                <p data-i18n="branch_inv_desc" class="text-xs text-slate-600 mt-1 leading-relaxed">Kelola Invoice, Packing List, Surat Jalan, Kwitansi, Database Buyer &amp; Rekapitulasi.</p>
+                            </div>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-slate-200/80 flex items-center justify-between text-xs font-bold text-ocean-600 group-hover:text-ocean-700">
+                            <span data-i18n="branch_inv_cta">Masuk ke Invoice</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
+                        </div>
+                    </a>
+
+                    <!-- Pilihan 2: Sistem Stuffing -->
+                    <a href="Invoice.html?target=stuffing" class="group flex flex-col justify-between p-4 rounded-xl border-2 border-slate-200 hover:border-emerald-500 hover:bg-emerald-50/40 transition-all shadow-2xs hover:shadow-md">
+                        <div class="space-y-2.5">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-900 text-emerald-300 group-hover:bg-emerald-600 group-hover:text-white flex items-center justify-center transition-colors">
+                                <i data-lucide="container" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 data-i18n="branch_stf_title" class="font-display font-bold text-sm text-navy-950">Sistem Stuffing &amp; Karantina</h4>
+                                <p data-i18n="branch_stf_desc" class="text-xs text-slate-600 mt-1 leading-relaxed">Permohonan Stuffing, Berita Acara, Foto Kegiatan, Pernyataan &amp; Rekap Kontainer.</p>
+                            </div>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-slate-200/80 flex items-center justify-between text-xs font-bold text-emerald-700 group-hover:text-emerald-800">
+                            <span data-i18n="branch_stf_cta">Masuk ke Stuffing</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="pt-2 border-t border-slate-100 text-center text-[11px] text-slate-500">
+                    <span data-i18n="branch_auth_note">Kedua sistem mewajibkan login staf PT. Marindo Jaya Maros terlebih dahulu.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openLoginBranchModal() {
+            const modal = document.getElementById('login-branch-modal');
+            if (!modal) return;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            if (window.lucide) window.lucide.createIcons();
+        }
+        function closeLoginBranchModal() {
+            const modal = document.getElementById('login-branch-modal');
+            if (!modal) return;
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') closeLoginBranchModal();
+        });
+    </script>
+</body>
+</html>
