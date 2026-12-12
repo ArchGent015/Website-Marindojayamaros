@@ -1561,6 +1561,69 @@
     <!-- ===================================================================== -->
     <!-- APP SHELL: LEFT SIDEBAR + SLIM TOP BAR (SAMA SEPERTI STUFFING.HTML)   -->
     <!-- ===================================================================== -->
+    <!-- HALAMAN VERIFIKASI KEASLIAN DOKUMEN ELEKTRONIK (Muncul saat QR Code discan) -->
+    <div id="cloud-verify-screen" class="no-print hidden fixed inset-0 z-50 overflow-y-auto items-center justify-center p-4 sm:p-6">
+        <div class="w-full max-w-md bg-white rounded-2xl shadow-2xl border border-slate-200/90 overflow-hidden my-auto">
+            <!-- Header Brand -->
+            <div class="bg-gradient-to-r from-navy-950 via-navy-900 to-ocean-700 px-5 py-4 text-white flex items-center gap-3">
+                <img src="LOGO MARINDO 1.png" alt="Logo PT. Marindo Jaya Maros" class="h-10 w-auto object-contain shrink-0">
+                <div class="min-w-0">
+                    <div class="font-display font-bold text-sm sm:text-base tracking-tight leading-tight">PT. MARINDO JAYA MAROS</div>
+                    <div class="text-[11px] text-sky-200 truncate">Verifikasi Tanda Tangan Elektronik</div>
+                </div>
+            </div>
+
+            <!-- Status Banner -->
+            <div id="verify-status-box" class="px-5 py-4 bg-sky-50 border-b border-sky-100 flex items-center gap-3">
+                <div id="verify-status-icon" class="w-11 h-11 rounded-full bg-sky-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+                    <i data-lucide="loader-2" class="w-6 h-6 animate-spin"></i>
+                </div>
+                <div class="min-w-0">
+                    <h1 id="verify-status-title" class="font-display font-extrabold text-base text-navy-950 leading-snug">Memverifikasi Dokumen...</h1>
+                    <p id="verify-status-sub" class="text-xs text-slate-600 mt-0.5 leading-snug">Mohon tunggu, sedang memeriksa keaslian dokumen di cloud.</p>
+                </div>
+            </div>
+
+            <!-- Detail Dokumen Terverifikasi -->
+            <div id="verify-details-body" class="hidden px-5 py-4 space-y-2.5 text-xs">
+                <div class="flex items-center justify-between gap-3 py-1.5 border-b border-slate-100">
+                    <span class="text-slate-500 font-medium">Jenis Dokumen</span>
+                    <span id="verify-doc-type" class="font-bold text-navy-950 text-right">-</span>
+                </div>
+                <div class="flex items-center justify-between gap-3 py-1.5 border-b border-slate-100">
+                    <span class="text-slate-500 font-medium">No. Dokumen</span>
+                    <span id="verify-doc-number" class="font-bold text-ocean-700 font-mono text-right">-</span>
+                </div>
+                <div class="flex items-center justify-between gap-3 py-1.5 border-b border-slate-100">
+                    <span class="text-slate-500 font-medium">Buyer / Customer</span>
+                    <span id="verify-doc-buyer" class="font-semibold text-slate-800 text-right truncate max-w-[60%]">-</span>
+                </div>
+                <div class="flex items-center justify-between gap-3 py-1.5 border-b border-slate-100">
+                    <span class="text-slate-500 font-medium">Penandatangan</span>
+                    <span id="verify-doc-signer" class="font-semibold text-slate-800 text-right">-</span>
+                </div>
+                <div class="flex items-center justify-between gap-3 py-1.5 border-b border-slate-100">
+                    <span class="text-slate-500 font-medium">Dibuat pada</span>
+                    <span id="verify-doc-created" class="font-semibold text-slate-800 text-right">-</span>
+                </div>
+                <div class="flex items-center justify-between gap-3 py-1.5 border-b border-slate-100">
+                    <span class="text-slate-500 font-medium">Dicetak pada</span>
+                    <span id="verify-doc-printed" class="font-semibold text-slate-800 text-right">-</span>
+                </div>
+                <div class="flex items-center justify-between gap-3 py-1.5">
+                    <span class="text-slate-500 font-medium">Status</span>
+                    <span id="verify-doc-status" class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-700">-</span>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="px-5 py-3 bg-slate-50 border-t border-slate-200/80 flex items-center justify-between gap-2 text-[10.5px] text-slate-500">
+                <span>Sistem Verifikasi Resmi • PT. Marindo Jaya Maros</span>
+                <a href="index.html" class="font-semibold text-ocean-700 hover:text-ocean-800 whitespace-nowrap">Beranda &rarr;</a>
+            </div>
+        </div>
+    </div>
+
     <div id="app-shell-wrap" class="hidden min-h-screen w-full flex bg-slate-50">
         <!-- Mobile Sidebar Backdrop -->
         <div id="sidebarBackdrop" onclick="toggleMobileSidebar(false)" class="no-print fixed inset-0 z-40 bg-slate-950/60 backdrop-blur-xs hidden lg:hidden"></div>
@@ -1661,70 +1724,7 @@
         <!-- Right Main Wrapper -->
         <div class="flex-1 flex flex-col min-w-0">
             <!-- Slim White Top Utility Header -->
-            <!-- HALAMAN VERIFIKASI KEASLIAN DOKUMEN ELEKTRONIK (Muncul saat QR Code discan) -->
-    <div id="cloud-verify-screen" class="no-print hidden fixed inset-0 z-50 overflow-y-auto items-center justify-center p-4 sm:p-6">
-        <div class="w-full max-w-md bg-white rounded-2xl shadow-2xl border border-slate-200/90 overflow-hidden my-auto">
-            <!-- Header Brand -->
-            <div class="bg-gradient-to-r from-navy-950 via-navy-900 to-ocean-700 px-5 py-4 text-white flex items-center gap-3">
-                <img src="LOGO MARINDO 1.png" alt="Logo PT. Marindo Jaya Maros" class="h-10 w-auto object-contain shrink-0">
-                <div class="min-w-0">
-                    <div class="font-display font-bold text-sm sm:text-base tracking-tight leading-tight">PT. MARINDO JAYA MAROS</div>
-                    <div class="text-[11px] text-sky-200 truncate">Verifikasi Tanda Tangan Elektronik</div>
-                </div>
-            </div>
-
-            <!-- Status Banner -->
-            <div id="verify-status-box" class="px-5 py-4 bg-sky-50 border-b border-sky-100 flex items-center gap-3">
-                <div id="verify-status-icon" class="w-11 h-11 rounded-full bg-sky-600 text-white flex items-center justify-center shrink-0 shadow-sm">
-                    <i data-lucide="loader-2" class="w-6 h-6 animate-spin"></i>
-                </div>
-                <div class="min-w-0">
-                    <h1 id="verify-status-title" class="font-display font-extrabold text-base text-navy-950 leading-snug">Memverifikasi Dokumen...</h1>
-                    <p id="verify-status-sub" class="text-xs text-slate-600 mt-0.5 leading-snug">Mohon tunggu, sedang memeriksa keaslian dokumen di cloud.</p>
-                </div>
-            </div>
-
-            <!-- Detail Dokumen Terverifikasi -->
-            <div id="verify-details-body" class="hidden px-5 py-4 space-y-2.5 text-xs">
-                <div class="flex items-center justify-between gap-3 py-1.5 border-b border-slate-100">
-                    <span class="text-slate-500 font-medium">Jenis Dokumen</span>
-                    <span id="verify-doc-type" class="font-bold text-navy-950 text-right">-</span>
-                </div>
-                <div class="flex items-center justify-between gap-3 py-1.5 border-b border-slate-100">
-                    <span class="text-slate-500 font-medium">No. Dokumen</span>
-                    <span id="verify-doc-number" class="font-bold text-ocean-700 font-mono text-right">-</span>
-                </div>
-                <div class="flex items-center justify-between gap-3 py-1.5 border-b border-slate-100">
-                    <span class="text-slate-500 font-medium">Buyer / Customer</span>
-                    <span id="verify-doc-buyer" class="font-semibold text-slate-800 text-right truncate max-w-[60%]">-</span>
-                </div>
-                <div class="flex items-center justify-between gap-3 py-1.5 border-b border-slate-100">
-                    <span class="text-slate-500 font-medium">Penandatangan</span>
-                    <span id="verify-doc-signer" class="font-semibold text-slate-800 text-right">-</span>
-                </div>
-                <div class="flex items-center justify-between gap-3 py-1.5 border-b border-slate-100">
-                    <span class="text-slate-500 font-medium">Dibuat pada</span>
-                    <span id="verify-doc-created" class="font-semibold text-slate-800 text-right">-</span>
-                </div>
-                <div class="flex items-center justify-between gap-3 py-1.5 border-b border-slate-100">
-                    <span class="text-slate-500 font-medium">Dicetak pada</span>
-                    <span id="verify-doc-printed" class="font-semibold text-slate-800 text-right">-</span>
-                </div>
-                <div class="flex items-center justify-between gap-3 py-1.5">
-                    <span class="text-slate-500 font-medium">Status</span>
-                    <span id="verify-doc-status" class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-700">-</span>
-                </div>
-            </div>
-
-            <!-- Footer -->
-            <div class="px-5 py-3 bg-slate-50 border-t border-slate-200/80 flex items-center justify-between gap-2 text-[10.5px] text-slate-500">
-                <span>Sistem Verifikasi Resmi • PT. Marindo Jaya Maros</span>
-                <a href="index.html" class="font-semibold text-ocean-700 hover:text-ocean-800 whitespace-nowrap">Beranda &rarr;</a>
-            </div>
-        </div>
-    </div>
-
-    <header id="app-main-header" class="no-print h-14 bg-white border-b border-slate-200/90 sticky top-0 z-30 px-2.5 sm:px-6 flex items-center justify-between gap-1.5 sm:gap-3">
+                <header id="app-main-header" class="no-print h-14 bg-white border-b border-slate-200/90 sticky top-0 z-30 px-2.5 sm:px-6 flex items-center justify-between gap-1.5 sm:gap-3">
                 <div class="flex items-center gap-2.5 min-w-0">
                     <button id="btnToggleSidebar" type="button" onclick="toggleSidebarVisibility()" class="p-2 rounded-lg border border-slate-200 text-slate-600 hover:bg-slate-50 hover:text-sky-700 transition cursor-pointer" title="Tampilkan / Sembunyikan Navigasi" aria-label="Tampilkan atau Sembunyikan Navigasi">
                         <i data-lucide="panel-left" class="w-4 h-4"></i>
