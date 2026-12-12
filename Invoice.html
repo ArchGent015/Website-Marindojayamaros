@@ -1353,6 +1353,75 @@
             -webkit-mask-image: radial-gradient(ellipse 75% 70% at 65% 40%, #000 35%, transparent 100%);
         }
     
+
+        /* Mode Tampilan Dokumen Cloud Read-Only saat QR Code discan (?view=pdf) */
+        body.cloud-pdf-view {
+            background: #475569 !important;
+            min-height: 100vh !important;
+        }
+        body.cloud-pdf-view #auth-screen-overlay,
+        body.cloud-pdf-view #appSidebar,
+        body.cloud-pdf-view #sidebarBackdrop,
+        body.cloud-pdf-view #app-main-header,
+        body.cloud-pdf-view #overdue-global-banner,
+        body.cloud-pdf-view .no-print:not(#cloud-pdf-viewer-bar) {
+            display: none !important;
+        }
+        body.cloud-pdf-view #cloud-pdf-viewer-bar {
+            display: block !important;
+        }
+        body.cloud-pdf-view #app-shell-wrap {
+            display: block !important;
+        }
+        body.cloud-pdf-view #view-editor {
+            display: block !important;
+            padding: 20px 12px 40px 12px !important;
+        }
+        body.cloud-pdf-view .a4-paper {
+            box-shadow: 0 20px 45px rgba(15, 23, 42, 0.45) !important;
+            border: none !important;
+            margin: 0 auto !important;
+        }
+        body.cloud-pdf-view .a4-paper input:not([type="hidden"]),
+        body.cloud-pdf-view .a4-paper textarea,
+        body.cloud-pdf-view .a4-paper select {
+            display: none !important;
+        }
+        body.cloud-pdf-view .a4-paper .has-form-mirror > .form-print-mirror,
+        body.cloud-pdf-view #invoice-items-table .print-mirror-text,
+        body.cloud-pdf-view #container-lampiran-table .lampiran-print-mirror {
+            display: block !important;
+        }
+        body.cloud-pdf-view #container-lampiran-section:not(.hidden) #lampiran-container-no-print {
+            display: inline !important;
+        }
+        body.cloud-pdf-view #company-header-right .has-form-mirror > .form-print-mirror,
+        body.cloud-pdf-view #company-header-right #inv-date-display,
+        body.cloud-pdf-view #company-header-right #inv-due-date-display {
+            display: inline-block !important;
+            min-width: 140px !important;
+            height: 20px !important;
+            background-color: #ffffff !important;
+            border: 1px solid #cbd5e1 !important;
+            border-radius: 5px !important;
+            padding: 2px 6px !important;
+            font-size: 10.5px !important;
+            text-align: right !important;
+        }
+        body.cloud-pdf-view .a4-paper .has-form-mirror > .empty-print-mirror {
+            display: none !important;
+        }
+        @media print {
+            body.cloud-pdf-view {
+                background: #ffffff !important;
+            }
+            body.cloud-pdf-view #cloud-pdf-viewer-bar {
+                display: none !important;
+            }
+            body.cloud-pdf-view #view-editor {
+                padding: 0 !important;
+            }
+        }
     </style>
 </head>
 <body class="antialiased selection:bg-navy-800 selection:text-white">
@@ -1373,6 +1442,15 @@
                     var urlParams = new URLSearchParams(window.location.search);
                     var urlTarget = urlParams.get('target');
                     var urlAction = urlParams.get('action');
+                    if (urlParams.get('view') === 'pdf') {
+                        document.body.classList.add('cloud-pdf-view');
+                        var elPdf = document.getElementById('auth-screen-overlay');
+                        if (elPdf) {
+                            elPdf.classList.add('hidden', 'pointer-events-none');
+                            elPdf.classList.remove('flex');
+                        }
+                        return;
+                    }
                     if (urlAction === 'logout') {
                         sessionStorage.removeItem('mjm_auth_session_active_v1');
                         sessionStorage.removeItem('mjm_auth_user_label');
@@ -3265,6 +3343,8 @@
                 // Mode Cloud PDF Viewer (?view=pdf&doc=...) ketika QR Code discan
                 const urlParamsPdf = new URLSearchParams(window.location.search);
                 if (urlParamsPdf.get('view') === 'pdf') {
+                    document.body.classList.add('cloud-pdf-view');
+                    document.getElementById('appSidebar')?.classList.add('hidden');
                     const docParam = (urlParamsPdf.get('doc') || '').trim();
                     const modeParam = (urlParamsPdf.get('mode') || '').trim();
                     authOverlay?.classList.add('hidden', 'pointer-events-none');
