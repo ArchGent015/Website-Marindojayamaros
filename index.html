@@ -150,11 +150,11 @@
     <header id="main-navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-lg border-b border-slate-200 transition-all duration-200 relative">
         <!-- Indikator Progres Scroll -->
         <div id="scroll-progress-bar" aria-hidden="true" class="absolute bottom-0 left-0 right-0 h-[3px] bg-gradient-to-r from-navy-950 via-ocean-500 to-cyan-400 pointer-events-none z-50"></div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16 sm:h-[74px] gap-2 sm:gap-4 lg:gap-3 xl:gap-6">
                 <!-- Brand & Logo -->
                 <a href="#beranda" class="inline-flex items-center gap-2 sm:gap-3 min-w-0 flex-1 xl:flex-initial xl:shrink-0 group">
-                    <div class="w-10 h-10 sm:w-11 sm:h-11 flex items-center justify-center overflow-hidden shrink-0">
+                    <div class="w-9 h-9 sm:w-11 sm:h-11 flex items-center justify-center overflow-hidden shrink-0">
                         <img id="nav-logo-img" src="LOGO MARINDO.png" onerror="this.classList.add('hidden'); document.getElementById('nav-logo-fallback').classList.remove('hidden');" alt="Logo PT. Marindo Jaya Maros" class="w-full h-full object-contain">
                         <div id="nav-logo-fallback" class="hidden w-full h-full flex items-center justify-center">
                             <!-- Emblem Logo PT. Marindo Jaya Maros -->
@@ -184,7 +184,7 @@
                         </div>
                     </div>
                     <div class="leading-tight min-w-0 flex-1 xl:flex-initial xl:shrink-0">
-                        <span class="font-display font-extrabold text-[11px] sm:text-sm md:text-[15px] tracking-tight text-navy-950 block truncate xl:whitespace-nowrap">PT. MARINDO JAYA MAROS</span>
+                        <span class="font-display font-extrabold text-[13px] sm:text-sm md:text-[15px] tracking-tight text-navy-950 block whitespace-nowrap">PT. MARINDO JAYA MAROS</span>
                         <span class="text-[9px] sm:text-[10.5px] font-semibold text-ocean-600 tracking-wide block truncate xl:whitespace-nowrap">Seafood Processing, Cold Storage &amp; Export - Domestic</span>
                     </div>
                 </a>
@@ -203,14 +203,14 @@
                 <!-- Tombol Aksi, Switcher Bahasa & Mobile Menu -->
                 <div class="flex items-center gap-1.5 sm:gap-3 shrink-0">
                     <!-- Language Switcher ID / EN -->
-                    <div role="group" aria-label="Pilih Bahasa" class="inline-flex items-center gap-0.5 p-1 rounded-xl bg-slate-100 border border-slate-200/90 text-[11px] font-bold">
+                    <div role="group" aria-label="Pilih Bahasa" class="hidden sm:inline-flex items-center gap-0.5 p-1 rounded-xl bg-slate-100 border border-slate-200/90 text-[11px] font-bold">
                         <button type="button" data-lang-btn="id" onclick="setLanguage('id')" class="lang-switch-btn px-2.5 py-1 rounded-lg border border-navy-950 bg-navy-950 text-white shadow-2xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 transition cursor-pointer">ID</button>
                         <button type="button" data-lang-btn="en" onclick="setLanguage('en')" class="lang-switch-btn px-2.5 py-1 rounded-lg border border-transparent text-slate-600 hover:text-navy-950 hover:border-slate-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/40 transition cursor-pointer">EN</button>
                     </div>
 
                     <span class="hidden sm:block h-6 w-px bg-slate-200 mx-0.5" aria-hidden="true"></span>
 
-                    <button type="button" onclick="openLoginBranchModal()" class="inline-flex items-center gap-2 px-2.5 sm:px-4 py-1.5 sm:py-2 rounded-xl text-[11px] sm:text-[13px] font-bold border border-navy-950 bg-navy-950 hover:bg-ocean-600 hover:border-ocean-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/50 text-white shadow-2xs transition-all whitespace-nowrap cursor-pointer">
+                    <button type="button" onclick="openLoginBranchModal()" class="hidden sm:inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs sm:text-[13px] font-bold border border-navy-950 bg-navy-950 hover:bg-ocean-600 hover:border-ocean-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500/50 text-white shadow-2xs transition-all whitespace-nowrap cursor-pointer">
                         <i data-lucide="lock" class="w-3.5 h-3.5 text-ocean-400"></i>
                         <span data-i18n="btn_system_login">Login</span>
                     </button>
@@ -222,7 +222,14 @@
         </div>
 
         <!-- Dropdown Menu Mobile -->
-        <div id="mobile-menu-drawer" class="hidden xl:hidden bg-white/95 backdrop-blur-lg border-t border-slate-200 px-4 py-4 space-y-2 shadow-xl">
+        <div id="mobile-menu-drawer" class="hidden xl:hidden bg-white/95 backdrop-blur-lg border-t border-slate-200 px-4 py-4 space-y-1.5 shadow-xl max-h-[calc(100vh-4rem)] overflow-y-auto">
+            <div class="flex items-center justify-between px-3.5 py-2 mb-1 rounded-xl bg-slate-50 border border-slate-200/80">
+                <span class="text-xs font-bold text-slate-600 uppercase tracking-wider">Bahasa / Language</span>
+                <div role="group" aria-label="Pilih Bahasa Mobile" class="inline-flex items-center gap-0.5 p-0.5 rounded-lg bg-white border border-slate-200 text-[11px] font-bold">
+                    <button type="button" data-lang-btn="id" onclick="setLanguage('id')" class="lang-switch-btn px-2.5 py-1 rounded-md border border-navy-950 bg-navy-950 text-white transition cursor-pointer">ID</button>
+                    <button type="button" data-lang-btn="en" onclick="setLanguage('en')" class="lang-switch-btn px-2.5 py-1 rounded-md border border-transparent text-slate-600 hover:text-navy-950 transition cursor-pointer">EN</button>
+                </div>
+            </div>
             <a href="#beranda" data-i18n="nav_home" onclick="toggleMobileMenu(false)" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Beranda</a>
             <a href="#tentang" data-i18n="nav_about" onclick="toggleMobileMenu(false)" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Tentang Kami</a>
             <a href="#layanan" data-i18n="nav_services_mobile" onclick="toggleMobileMenu(false)" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Layanan Utama</a>
@@ -250,7 +257,7 @@
             <div class="absolute -bottom-24 -left-16 w-80 h-80 rounded-full bg-sky-500/15 blur-3xl"></div>
         </div>
 
-        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-20 lg:py-28">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
                 <!-- Kolom Kiri -->
                 <div class="lg:col-span-7 space-y-6">
@@ -270,19 +277,19 @@
                         PT. Marindo Jaya Maros menghadirkan standar mutu tinggi dalam pengolahan produk perikanan beku, penyimpanan rantai dingin berkapasitas besar, serta distribusi ekspor dan domestik yang tepat waktu.
                     </p>
 
-                    <div class="flex flex-wrap items-center gap-3.5 pt-2">
-                        <a href="#produk" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-sm font-bold bg-gradient-to-r from-ocean-600 to-ocean-500 hover:from-ocean-500 hover:to-sky-400 text-white shadow-lg shadow-ocean-950/40 ring-1 ring-white/20 transition-all duration-200 hover:-translate-y-0.5">
+                    <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2.5 sm:gap-3.5 pt-1 sm:pt-2">
+                        <a href="#produk" class="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl text-sm font-bold bg-gradient-to-r from-ocean-600 to-ocean-500 hover:from-ocean-500 hover:to-sky-400 text-white shadow-lg shadow-ocean-950/40 ring-1 ring-white/20 transition-all duration-200 hover:-translate-y-0.5">
                             <span data-i18n="hero_cta_products">Lihat Komoditas Produk</span>
                             <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
                         </a>
-                        <a href="#kontak" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-sm font-bold bg-white/10 hover:bg-white/15 text-white border border-white/20 backdrop-blur-xs transition-all duration-200 hover:-translate-y-0.5">
+                        <a href="#kontak" class="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl text-sm font-bold bg-white/10 hover:bg-white/15 text-white border border-white/20 backdrop-blur-xs transition-all duration-200 hover:-translate-y-0.5">
                             <i data-lucide="message-square" class="w-4 h-4 text-ocean-300"></i>
                             <span data-i18n="hero_cta_quote">Minta Penawaran Harga</span>
                         </a>
                     </div>
 
                     <!-- Highlight Keunggulan Singkat -->
-                    <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-6 border-t border-white/15 max-w-xl">
+                    <div class="grid grid-cols-3 gap-2 sm:gap-4 pt-5 sm:pt-6 border-t border-white/15 max-w-xl">
                         <div class="reveal-on-scroll reveal-scale reveal-delay-100 rounded-2xl bg-white/[0.04] border border-white/10 px-3.5 py-3">
                             <p class="font-display font-extrabold text-xl sm:text-2xl text-white">-25°C</p>
                             <p data-i18n="hero_stat_1" class="text-[11px] sm:text-xs text-navy-200 mt-0.5">Cold Storage Terkontrol</p>
@@ -300,7 +307,7 @@
 
                 <!-- Kolom Kanan: Kartu Fasilitas Terintegrasi -->
                 <div class="lg:col-span-5 reveal-on-scroll reveal-right reveal-delay-200">
-                    <div class="glass-card border border-white/15 rounded-3xl p-6 sm:p-8 space-y-6">
+                    <div class="glass-card border border-white/15 rounded-2xl sm:rounded-3xl p-4 sm:p-8 space-y-4 sm:space-y-6">
                         <div class="flex items-center justify-between border-b border-white/15 pb-4">
                             <div>
                                 <p data-i18n="hero_card_kicker" class="text-[11px] uppercase tracking-widest text-ocean-300 font-bold">Standar Operasional</p>
@@ -351,7 +358,7 @@
     <!-- ===================================================================== -->
     <!-- TENTANG PERUSAHAAN                                                    -->
     <!-- ===================================================================== -->
-    <section id="tentang" class="scroll-mt-20 py-16 sm:py-24 bg-white border-b border-slate-200/80">
+    <section id="tentang" class="scroll-mt-20 py-10 sm:py-20 bg-white border-b border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <div class="lg:col-span-6 space-y-5 reveal-on-scroll reveal-left">
@@ -428,7 +435,7 @@
     <!-- ===================================================================== -->
     <!-- LAYANAN & FASILITAS                                                   -->
     <!-- ===================================================================== -->
-    <section id="layanan" class="scroll-mt-20 py-16 sm:py-24 bg-slate-50 border-b border-slate-200/80">
+    <section id="layanan" class="scroll-mt-20 py-10 sm:py-20 bg-slate-50 border-b border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="reveal-on-scroll text-center max-w-2xl mx-auto mb-14 space-y-3">
                 <span data-i18n="services_kicker" class="inline-block text-xs font-bold uppercase tracking-widest text-ocean-600">Layanan Utama</span>
@@ -501,7 +508,7 @@
     <!-- ===================================================================== -->
     <!-- FASILITAS COLD STORAGE, ALUR RANTAI DINGIN & SERTIFIKASI MUTU         -->
     <!-- ===================================================================== -->
-    <section id="fasilitas" class="scroll-mt-20 py-16 sm:py-24 bg-gradient-to-b from-slate-50 via-navy-50/45 to-white border-b border-slate-200/80">
+    <section id="fasilitas" class="scroll-mt-20 py-10 sm:py-20 bg-gradient-to-b from-slate-50 via-navy-50/45 to-white border-b border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
             <!-- Header Seksi -->
             <div class="reveal-on-scroll flex flex-col lg:flex-row lg:items-end justify-between gap-6">
@@ -743,7 +750,7 @@
     <!-- ===================================================================== -->
     <!-- KONTAK, LOKASI & FORMULIR PENAWARAN                                    -->
     <!-- ===================================================================== -->
-    <section id="kontak" class="scroll-mt-20 py-16 sm:py-24 bg-slate-50 border-b border-slate-200/80">
+    <section id="kontak" class="scroll-mt-20 py-10 sm:py-20 bg-slate-50 border-b border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
                 <!-- Informasi Kontak & Alamat -->
