@@ -150,14 +150,89 @@
         .gallery-card-anim.is-visible:hover {
             transform: translateY(-4px);
         }
+        #main-navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 50;
+            transition: background-color 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease, backdrop-filter 0.28s ease;
+        }
+        #main-navbar.navbar-top {
+            background-color: transparent !important;
+            border-bottom-color: transparent !important;
+            box-shadow: none !important;
+            backdrop-filter: none !important;
+            -webkit-backdrop-filter: none !important;
+        }
+        #main-navbar.navbar-top #scroll-progress-bar {
+            opacity: 0;
+        }
+        #main-navbar.navbar-top .brand-title {
+            color: #ffffff !important;
+        }
+        #main-navbar.navbar-top .brand-sub {
+            color: #bae6fd !important;
+        }
+        #main-navbar.navbar-top .nav-link {
+            color: rgba(241, 245, 249, 0.9) !important;
+            background-color: transparent !important;
+            border-color: transparent !important;
+        }
+        #main-navbar.navbar-top .nav-link:hover,
+        #main-navbar.navbar-top .nav-link.is-active {
+            color: #ffffff !important;
+            background-color: rgba(255, 255, 255, 0.14) !important;
+            border-color: rgba(255, 255, 255, 0.22) !important;
+        }
+        #main-navbar.navbar-top [aria-label="Pilih Bahasa"] {
+            background-color: rgba(255, 255, 255, 0.10) !important;
+            border-color: rgba(255, 255, 255, 0.22) !important;
+        }
+        #main-navbar.navbar-top .lang-switch-btn.bg-navy-950 {
+            background-color: #ffffff !important;
+            border-color: #ffffff !important;
+            color: #0a182b !important;
+        }
+        #main-navbar.navbar-top .lang-switch-btn:not(.bg-navy-950) {
+            color: rgba(241, 245, 249, 0.85) !important;
+        }
+        #main-navbar.navbar-top .lang-switch-btn:not(.bg-navy-950):hover {
+            color: #ffffff !important;
+            border-color: rgba(255, 255, 255, 0.35) !important;
+        }
+        #main-navbar.navbar-top #mobile-menu-btn {
+            background-color: rgba(255, 255, 255, 0.10) !important;
+            border-color: rgba(255, 255, 255, 0.25) !important;
+            color: #ffffff !important;
+        }
+        #main-navbar.navbar-scrolled {
+            background-color: rgba(255, 255, 255, 0.95) !important;
+            border-bottom-color: rgba(203, 213, 225, 0.9) !important;
+            box-shadow: 0 4px 20px -4px rgba(15, 23, 42, 0.08) !important;
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+        #main-navbar.navbar-scrolled #scroll-progress-bar {
+            opacity: 1;
+            transition: opacity 0.25s ease;
+        }
+        #beranda {
+            padding-top: 64px;
+        }
+        @media (min-width: 640px) {
+            #beranda {
+                padding-top: 74px;
+            }
+        }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden selection:bg-navy-900 selection:text-white">
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-clip selection:bg-navy-900 selection:text-white">
 
     <!-- ===================================================================== -->
     <!-- NAVBAR UTAMA                                                          -->
     <!-- ===================================================================== -->
-    <header id="main-navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-lg border-b border-slate-200 transition-all duration-200 relative">
+    <header id="main-navbar" class="navbar-top fixed top-0 left-0 right-0 z-50 border-b border-transparent transition-all duration-200">
         <!-- Indikator Progres Scroll -->
         <div id="scroll-progress-bar" aria-hidden="true" class="absolute bottom-0 left-0 right-0 h-[3px] bg-gradient-to-r from-navy-950 via-ocean-500 to-cyan-400 pointer-events-none z-50"></div>
         <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
@@ -194,8 +269,8 @@
                         </div>
                     </div>
                     <div class="leading-tight min-w-0 flex-1 xl:flex-initial xl:shrink-0">
-                        <span class="font-display font-extrabold text-[13px] sm:text-sm md:text-[15px] tracking-tight text-navy-950 block whitespace-nowrap">PT MARINDO JAYA MAROS</span>
-                        <span class="text-[9px] sm:text-[10.5px] font-semibold text-ocean-600 tracking-wide block truncate xl:whitespace-nowrap">Seafood Processing, Cold Storage &amp; Export - Domestic</span>
+                        <span class="brand-title font-display font-extrabold text-[13px] sm:text-sm md:text-[15px] tracking-tight text-navy-950 block whitespace-nowrap transition-colors">PT MARINDO JAYA MAROS</span>
+                        <span class="brand-sub text-[9px] sm:text-[10.5px] font-semibold text-ocean-600 tracking-wide block truncate xl:whitespace-nowrap transition-colors">Seafood Processing, Cold Storage &amp; Export - Domestic</span>
                     </div>
                 </a>
 
@@ -367,7 +442,6 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <div class="lg:col-span-6 space-y-5 reveal-on-scroll reveal-left">
                     <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-ocean-600">
-                        <span class="w-6 h-0.5 bg-ocean-600"></span>
                         <span data-i18n="about_kicker">Profil Perusahaan</span>
                     </div>
                     <h2 data-i18n="about_title" class="font-display font-extrabold text-2xl sm:text-3xl lg:text-[34px] text-navy-950 tracking-tight leading-snug text-left">
@@ -2691,9 +2765,9 @@
 
             const navbar = document.getElementById('main-navbar');
             if (navbar) {
-                navbar.classList.toggle('shadow-sm', window.scrollY > 12);
-                navbar.classList.toggle('border-slate-300/90', window.scrollY > 12);
-                navbar.classList.toggle('border-slate-200', window.scrollY <= 12);
+                const isScrolled = window.scrollY > 36;
+                navbar.classList.toggle('navbar-scrolled', isScrolled);
+                navbar.classList.toggle('navbar-top', !isScrolled);
             }
 
             // Update Scroll Progress Bar
